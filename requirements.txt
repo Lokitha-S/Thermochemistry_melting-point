@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+xgboost
+scikit-learn
+rdkit
+shap
+matplotlib
+pubchempy
+requests
+streamlit-lottie

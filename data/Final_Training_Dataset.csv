@@ -1,0 +1,3144 @@
+Name,SMILES,Tm_K,Type
+biphenyl-4-carboxamide,c1ccc(cc1)c2ccc(cc2)C(=O)N,501.15,Organic
+fluorescein,c1ccc2c(c1)C(=O)OC23c4ccc(cc4Oc5c3ccc(c5)O)O,593.15,Organic
+"3,5-dibromo-4-hydroxybenzaldehyde",c1c(cc(c(c1Br)O)Br)C=O,454.15,Organic
+"4-amino-2,6-dimethylpyrimidine",Cc1cc(nc(n1)C)N,458.15,Organic
+4-iodophenylacetonitrile,c1cc(ccc1CC#N)I,326.15,Organic
+"2,4-thiazolidinedione",C1C(=O)NC(=O)S1,398.15,Organic
+p-bromoiodobenzene,Ic1ccc(Br)cc1,364.15,Organic
+Coronene,C1=CC2=C3C4=C1C=CC5=C4C6=C(C=C5)C=CC7=C6C3=C(C=C2)C=C7,711.15,Organic
+mecloqualone,Cc2nc1ccccc1c(=O)n2c3ccccc3Cl,399.15,Organic
+Citric acid,OC(=O)CC(O)(CC(O)=O)C(=O)O,426.15,Organic
+Methane,C,91.14999999999998,Organic
+4-(hydroxymethyl)benzoic acid,c1cc(ccc1CO)C(=O)O,454.15,Organic
+"2,5-diiodothiophene",c1cc(sc1I)I,314.15,Organic
+m-diacetylbenzene,O=C(C)c1cccc(c1)C(C)=O,309.15,Organic
+Quinolin-8-ol,Oc1cccc2cccnc12,349.15,Organic
+"2-mercapto-5-methyl-1,3,4-thiadiazole",Cc1nnc(s1)S,457.15,Organic
+pentafluorobenzonitrile,C(#N)c1c(c(c(c(c1F)F)F)F)F,275.15,Organic
+4-(2-hydroxyethyl)morpholine,C1COCCN1CCO,275.15,Organic
+quinine,COc1cc2c(cc1)nccc2[C@@H](O)[C@@H]4C[C@@H]3CC[N@]4C[C@@H]3C=C,450.15,Organic
+mesitylacetic acid,Cc1cc(c(c(c1)C)CC(=O)O)C,442.15,Organic
+Tantalum,[Ta],3269.15,Element
+aminorex,NC1=NCC(O1)c2ccccc2,409.15,Organic
+2-Chloro-2-methylbutane,CC(C)(Cl)CC,200.14999999999998,Organic
+"Benzene-1,2-diamine",Nc1ccccc1N,374.65,Organic
+Docosan-1-ol,CCCCCCCCCCCCCCCCCCCCCCO,343.15,Organic
+ethylcyclohexane,CCC1CCCCC1,162.14999999999998,Organic
+Thianthrene,C1=CC=C2C(=C1)SC3=CC=CC=C3S2,432.15,Organic
+2-Chloro-1-phenylethanone,O=C(CCl)c1ccccc1,328.15,Organic
+Oxirane,C1CO1,162.14999999999998,Organic
+Ethyl 2-aminobenzoate,Nc1ccccc1C(=O)OCC,286.15,Organic
+m-diethylbenzene,CCc1cccc(CC)c1,189.14999999999998,Organic
+"3,4-dimethyl-trans-2-pentene",CC=C(/C)C(C)C,149.14999999999998,Organic
+2-methylbenzeneboronic acid,B(c1ccccc1C)(O)O,436.15,Organic
+"4,4'-diaminodiphenylmethane",c1cc(ccc1Cc2ccc(cc2)N)N,363.15,Organic
+chlorotriphenylmethane,c1ccc(cc1)C(c2ccccc2)(c3ccccc3)Cl,385.15,Organic
+2-furoic acid hydrazide,c1cc(oc1)C(=O)NN,352.15,Organic
+1-iodoheptane,CCCCCCCI,225.14999999999998,Organic
+"1,3-di-o-tolylguanidine",Cc1ccccc1NC(=N)Nc2ccccc2C,450.15,Organic
+fluoromethane,CF,129.85,Organic
+p-dinitrobenzene,O=[N+]([O-])c1ccc(cc1)[N+]([O-])=O,446.15,Organic
+"N,N-dibenzylaniline",c1ccc(cc1)CN(Cc2ccccc2)c3ccccc3,343.15,Organic
+2-methoxyhydroquinone,COc1cc(ccc1O)O,362.15,Organic
+o-aminophenol,Nc1ccccc1O,449.15,Organic
+zafirlukast,COc1cc(ccc1Cc3cn(C)c4ccc(NC(=O)OC2CCCC2)cc34)C(=O)NS(=O)(=O)c5ccccc5C,411.15,Organic
+"2,5-Dichloro-3,6-dihydroxy-1,4-benzoquinone",OC=1C(=O)C(Cl)=C(O)C(=O)C=1Cl,556.15,Organic
+benzenesulfonyl hydrazide,c1ccc(cc1)S(=O)(=O)NN,376.15,Organic
+cis-4-methylcyclohexanol,C[C@H]1CC[C@H](CC1)O,263.15,Organic
+"1,4-diiodobutane",C(CCI)CI,279.15,Organic
+2-(2-Ethoxyethoxy)ethanol,OCCOCCOCC,197.14999999999998,Organic
+"5-Chloro-1-{1-[3-(2-oxo-2,3-dihydro-1H-benzimidazol-1-yl)propyl]piperidin-4-yl}-1,3-dihydro-2H-benzimidazol-2-one",Clc4cc5NC(=O)N(C3CCN(CCCN1c2ccccc2NC1=O)CC3)c5cc4,510.65,Organic
+Prop-1-ene,C=CC,88.14999999999998,Organic
+4-biphenylacetic acid,c1ccc(cc1)c2ccc(cc2)CC(=O)O,434.15,Organic
+isonicotinic acid n-oxide,c1c[n+](ccc1C(=O)O)[O-],543.15,Organic
+Phenacetin,CCOC1=CC=C(C=C1)NC(=O)C,408.15,Organic
+Palmitic acid,O=C(O)CCCCCCCCCCCCCCC,335.65,Organic
+2-furoyl chloride,c1cc(oc1)C(=O)Cl,272.15,Organic
+"1-phenyl-1,2-ethanediol",c1ccc(cc1)C(CO)O,340.15,Organic
+anthraquinone,O=C2c1ccccc1C(=O)c3ccccc23,557.15,Organic
+Triphenyl phosphate,O=P(Oc1ccccc1)(Oc2ccccc2)Oc3ccccc3,323.65,Organic
+"2,3,6-trifluorobenzoic acid",c1cc(c(c(c1F)C(=O)O)F)F,404.15,Organic
+indane,c1ccc2c(c1)CCC2,222.14999999999998,Organic
+"2,3,5-tribromothiophene",c1c(c(sc1Br)Br)Br,300.15,Organic
+4-methoxy-1-naphthaldehyde,COc1ccc(c2c1cccc2)C=O,307.15,Organic
+"3,3-Dimethylbut-1-yne",C#CC(C)(C)C,195.14999999999998,Organic
+1-Chloro-3-methylbenzene,Cc1cc(Cl)ccc1,225.14999999999998,Organic
+"1,5-dimethylnaphthalene",Cc1cccc2c1cccc2C,353.15,Organic
+(Trifluoromethyl)benzene,FC(F)(F)c1ccccc1,246.14999999999998,Organic
+2-mercaptothiazoline,C1CSC(=S)N1,378.15,Organic
+acebutolol,CCCC(=O)Nc1ccc(OCC(O)CNC(C)C)c(c1)C(C)=O,392.15,Organic
+3-ethylpyridine,CCc1cccnc1,196.14999999999998,Organic
+"2,3-Dimethoxybenzonitrile",COc1cccc(C#N)c1OC,317.65,Organic
+1-Chloro-4-methylbenzene,Cc1ccc(Cl)cc1,280.65,Organic
+methyl tetradecanoate,CCCCCCCCCCCCCC(=O)OC,291.15,Organic
+"2,5-dimethoxytoluene",Cc1cc(ccc1OC)OC,293.15,Organic
+diethyl_phenylmalonate,O=C(OCC)C(C(=O)OCC)c1ccccc1,289.15,Organic
+fentanyl,CCC(=O)N(C1CCN(CC1)CCc2ccccc2)c3ccccc3,356.15,Organic
+4-Chloro-2-nitroaniline,Nc1ccc(Cl)cc1[N+]([O-])=O,389.65,Organic
+FTHALIDE,Clc1c2COC(=O)c2c(Cl)c(Cl)c1Cl,481.15,Organic
+"N,N-Dipropylpropan-1-amine",CCCN(CCC)CCC,179.64999999999998,Organic
+diphenyl sulfone,c1ccc(cc1)S(=O)(=O)c2ccccc2,401.15,Organic
+iminodibenzyl,c1ccc2c(c1)CCc3ccccc3N2,380.15,Organic
+Dibromomethane,BrCBr,221.14999999999998,Organic
+3-(trifluoromethyl)aniline,c1cc(cc(c1)N)C(F)(F)F,279.15,Organic
+p-xylene,Cc1ccc(cc1)C,285.15,Organic
+isopropyl n-phenylcarbamate,CC(C)OC(=O)Nc1ccccc1,361.15,Organic
+Ethyl formate,O=COCC,192.14999999999998,Organic
+6-aminoquinoline,c1cc2cc(ccc2nc1)N,390.15,Organic
+4-tert-butylcatechol,CC(C)(C)c1ccc(c(c1)O)O,328.15,Organic
+2-Chlorophenol,Oc1ccccc1Cl,280.15,Organic
+1-pentanethiol,CCCCCS,197.14999999999998,Organic
+benzoylacetonitrile,c1ccc(cc1)C(=O)CC#N,354.15,Organic
+2-chloroethanol,C(CCl)O,210.14999999999998,Organic
+"1,3-Dioxane",C1CCOCO1,231.14999999999998,Organic
+2-ketoglutaric acid,C(CC(=O)O)C(=O)C(=O)O,388.15,Organic
+4-ethylaniline,CCc1ccc(cc1)N,268.15,Organic
+bis(2-methoxyphenyl) carbonate,COc1ccccc1OC(=O)Oc2ccccc2OC,360.15,Organic
+1-chloro-3-methylbutane,CC(C)CCCl,169.14999999999998,Organic
+cyproheptadine,CN1CCC(CC1)=C2c4ccccc4C=Cc3ccccc23,385.95,Organic
+di-n-butyl sulfoxide,CCCCS(=O)CCCC,306.15,Organic
+"2,2,3,3,4,4-hexafluoro-1,5-pentanediol",C(C(C(C(CO)(F)F)(F)F)(F)F)O,351.15,Organic
+1-chloro-4-ethylbenzene,CCc1ccc(Cl)cc1,210.14999999999998,Organic
+"1,4-Diisocyanatobenzene",O=C=Nc1ccc(cc1)N=C=O,367.15,Organic
+"methyl_3,4-dimethoxybenzoate",COc1cc(ccc1OC)C(=O)OC,333.15,Organic
+Estradiol,C[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@@H]2O)CCC4=C3C=CC(=C4)O,449.15,Organic
+1-Iodopropane,CCCI,172.14999999999998,Organic
+methylcyclopentane,CC1CCCC1,130.14999999999998,Organic
+4-Chlorobenzaldehyde,O=Cc1ccc(Cl)cc1,319.15,Organic
+1-Iodo-4-nitrobenzene,Ic1ccc(cc1)[N+](=O)[O-],449.15,Organic
+Aniline,Nc1ccccc1,267.15,Organic
+"2,2'-furoin",c1cc(oc1)C(C(=O)c2ccco2)O,411.15,Organic
+metoclopramide,CCN(CC)CCNC(=O)c1cc(Cl)c(N)cc1OC,420.15,Organic
+butyronitrile,CCCC#N,161.14999999999998,Organic
+pentyl_cyanide,CCCCCC#N,193.14999999999998,Organic
+Butylbenzene,CCCCc1ccccc1,185.14999999999998,Organic
+N-hexacosane,CCCCCCCCCCCCCCCCCCCCCCCCCC,330.15,Organic
+neopentyl alcohol,CC(C)(C)CO,327.15,Organic
+maleimide,C1=CC(=O)NC1=O,365.15,Organic
+Pentane,CCCCC,143.14999999999998,Organic
+3-methylsalicylic acid,Cc1cccc(c1O)C(=O)O,438.15,Organic
+4-hydroxy-3-methoxybenzonitrile,COc1cc(ccc1O)C#N,360.15,Organic
+diethyl sulfide,CCSCC,169.14999999999998,Organic
+zolimidine,CS(=O)(=O)c1ccc(cc1)c3cn2ccccc2n3,515.15,Organic
+urapidil,COc1ccccc1N3CCN(CCCNc2cc(=O)n(C)c(=O)n2C)CC3,429.15,Organic
+4-(aminomethyl)piperidine,C1CNCCC1CN,297.15,Organic
+2-methoxy-1-naphthaldehyde,O=Cc1c2c(ccc1OC)cccc2,357.15,Organic
+Nitromethane,[O-][N+](C)=O,244.14999999999998,Organic
+"2,2':6',2''-terpyridine",c1ccnc(c1)c2cccc(n2)c3ccccn3,364.15,Organic
+Zinc,[Zn],693.15,Element
+1-bromo-3-chlorobenzene,c1cc(cc(c1)Br)Cl,251.14999999999998,Organic
+hexanoic anhydride,CCCCCC(=O)OC(=O)CCCCC,233.14999999999998,Organic
+2-hydroxybenzophenone,c1ccc(cc1)C(=O)c2ccccc2O,312.15,Organic
+hycanthone,CCN(CC)CCNc2ccc(CO)c3sc1ccccc1c(=O)c23,374.15,Organic
+Methylphosphonic acid,CP(=O)(O)O,379.15,Organic
+2-ethylpyridine,CCc1ccccn1,210.14999999999998,Organic
+"4,4'-(hexafluoroisopropylidene)diphenol",c1cc(ccc1C(c2ccc(cc2)O)(C(F)(F)F)C(F)(F)F)O,433.15,Organic
+heptylcyclohexane,CCCCCCCC1CCCCC1,242.14999999999998,Organic
+"5-Amino-1-[2,6-dichloro-4-(trifluoromethyl)phenyl]-4-[(trifluoromethyl)sulfinyl]-1H-pyrazole-3-carbonitrile",FC(F)(F)S(=O)c1c(N)n(nc1C#N)c2c(Cl)cc(cc2Cl)C(F)(F)F,472.15,Organic
+"N,N'-diethylurea",CCNC(=O)NCC,383.15,Organic
+"beta,beta-Carotene",CC=2CCC[C@](C)(C)C=2/C=CC(C)=CC=CC(C)=CC=CC=C(/C)C=CC=C(/C)C=CC1=C(C)CCC[C@@]1(C)C,451.15,Organic
+butane,CCCC,135.14999999999998,Organic
+1-acetylimidazole,CC(=O)n1ccnc1,374.15,Organic
+octaphenylcyclotetrasiloxane,c1ccc(cc1)[Si]2(O[Si](O[Si](O[Si](O2)(c3ccccc3)c4ccccc4)(c5ccccc5)c6ccccc6)(c7ccccc7)c8ccccc8)c9ccccc9,474.15,Organic
+Copper,[Cu],1356.15,Element
+p-toluenesulfonyl fluoride,Cc1ccc(cc1)S(=O)(=O)F,314.15,Organic
+2-methoxy-4-nitroaniline,COc1cc(ccc1N)[N+](=O)[O-],413.15,Organic
+Phenyl(2-thienyl)methanone,O=C(c1ccccc1)c2cccs2,330.15,Organic
+trans-3-hexene,CC/C=C/CC,160.14999999999998,Organic
+4-Iodophenol,Ic1ccc(O)cc1,365.15,Organic
+"1,1,1,3,3,3-Hexafluoroacetone",FC(F)(F)C(=O)C(F)(F)F,144.14999999999998,Organic
+m-bromobenzamide,O=C(N)c1cc(Br)ccc1,428.15,Organic
+4-n-pentylphenol,CCCCCc1ccc(cc1)O,297.15,Organic
+4-butoxybenzoic_acid,O=C(O)c1ccc(OCCCC)cc1,420.15,Organic
+3-hydroxypyridine,c1cc(cnc1)O,400.15,Organic
+"5,7-dihydroxyflavone",c1ccc(cc1)c2cc(=O)c3c(cc(cc3o2)O)O,560.15,Organic
+2-chlorophenoxyacetic acid,c1ccc(c(c1)OCC(=O)O)Cl,423.15,Organic
+"2,2',4,4'-tetrahydroxybenzophenone",c1cc(c(cc1O)O)C(=O)c2ccc(cc2O)O,474.15,Organic
+Ruthenium,[Ru],2523.15,Element
+"trans-p-menth-6-ene-2,8-diol",OC(C)(C)C1CC=C(C)C(O)C1,404.15,Organic
+4-bromo-3-methylaniline,Nc1ccc(Br)c(C)c1,352.15,Organic
+dibenzyl disulfide,c1ccc(cc1)CSSCc2ccccc2,343.15,Organic
+2-chlorostyrene,C=Cc1ccccc1Cl,210.14999999999998,Organic
+Acetic acid,CC(=O)O,289.84999999999997,Organic
+methyl_3-iodobenzoate,Ic1cc(ccc1)C(=O)OC,327.15,Organic
+dimethyl itaconate,COC(=O)CC(=C)C(=O)OC,309.15,Organic
+triethyl borate,B(OCC)(OCC)OCC,188.14999999999998,Organic
+1-ethynyl-1-cyclohexanol,C#CC1(O)CCCCC1,306.15,Organic
+Tetrahydrothiophene,C1CCCS1,177.14999999999998,Organic
+"2,3-Disulfanylsuccinic acid",O=C(O)C(S)C(S)C(O)=O,470.15,Organic
+Dodecane,CCCCCCCCCCCC,263.54999999999995,Organic
+"1,1'-carbonyldiimidazole",c1cn(cn1)C(=O)n2ccnc2,391.15,Organic
+p-chlorobenzamide,O=C(N)c1ccc(Cl)cc1,446.15,Organic
+9-bromofluorene,c1ccc2c(c1)-c3ccccc3C2Br,376.15,Organic
+3-aminobenzyl alcohol,c1cc(cc(c1)N)CO,366.15,Organic
+"2,2-dichloropropane",CC(C)(Cl)Cl,239.14999999999998,Organic
+N-octacosane,CCCCCCCCCCCCCCCCCCCCCCCCCCCC,335.15,Organic
+trans-1-phenyl-1-propene,CC=Cc1ccccc1,244.14999999999998,Organic
+Dimetridazole,CC1=NC=C(N1C)[N+](=O)[O-],413.15,Organic
+Sulfur,[S],386.15,Element
+cyclobutylmethane,C1(CCC1)C,111.63999999999999,Organic
+benzyl_ether,C(OCc1ccccc1)c2ccccc2,276.15,Organic
+irbesartan,CCCCC2=NC1(CCCC1)C(=O)N2Cc3ccc(cc3)c4ccccc4c5nnn[nH]5,453.15,Organic
+homovanillic acid,COc1cc(ccc1O)CC(=O)O,416.15,Organic
+4-Hydroxy-3-methoxybenzoic acid,Oc1ccc(cc1OC)C(=O)O,484.65,Organic
+2-methyl-3-nitroaniline,Cc1c(cccc1[N+](=O)[O-])N,363.15,Organic
+methyl 2-amino-5-chlorobenzoate,COC(=O)c1cc(ccc1N)Cl,342.15,Organic
+1-Chloropropane,CCCCl,151.14999999999998,Organic
+Plutonium,[Pu],913.15,Element
+o-bromoanisole,COc1ccccc1Br,275.15,Organic
+Acenaphthene,C1CC2=CC=CC3=C2C1=CC=C3,368.15,Organic
+"1-methyl-3,5-diethylbenzene",CCc1cc(C)cc(CC)c1,199.14999999999998,Organic
+"2,2,3,3-tetramethylbutane",CC(C)(C)C(C)(C)C,374.15,Organic
+6-phenylhexanoic acid,c1ccc(cc1)CCCCCC(=O)O,291.15,Organic
+isopropenyl acetate,CC(=C)OC(=O)C,180.14999999999998,Organic
+Thioxomethanone,O=C=S,134.14999999999998,Organic
+Silicon,[Si],1683.15,Element
+4'-chlorochalcone,c1ccc(cc1)/C=C/C(=O)c2ccc(cc2)Cl,372.15,Organic
+1-bromotetradecane,CCCCCCCCCCCCCCBr,278.15,Organic
+di-n-propyl disulfide,CCCSSCCC,187.14999999999998,Organic
+"2,2,3-trimethylpentane",CC(CC)C(C)(C)C,161.14999999999998,Organic
+Heptanal,CCCCCCC=O,230.14999999999998,Organic
+o-bromobenzamide,O=C(N)c1ccccc1Br,433.15,Organic
+p-nitrobenzaldehyde,O=[N+]([O-])c1ccc(C=O)cc1,381.15,Organic
+"Ethane-1,2-dithiol",SCCS,232.14999999999998,Organic
+5-amino-1h-indazole,c1cc2c(cc1N)cn[nH]2,448.15,Organic
+"2,6-dichlorobenzyl alcohol",c1cc(c(c(c1)Cl)CO)Cl,370.15,Organic
+Deoxycorticosterone,C[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@@H]2C(=O)CO)CCC4=CC(=O)CC[C@]34C,415.15,Organic
+(4-bromobutoxy)benzene,c1ccc(cc1)OCCCCBr,315.15,Organic
+"3,4-dichlorobenzotrifluoride",c1cc(c(cc1C(F)(F)F)Cl)Cl,261.15,Organic
+"2,6-dichloropyridine",c1cc(nc(c1)Cl)Cl,359.15,Organic
+5-chlorosalicylic_acid,Oc1ccc(Cl)cc1C(=O)O,444.15,Organic
+"2,3-dichlorobenzoic acid",c1cc(c(c(c1)Cl)Cl)C(=O)O,441.15,Organic
+naphthalene-1-carboxamide,c1ccc2c(c1)cccc2C(=O)N,481.15,Organic
+Dec-1-ene,CCCCCCCCC=C,207.14999999999998,Organic
+p-tolyl_benzoate,O=C(Oc1ccc(C)cc1)c2ccccc2,343.15,Organic
+glycerol tripalmitate,CCCCCCCCCCCCCCCC(=O)OCC(COC(=O)CCCCCCCCCCCCCCC)OC(=O)CCCCCCCCCCCCCCC,335.15,Organic
+"1,2,4-benzenetricarboxylic anhydride",c1cc2c(cc1C(=O)O)C(=O)OC2=O,440.15,Organic
+N-(2-Hydroxyphenyl)acetamide,Oc1ccccc1NC(C)=O,478.15,Organic
+pyrazinamide,NC(=O)c1cnccn1,462.15,Organic
+4-methylvaleric acid,CC(C)CCC(=O)O,238.14999999999998,Organic
+9-Ethyl-9H-carbazole,CCn3c1ccccc1c2ccccc23,342.15,Organic
+4-n-octyloxybenzoic acid,CCCCCCCCOc1ccc(cc1)C(=O)O,376.15,Organic
+"3,5-dinitroaniline",O=[N+]([O-])c1cc(cc(N)c1)[N+]([O-])=O,434.15,Organic
+tryptamine,c1ccc2c(c1)c(c[nH]2)CCN,387.15,Organic
+Tridecanoic acid,O=C(O)CCCCCCCCCCCC,314.65,Organic
+p-methoxyacetophenone,COc1ccc(cc1)C(C)=O,311.15,Organic
+"2,5-dimethyl-1-phenylpyrrole-3-carboxaldehyde",Cc1cc(c(n1c2ccccc2)C)C=O,362.15,Organic
+1-chlorooctane,CCCCCCCCCl,215.14999999999998,Organic
+Undecan-2-one,CC(=O)CCCCCCCCC,285.15,Organic
+"2,2'-[Oxybis(ethane-2,1-diyloxy)]diethanol",OCCOCCOCCOCCO,267.15,Organic
+Trifluoroacetic acid,FC(F)(F)C(=O)O,258.15,Organic
+"1,4-diacetoxybenzene",CC(=O)Oc1ccc(cc1)OC(=O)C,394.15,Organic
+6-undecanone,CCCCCC(=O)CCCCC,288.15,Organic
+"2,2',2''-Nitrilotriethanol",OCCN(CCO)CCO,292.65,Organic
+N-Phenylformamide,O=CNc1ccccc1,320.15,Organic
+dibenzo-18-crown-6,c1ccc2c(c1)OCCOCCOc3ccccc3OCCOCCO2,435.15,Organic
+heptanenitrile,CCCCCCC#N,209.14999999999998,Organic
+6-methylcoumarin,Cc1ccc2c(c1)ccc(=O)o2,349.15,Organic
+bis(2-hydroxyethyl) disulfide,C(CSSCCO)O,298.15,Organic
+N-Acetyl-L-tyrosine,Oc1ccc(C[C@H](NC(C)=O)C(=O)O)cc1,422.15,Organic
+4-(trifluoromethyl)benzaldehyde,FC(F)(F)c1ccc(C=O)cc1,274.65,Organic
+"1,3-Dibromopropane",BrCCCBr,239.14999999999998,Organic
+2-benzoylpyridine,c1ccc(cc1)C(=O)c2ccccn2,316.15,Organic
+2-chloro-m-xylene,Cc1cccc(c1Cl)C,237.14999999999998,Organic
+"Benzaldehyde, 4-nitro-, oxime",O=[N+]([O-])c1ccc(cc1)C=NO,403.15,Organic
+(benzylthio)acetic acid,c1ccc(cc1)CSCC(=O)O,335.15,Organic
+ethyl tetradecanoate,CCCCCCCCCCCCCC(=O)OCC,285.15,Organic
+michler's ketone,CN(C)c1ccc(cc1)C(=O)c2ccc(cc2)N(C)C,448.15,Organic
+Diethyl ether,CCOCC,157.14999999999998,Organic
+tribromofluoromethane,C(F)(Br)(Br)Br,199.14999999999998,Organic
+2-Methoxy-2-methylpropane,CC(C)(C)OC,164.14999999999998,Organic
+Ethyl butyrate,CCCC(=O)OCC,180.14999999999998,Organic
+4-fluorophenoxyacetic acid,c1cc(ccc1OCC(=O)O)F,378.15,Organic
+isopropyl palmitate,CCCCCCCCCCCCCCCC(=O)OC(C)C,285.15,Organic
+"2,6-dimethyl-4-pyrone",Cc1cc(=O)cc(o1)C,407.15,Organic
+Dodecan-1-ol,CCCCCCCCCCCCO,297.15,Organic
+2-Methyloctane,CC(C)CCCCCC,193.14999999999998,Organic
+"N,N'-diethylthiourea",CCNC(=S)NCC,350.15,Organic
+"N,N'-diethyloxamide",CCNC(=O)C(=O)NCC,453.15,Organic
+2-aminoethyl diphenylborinate,B(c1ccccc1)(c2ccccc2)OCCN,462.15,Organic
+N-methyl-2-nitroaniline,CNc1ccccc1[N+](=O)[O-],308.15,Organic
+tert-butyl bromide,CC(C)(C)Br,253.14999999999998,Organic
+3-cyanophenol,N#Cc1cc(O)ccc1,355.15,Organic
+(3-Phenoxyphenyl)methanol,OCc2cc(Oc1ccccc1)ccc2,283.15,Organic
+moricizine,CCOC(=O)Nc4ccc3Sc1ccccc1N(C(=O)CCN2CCOCC2)c3c4,429.15,Organic
+isophthaloyl dichloride,c1cc(cc(c1)C(=O)Cl)C(=O)Cl,317.15,Organic
+Ethylphosphonic acid,CCP(=O)(O)O,334.65,Organic
+4-chloro-3-methylaniline,Cc1cc(ccc1Cl)N,357.15,Organic
+"3,5-dibromosalicylic acid",c1c(cc(c(c1C(=O)O)O)Br)Br,499.15,Organic
+resorcinol monobenzoate,c1ccc(cc1)C(=O)Oc2cccc(c2)O,405.15,Organic
+"bicyclo 2.2.1 heptan-2-ol, 1,3,3-trimethyl-, (1r",CC12CCC(C1)C(C)(C)C2O,321.15,Organic
+3-Fluorophenol,Fc1cccc(O)c1,283.15,Organic
+4-hydroxybenzyl_cyanide,Oc1ccc(CC#N)cc1,344.15,Organic
+"1,2,3,4,5-Pentafluorobenzene",Fc1cc(F)c(F)c(F)c1F,225.14999999999998,Organic
+1-octanethiol,CCCCCCCCS,224.14999999999998,Organic
+"methyl 2,5-dichlorobenzoate",COC(=O)c1cc(ccc1Cl)Cl,312.15,Organic
+Docosanoic acid,O=C(O)CCCCCCCCCCCCCCCCCCCCC,349.15,Organic
+"3,4-dimethoxybenzaldehyde",COc1cc(ccc1OC)C=O,317.15,Organic
+bis(4-chlorophenyl) sulfone,c1cc(ccc1S(=O)(=O)c2ccc(cc2)Cl)Cl,422.15,Organic
+"1,3-bis(4-piperidinyl)propane",C1CNCCC1CCCC2CCNCC2,339.15,Organic
+phthalide,c1ccc2c(c1)COC2=O,347.15,Organic
+"1,9-nonanediol",C(CCCCO)CCCCO,320.15,Organic
+3-hydroxyphenylacetic acid,c1cc(cc(c1)O)CC(=O)O,403.15,Organic
+bromocyclohexane,C1CCC(CC1)Br,216.14999999999998,Organic
+4-benzylbiphenyl,c1ccc(cc1)Cc2ccc(cc2)c3ccccc3,359.15,Organic
+Propylbenzene,CCCc1ccccc1,174.14999999999998,Organic
+tri-n-butylphosphine oxide,CCCCP(=O)(CCCC)CCCC,340.15,Organic
+"1,3-Diphenylthiourea",S=C(Nc1ccccc1)Nc2ccccc2,427.15,Organic
+"1,3,5-trioxane",C1OCOCO1,334.15,Organic
+2-bromo-4'-methylacetophenone,Cc1ccc(cc1)C(=O)CBr,325.15,Organic
+cyclododecanol,OC1CCCCCCCCCCC1,349.15,Organic
+Carbonohydrazide,NNC(=O)NN,430.65,Organic
+butyl butyrate,O=C(OCCCC)CCC,181.15000000000003,Organic
+3-methyladipic acid,CC(CCC(=O)O)CC(=O)O,373.15,Organic
+ethyl 2-furoate,CCOC(=O)c1ccco1,307.15,Organic
+trimethylacetonitrile,CC(C)(C)C#N,290.15,Organic
+1-chlorododecane,CCCCCCCCCCCCCl,264.15,Organic
+Cyclopentane,C1CCCC1,179.14999999999998,Organic
+"3,5-difluorobenzoic acid",c1c(cc(cc1F)F)C(=O)O,394.15,Organic
+2-ethylnaphthalene,CCc1ccc2ccccc2c1,265.8,Organic
+Benzo[k]fluoranthene,c3c5c1cccc2cccc(c12)c5cc4ccccc34,489.15,Organic
+N-Methyl-4-nitroaniline,CNc1ccc(cc1)[N+]([O-])=O,425.15,Organic
+m-iodobenzoic_acid,OC(=O)c1cc(I)ccc1,460.15,Organic
+p-toluenesulfonamide,Cc1ccc(cc1)S(=O)(N)=O,412.15,Organic
+3-fluorobenzoic acid,c1cc(cc(c1)F)C(=O)O,396.15,Organic
+"2,4-dinitrobenzoic acid",c1cc(c(cc1[N+](=O)[O-])[N+](=O)[O-])C(=O)O,454.15,Organic
+"6,6,9-Trimethyl-3-pentyl-6H-benzo[c]chromen-1-ol",Cc2cc3c1c(cc(cc1O)CCCCC)OC(C)(C)c3cc2,349.65,Organic
+"1,4-diiodobenzene",Ic1ccc(I)cc1,404.15,Organic
+"2-(4-Isopropyl-4-methyl-5-oxo-4,5-dihydro-1H-imidazol-2-yl)nicotinic acid",CC1(N=C(NC1=O)c2ncccc2C(=O)O)C(C)C,444.65,Organic
+2-butynoic acid,CC#CC(=O)O,350.15,Organic
+"1,2-dimethyl-4-ethylbenzene",Cc1ccc(CC)cc1C,206.14999999999998,Organic
+n-acetylanthranilic_acid,O=C(C)Nc1ccccc1C(=O)O,457.15,Organic
+"3,4-dimethylbenzoic acid",Cc1ccc(cc1C)C(=O)O,439.15,Organic
+Argon,[Ar],84.14999999999998,Element
+Hydrogen bromide,Br,187.14999999999998,Organic
+1-Methyl-4-nitrobenzene,Cc1ccc(cc1)[N+](=O)[O-],324.15,Organic
+"3,4-dichlorobenzyl alcohol",c1cc(c(cc1CO)Cl)Cl,311.15,Organic
+2-methylthiophene,Cc1cccs1,210.14999999999998,Organic
+N-tetracontane,CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC,354.15,Organic
+"2,3-dihydrobenzo[b]furan",c1ccc2c(c1)CCO2,252.14999999999998,Organic
+4-fluorostyrene,C=Cc1ccc(cc1)F,237.14999999999998,Organic
+Terfenadine,CC(C)(C)c1ccc(cc1)C(O)CCCN2CCC(CC2)C(O)(c3ccccc3)c4ccccc4,420.65,Organic
+"1,3-phenylenediacetonitrile",N#CCc1cccc(c1)CC#N,306.15,Organic
+1-hexadecene,CCCCCCCCCCCCCCC=C,277.15,Organic
+3-methoxy-4-methylaniline,Cc1ccc(cc1OC)N,331.15,Organic
+Propiophenone,O=C(CC)c1ccccc1,291.15,Organic
+Diiodomethane,ICI,278.15,Organic
+hexachloropropene,C(=C(Cl)Cl)(C(Cl)(Cl)Cl)Cl,200.14999999999998,Organic
+citraconic acid,C/C(=C/C(=O)O)/C(=O)O,363.15,Organic
+1-naphthyl acetate,CC(=O)Oc1cccc2c1cccc2,318.15,Organic
+Phenoxathiine,c1ccc2Sc3ccccc3Oc2c1,332.65,Organic
+"2,2'-biquinoline",c1ccc2c(c1)ccc(n2)c3ccc4ccccc4n3,468.15,Organic
+4-acetoxybenzoic_acid,O=C(C)Oc1ccc(cc1)C(=O)O,467.15,Organic
+"1,1',1''-Methanetriyltribenzene",c1ccccc1C(c2ccccc2)c3ccccc3,367.15,Organic
+Phenobarbital,CCC1(C(=O)NC(=O)NC1=O)C2=CC=CC=C2,449.15,Organic
+"4,4'-methylenebis(n,n-dimethylaniline)",CN(C)c1ccc(cc1)Cc2ccc(cc2)N(C)C,360.15,Organic
+"2,4-dichloroanisole",COc1ccc(cc1Cl)Cl,299.15,Organic
+2-ethyl-4-methylimidazole,CCc1[nH]cc(n1)C,320.15,Organic
+3-pentanethiol,CCC(S)CC,162.14999999999998,Organic
+Phenylmethanol,OCc1ccccc1,258.15,Organic
+Heptanoic acid,CCCCCCC(=O)O,264.15,Organic
+Fluorine,[F],53.14999999999998,Element
+sumatriptan,CNS(=O)(=O)Cc2ccc1[nH]cc(CCN(C)C)c1c2,442.15,Organic
+1-bromododecane,CCCCCCCCCCCCBr,263.15,Organic
+trans-cinnamonitrile,c1ccc(cc1)/C=C/C#N,292.15,Organic
+Benzene,c1ccccc1,278.65,Organic
+2-aminothiazole,c1csc(n1)N,363.15,Organic
+2-mercaptopropionic acid,CC(C(=O)O)S,284.15,Organic
+"1,1,1,3,3,3-Hexafluoropropane",FC(F)(F)CC(F)(F)F,175.14999999999998,Organic
+4-hydroxy-1-methylpiperidine,CN1CCC(CC1)O,301.15,Organic
+dibenzyl phthalate,c1ccc(cc1)COC(=O)c2ccccc2C(=O)OCc3ccccc3,314.15,Organic
+"3,4,5-trimethoxybenzonitrile",COc1cc(cc(c1OC)OC)C#N,366.15,Organic
+acedapsone,CC(=O)Nc1ccc(cc1)S(=O)(=O)c2ccc(NC(C)=O)cc2,562.15,Organic
+2-benzoylbenzoic acid,c1ccc(cc1)C(=O)c2ccccc2C(=O)O,402.15,Organic
+"1,4-diaminoanthraquinone",c1ccc2c(c1)C(=O)c3c(ccc(c3C2=O)N)N,536.15,Organic
+acetylpheneturide,CCC(C(=O)NC(=O)NC(C)=O)c1ccccc1,373.15,Organic
+"3,3-dimethyl-1-butene",CC(C)(C)C=C,158.14999999999998,Organic
+"3,3-dimethylpentane",CCC(C)(C)CC,138.14999999999998,Organic
+"2,4,6-trichlorobenzoic acid",c1c(cc(c(c1Cl)C(=O)O)Cl)Cl,436.15,Organic
+p-bromobenzonitrile,N#Cc1ccc(Br)cc1,384.15,Organic
+p-aminobenzamide,O=C(N)c1ccc(N)cc1,455.15,Organic
+ethyl indole-3-acetate,CCOC(=O)Cc1c[nH]c2c1cccc2,316.15,Organic
+"2,5-dibromoaniline",Brc1ccc(Br)c(N)c1,324.15,Organic
+Monuron,CN(C)C(=O)NC1=CC=C(C=C1)Cl,447.15,Organic
+"2,3-dichloro-5,6-dicyanobenzoquinone",C(#N)C1=C(C(=O)C(=C(C1=O)Cl)Cl)C#N,488.15,Organic
+3-(aminomethyl)pyridine,c1cc(cnc1)CN,252.14999999999998,Organic
+Ethoxyethene,C=COCC,158.14999999999998,Organic
+triethyl methanetricarboxylate,CCOC(=O)C(C(=O)OCC)C(=O)OCC,301.15,Organic
+quinaldic acid,c1ccc2c(c1)ccc(n2)C(=O)O,431.15,Organic
+guaiazulene,Cc1ccc(cc-2c(ccc12)C)C(C)C,305.15,Organic
+moxaverine,CCc3cc1cc(OC)c(OC)cc1c(Cc2ccccc2)n3,351.15,Organic
+"2,3,4-trimethoxybenzoic acid",COc1ccc(c(c1OC)OC)C(=O)O,374.15,Organic
+8-aminoquinoline,c1cc2cccnc2c(c1)N,338.15,Organic
+"4-Methylbenzene-1,2-diamine",Cc1cc(N)c(N)cc1,362.65,Organic
+4-Allyl-2-methoxyphenol,Oc1ccc(cc1OC)CC=C,264.15,Organic
+fludioxonil,N#Cc3cncc3c1cccc2OC(F)(F)Oc12,472.54999999999995,Organic
+4-methylphenoxyacetic acid,Cc1ccc(cc1)OCC(=O)O,413.15,Organic
+N-Benzyl-9H-purin-6-amine,n2cnc(NCc1ccccc1)c3ncnc23,504.15,Organic
+1-ethynylcyclopentanol,C#CC1(CCCC1)O,298.15,Organic
+"1,3,5-Triallyl-1,3,5-triazinane-2,4,6-trione",C=CCN1C(=O)N(CC=C)C(=O)N(CC=C)C1=O,297.15,Organic
+Diethyl oxalate,CCOC(=O)C(=O)OCC,232.14999999999998,Organic
+Dimethyl (2E)-but-2-enedioate,COC(=O)/C=C/C(=O)OC,377.15,Organic
+"2,5-diphenylfuran",c1ccc(cc1)c2ccc(o2)c3ccccc3,361.15,Organic
+diglycolic acid,C(C(=O)O)OCC(=O)O,416.15,Organic
+3-vinylbenzoic acid,C=Cc1cccc(c1)C(=O)O,368.15,Organic
+3-Methyl-2-nitrobenzoic acid,O=[N+]([O-])c1c(C)cccc1C(=O)O,494.15,Organic
+ethyl isobutyrate,CCOC(=O)C(C)C,185.14999999999998,Organic
+2-methylresorcinol,Oc1cccc(O)c1C,391.15,Organic
+4-ethylresorcinol,CCc1ccc(cc1O)O,370.15,Organic
+2-bromotoluene,Cc1ccccc1Br,246.14999999999998,Organic
+3-phenoxybenzoic acid,c1ccc(cc1)Oc2cccc(c2)C(=O)O,421.15,Organic
+4-chloro-3-sulfamoylbenzoic acid,c1cc(c(cc1C(=O)O)S(=O)(=O)N)Cl,531.15,Organic
+2-phenylindole,c1ccc(cc1)c2cc3ccccc3[nH]2,463.15,Organic
+4-bromoisoquinoline,c1ccc2c(c1)cncc2Br,314.15,Organic
+1-bromohexadecane,CCCCCCCCCCCCCCCCBr,290.15,Organic
+9H-Xanthen-9-one,O=C1c3ccccc3Oc2ccccc12,448.15,Organic
+"2,2'-dimethoxybiphenyl",COc1ccccc1c2ccccc2OC,427.15,Organic
+carbofuran,CNC(=O)Oc1cccc2CC(C)(C)Oc12,424.65,Organic
+3-phenylpropionitrile,N#CCCc1ccccc1,271.15,Organic
+"1,1,1,2-Tetrachloroethane",ClCC(Cl)(Cl)Cl,203.14999999999998,Organic
+xylometazoline,Cc1cc(cc(C)c1CC2=NCCN2)C(C)(C)C,404.15,Organic
+"N-(2-Aminoethyl)ethane-1,2-diamine",NCCNCCN,238.14999999999998,Organic
+Fluoranthene,C1=CC=C2C(=C1)C3=CC=CC4=C3C2=CC=C4,381.15,Organic
+"(2R,3S)-Butane-2,3-diol",C[C@@H](O)[C@H](C)O,306.15,Organic
+"N,N-dimethylglycine",CN(C)CC(=O)O,454.15,Organic
+"1-Hydroxypyrrolidine-2,5-dione",O=C1CCC(=O)N1O,369.65,Organic
+diethoxymethane,CCOCOCC,207.14999999999998,Organic
+epichlorohydrin,C1C(O1)CCl,216.14999999999998,Organic
+4-n-propylphenol,CCCc1ccc(cc1)O,294.15,Organic
+1-naphthylacetic acid,c1ccc2c(c1)cccc2CC(=O)O,403.15,Organic
+"3,5-di-tert-butyl-4-hydroxybenzaldehyde",CC(C)(C)c1cc(cc(c1O)C(C)(C)C)C=O,461.15,Organic
+"2,4,6-Trichlorophenol",C1=C(C=C(C(=C1Cl)O)Cl)Cl,338.15,Organic
+2-Methylpropanenitrile,CC(C)C#N,201.14999999999998,Organic
+3-methylstyrene,Cc1cccc(c1)C=C,191.14999999999998,Organic
+N-(9H-Fluoren-2-yl)acetamide,CC(=O)Nc1ccc2c3ccccc3Cc2c1,467.15,Organic
+tetracyanoethylene,C(#N)C(=C(C#N)C#N)C#N,471.15,Organic
+Triphenylmethanol,OC(c1ccccc1)(c2ccccc2)c3ccccc3,436.15,Organic
+2(5h)-furanone,C1C=CC(=O)O1,277.15,Organic
+"2,3,4-Trichloronitrobenzene",C1=CC(=C(C(=C1[N+](=O)[O-])Cl)Cl)Cl,328.65,Organic
+Heptane,CCCCCCC,182.14999999999998,Organic
+"2,4,5-trifluorobenzoic acid",c1c(c(cc(c1F)F)F)C(=O)O,371.15,Organic
+2-[(4-Hydroxyphenyl)diazenyl]benzoic acid,Oc2ccc(N=Nc1ccccc1C(=O)O)cc2,478.15,Organic
+"4-Methylbenzene-1,2-dithiol",Cc1cc(S)c(S)cc1,304.15,Organic
+"2,3,3-trimethylhexane",CC(C)C(C)(C)CCC,156.14999999999998,Organic
+4-Methylbenzonitrile,N#Cc1ccc(C)cc1,302.15,Organic
+m-nitrobenzonitrile,O=[N+]([O-])c1cc(C#N)ccc1,390.15,Organic
+4-amino-2-methylquinoline,Cc1cc(c2ccccc2n1)N,437.15,Organic
+terpin,CC1(O)CCC(CC1)C(C)(C)O,431.15,Organic
+"2,3-diphenyl-2-cyclopropen-1-one",c1ccc(cc1)c2c(c2=O)c3ccccc3,393.15,Organic
+benzoguanamine,c1ccc(cc1)c2nc(nc(n2)N)N,500.15,Organic
+"2,3,4,5-Tetrachloroanisole",Clc1c(OC)cc(Cl)c(Cl)c1Cl,357.15,Organic
+Heptadecan-1-ol,CCCCCCCCCCCCCCCCCO,330.15,Organic
+1-methyl-2-quinolinone,Cn1c2ccccc2ccc1=O,348.15,Organic
+d-galacturonic acid,OC(C(O)C(O)C(O)C=O)C(=O)O,439.15,Organic
+6-bromohexanoic acid,C(CCC(=O)O)CCBr,307.15,Organic
+"5,10,13-trimethyltetradecahydrospiro[cyclopenta[a]phenanthrene-3,2'-[1,3]dioxolan]-17(2H)-one",O=C1CCC2C3CCC4(C)CC5(OCCO5)CCC4(C)C3CCC12C,431.15,Organic
+propylcyclohexane,CCCC1CCCCC1,178.14999999999998,Organic
+2-Iodophenol,Ic1ccccc1O,311.65,Organic
+ethyl 3-methyl-2-thionoimidazoline-1-carboxylate,CCOC(=O)n1ccn(c1=S)C,397.15,Organic
+"2,3-dimethyl-2-butanol",CC(C)C(C)(C)O,263.15,Organic
+4-iodobenzaldehyde,c1cc(ccc1C=O)I,350.15,Organic
+N-Methylmethanamine,CNC,181.14999999999998,Organic
+4'-chloropropiophenone,CCC(=O)c1ccc(cc1)Cl,308.15,Organic
+2-Methylbut-2-ene,CC=C(/C)C,139.14999999999998,Organic
+3-tert-butyltoluene,Cc1cccc(c1)C(C)(C)C,232.14999999999998,Organic
+"1-(2-thenoyl)-3,3,3-trifluoroacetone",c1cc(sc1)C(=O)CC(=O)C(F)(F)F,316.15,Organic
+o-nitrophenyl_acetate,O=C(C)Oc1ccccc1[N+]([O-])=O,313.15,Organic
+Benzonitrile,N#Cc1ccccc1,260.15,Organic
+"2',4'-dihydroxyacetophenone",CC(=O)c1ccc(cc1O)O,417.15,Organic
+N-Butylbutan-1-amine,CCCCNCCCC,213.14999999999998,Organic
+"piperazine, anhydrous",C1CNCCN1,383.15,Organic
+"1,2,4-trimethyl-5-ethylbenzene",Cc1cc(C)c(C)cc1CC,259.15,Organic
+"1,2,3-trichloro-5-nitrobenzene",c1c(cc(c(c1Cl)Cl)Cl)[N+](=O)[O-],343.15,Organic
+4-acetoxybiphenyl,CC(=O)Oc1ccc(cc1)c2ccccc2,361.15,Organic
+Berkelium,[Bk],1259.15,Element
+"2,5-dichlorothiophene",c1cc(sc1Cl)Cl,232.14999999999998,Organic
+Valeraldehyde,CCCCC=O,181.64999999999998,Organic
+"3,5-dimethoxybenzaldehyde",COc1cc(cc(OC)c1)C=O,320.15,Organic
+Triphenylphosphine,c1ccccc1P(c2ccccc2)c3ccccc3,353.65,Organic
+"1,1-diphenylethane",CC(c1ccccc1)c2ccccc2,255.14999999999998,Organic
+Decan-1-amine,CCCCCCCCCCN,286.15,Organic
+isoprene,CC(=C)C=C,127.14999999999998,Organic
+"2,2,2-trifluoroacetamide",C(=O)(C(F)(F)F)N,346.15,Organic
+2-fluorobenzaldehyde,c1ccc(c(c1)C=O)F,228.14999999999998,Organic
+"3,4-dimethylaniline",Cc1cc(N)ccc1C,324.15,Organic
+9-Vinyl-9H-carbazole,C=Cn3c1ccccc1c2ccccc23,336.15,Organic
+methyl_4-nitrobenzoate,O=[N+]([O-])c1ccc(cc1)C(=O)OC,369.15,Organic
+"1,2-Dimethyl-4-nitrobenzene",Cc1ccc(cc1C)[N+](=O)[O-],303.65,Organic
+1-hexanethiol,CCCCCCS,192.14999999999998,Organic
+Terbutryn,CCNC1=NC(=NC(=N1)SC)NC(C)(C)C,378.15,Organic
+"1,2-dibromopropane",CC(CBr)Br,218.14999999999998,Organic
+4-chromanone,c1ccc2c(c1)C(=O)CCO2,311.15,Organic
+ethoxymethylenemalononitrile,CCOC=C(C#N)C#N,338.15,Organic
+Dimethyl terephthalate,COC(=O)c1ccc(cc1)C(=O)OC,414.15,Organic
+flavone,c1ccc(cc1)c2cc(=O)c3ccccc3o2,370.15,Organic
+2-phenylcyclohexanone,c1ccc(cc1)C2CCCCC2=O,331.15,Organic
+Helium,[He],1.1499999999999773,Element
+"(2R,3R)-2,3-Dihydroxysuccinic acid",O=C(O)[C@H](O)[C@@H](O)C(O)=O,444.15,Organic
+Cyclohexene,C1C=CCCC1,169.14999999999998,Organic
+chlorotriphenylsilane,c1ccc(cc1)[Si](c2ccccc2)(c3ccccc3)Cl,367.15,Organic
+2-chloro-5-methylaniline,Cc1ccc(Cl)c(N)c1,304.15,Organic
+Strontium,[Sr],1042.15,Element
+2-pyrrolidinone,C1CC(=O)NC1,297.15,Organic
+proglumide,CCCN(CCC)C(=O)C(CCC(O)=O)NC(=O)c1ccccc1,415.15,Organic
+2-methoxy-4-methylphenol,Cc1ccc(c(c1)OC)O,279.15,Organic
+"1,2,3-trimethoxybenzene",COc1c(cccc1OC)OC,318.15,Organic
+butyl_phenyl_ether,CCCCOc1ccccc1,254.14999999999998,Organic
+2'-chloroacetanilide,CC(=O)Nc1ccccc1Cl,360.15,Organic
+torsemide,CC(C)NC(=O)NS(=O)(=O)c1cnccc1Nc2cccc(C)c2,436.15,Organic
+4-cyanobenzaldehyde,O=Cc1ccc(C#N)cc1,375.15,Organic
+"1-Ethyl-7-methyl-4-oxo-1,4-dihydro-1,8-naphthyridine-3-carboxylic acid",O=C(O)C2=CN(CC)c1nc(C)ccc1C2=O,502.65,Organic
+"2,4,6-tribromo-3-methylphenol",Cc1c(cc(c(c1Br)O)Br)Br,355.15,Organic
+"2,6-difluorobenzamide",c1cc(c(c(c1)F)C(=O)N)F,420.15,Organic
+"2,4-dimethylpentane",CC(C)CC(C)C,150.14999999999998,Organic
+4-bromobenzyl bromide,c1cc(ccc1CBr)Br,335.15,Organic
+N-butyl formate,CCCCOC=O,181.14999999999998,Organic
+"2,2-dichloroacetophenone",c1ccc(cc1)C(=O)C(Cl)Cl,294.15,Organic
+"3,5-dichloroaniline",Nc1cc(Cl)cc(Cl)c1,326.15,Organic
+Nonan-1-ol,CCCCCCCCCO,266.15,Organic
+ethyl_isovalerate,CC(C)CC(=O)OCC,174.14999999999998,Organic
+"1,3-Diphenylacetone",O=C(Cc1ccccc1)Cc2ccccc2,305.15,Organic
+4-bromobenzoyl chloride,c1cc(ccc1C(=O)Cl)Br,313.15,Organic
+trans-3-hexenoic acid,CC/C=C/CC(=O)O,284.15,Organic
+3-methoxybenzhydrazide,COc1cccc(c1)C(=O)NN,365.15,Organic
+3-undecanone,CCC(=O)CCCCCCCC,286.15,Organic
+"2,4-Difluoro-1-nitrobenzene",Fc1cc(F)ccc1[N+](=O)[O-],282.15,Organic
+"4,4'-dichlorobenzophenone",c1cc(ccc1C(=O)c2ccc(cc2)Cl)Cl,418.15,Organic
+"3,4-Dichloronitrobenzene",C1=CC(=C(C=C1[N+](=O)[O-])Cl)Cl,314.45,Organic
+"2-Thioxodihydropyrimidine-4,6(1H,5H)-dione",O=C1CC(=O)NC(=S)N1,507.15,Organic
+diphenylphosphinic acid,c1ccc(cc1)P(=O)(c2ccccc2)O,468.15,Organic
+4-(Dimethylamino)benzoic acid,CN(C)c1ccc(cc1)C(=O)O,516.15,Organic
+"6-chloro-2,4-dinitroaniline",Nc1c(cc(cc1Cl)[N+]([O-])=O)[N+]([O-])=O,430.15,Organic
+3-methyl-1-pentene,CCC(C)C=C,119.14999999999998,Organic
+"2,2-dimethylpropane",CC(C)(C)C,256.15,Organic
+2-Chlorobenzaldehyde,O=Cc1ccccc1Cl,282.15,Organic
+thiophene-3-carboxylic acid,c1cscc1C(=O)O,412.15,Organic
+Polonium,[Po],527.15,Element
+4-acetylpyridine,CC(=O)c1ccncc1,288.15,Organic
+1-Nitronaphthalene,C1=CC=C2C(=C1)C=CC=C2[N+](=O)[O-],335.15,Organic
+4-ethylpyridine,CCc1ccncc1,182.14999999999998,Organic
+dimethyl isophthalate,COC(=O)c1cccc(c1)C(=O)OC,342.15,Organic
+"3,6-dichloropyridazine",c1cc(nnc1Cl)Cl,341.15,Organic
+Sulfacytine,O=C1N=C(C=CN1CC)NS(=O)(=O)c2ccc(N)cc2,439.65,Organic
+trichlorosilane,[SiH](Cl)(Cl)Cl,146.14999999999998,Organic
+4'-iodoacetophenone,CC(=O)c1ccc(cc1)I,356.15,Organic
+"1,3-dimethyl-2-ethylbenzene",Cc1cccc(C)c1CC,257.15,Organic
+5-aminoquinoline,c1cc(c2cccnc2c1)N,381.15,Organic
+Pentachlorobenzene,C1=C(C(=C(C(=C1Cl)Cl)Cl)Cl)Cl,358.15,Organic
+N-hexyl formate,CCCCCCOC=O,210.14999999999998,Organic
+5-Isopropyl-2-methylphenol,Cc1ccc(cc1O)C(C)C,275.15,Organic
+"2,3-dichloroanisole",Clc1c(OC)cccc1Cl,304.15,Organic
+thenaldine,CN1CCC(CC1)N(Cc2cccs2)c3ccccc3,368.15,Organic
+Lithium,[Li],453.15,Element
+1-methyl-1h-benzotriazole,Cn1c2ccccc2nn1,338.15,Organic
+p-methoxybenzamide,COc1ccc(cc1)C(N)=O,438.15,Organic
+"2,4-dibromoaniline",Brc1cc(Br)c(N)cc1,351.15,Organic
+4-pentenoic acid,C=CCCC(=O)O,251.14999999999998,Organic
+"1,4-dichloro-2-iodobenzene",Clc1ccc(Cl)c(I)c1,294.15,Organic
+Dimethyl sulfoxide,CS(C)=O,291.54999999999995,Organic
+Phenylbutazone,CCCCC1C(=O)N(N(C1=O)C2=CC=CC=C2)C3=CC=CC=C3,380.15,Organic
+4-chlorobenzyl_cyanide,Clc1ccc(CC#N)cc1,304.15,Organic
+Neodymium,[Nd],1283.15,Element
+Lovastatin,CC[C@H](C)C(=O)O[C@H]1C[C@H](C=C2[C@H]1[C@H]([C@H](C=C2)C)CC[C@@H]3C[C@H](CC(=O)O3)O)C,448.15,Organic
+5-Ethyl-2-methylpyridine,CCc1cnc(C)cc1,202.14999999999998,Organic
+tolazamide,Cc1ccc(cc1)S(=O)(=O)NC(=O)NN2CCCCCC2,443.15,Organic
+1-iodooctane,CCCCCCCCI,227.14999999999998,Organic
+oxaprozin,OC(=O)CCc2nc(c1ccccc1)c(o2)c3ccccc3,434.15,Organic
+Bibenzyl,C1=CC=C(C=C1)CCC2=CC=CC=C2,325.15,Organic
+Dysprosium,[Dy],1685.15,Element
+testosterone,CC34CCC1C(CCC2=CC(=O)CCC12C)C3CCC4O,426.15,Organic
+thiophene-2-sulfonyl chloride,c1cc(sc1)S(=O)(=O)Cl,303.15,Organic
+4-aminobenzophenone,c1ccc(cc1)C(=O)c2ccc(cc2)N,396.15,Organic
+"2,4-Di-tert-butylphenol",CC(C)(C)c1cc(ccc1O)C(C)(C)C,327.65,Organic
+(2-Chlorobenzylidene)malononitrile,Clc1ccccc1/C=C(C#N)C#N,368.15,Organic
+1-tetradecanol,CCCCCCCCCCCCCCO,313.15,Organic
+trans-4-phenyl-3-buten-2-one,CC(=O)/C=C/c1ccccc1,314.15,Organic
+1-octadecanethiol,CCCCCCCCCCCCCCCCCCS,305.15,Organic
+4-iodophenetole,CCOc1ccc(cc1)I,301.15,Organic
+diisopropyl_fumarate,CC(C)OC(=O)/C=C/C(=O)OC(C)C,275.15,Organic
+2-chloro-4-nitrophenol,Oc1ccc(cc1Cl)[N+]([O-])=O,379.15,Organic
+"4,4-bis(4-hydroxyphenyl)valeric acid",CC(CCC(=O)O)(c1ccc(cc1)O)c2ccc(cc2)O,446.15,Organic
+2-acetylthiophene,CC(=O)c1cccs1,283.15,Organic
+3-acetamidophenol,Oc1cccc(NC(C)=O)c1,419.15,Organic
+1-pentadecene,CCCCCCCCCCCCCC=C,269.15,Organic
+1-Iodo-2-nitrobenzene,Ic1ccccc1[N+](=O)[O-],323.15,Organic
+Carbon,[C],3773.15,Element
+1-methyl-4-propylbenzene,CCCc1ccc(C)cc1,209.14999999999998,Organic
+4-methyl-trans-2-hexene,CC=CC(C)CC,147.14999999999998,Organic
+1-Naphthol,Oc2cccc1ccccc12,368.15,Organic
+2-Aminoethanol,NCCO,284.15,Organic
+methallatal,C1(=O)C(CC)(CC(=C)C)C(=O)NC(=S)N1,433.15,Organic
+"2,2-difluoroethanol",C(C(F)F)O,245.14999999999998,Organic
+benzoin_methyl_ether,COC(C(=O)c1ccccc1)c2ccccc2,320.15,Organic
+"2,6-Dichlorophenol",Clc1cccc(Cl)c1O,341.65,Organic
+"piperazine, 2,5-dimethyl-, cis-",CC1CNC(C)CN1,387.15,Organic
+acrylic_acid,C=CC(=O)O,286.15,Organic
+tropinone,CN1[C@@H]2CC[C@H]1CC(=O)C2,315.15,Organic
+6-aminonicotinamide,c1cc(ncc1C(=O)N)N,520.15,Organic
+methyl nicotinate,COC(=O)c1cccnc1,315.15,Organic
+phenol,C1=CC=C(C=C1)O,314.15,Organic
+"1,18-octadecanedicarboxylic acid",C(CCCCCCCCCC(=O)O)CCCCCCCCC(=O)O,400.15,Organic
+1-octadecene,CCCCCCCCCCCCCCCCC=C,289.15,Organic
+"2,3-Diphenylacrylic acid",O=C(O)C(=Cc1ccccc1)c1ccccc1,444.15,Organic
+octafluoronaphthalene,c12c(c(c(c(c1F)F)F)F)c(c(c(c2F)F)F)F,360.15,Organic
+2-methylanthraquinone,Cc1ccc2c(c1)C(=O)c3ccccc3C2=O,445.15,Organic
+2-Methoxy-5-nitroaniline,Nc1cc(ccc1OC)[N+]([O-])=O,391.15,Organic
+"thiophene-2,5-dicarboxylic acid",c1cc(sc1C(=O)O)C(=O)O,631.15,Organic
+o-terphenyl,c1ccc(cc1)c2ccccc2c3ccccc3,330.15,Organic
+o-chlorocumene,CC(C)c1ccccc1Cl,199.14999999999998,Organic
+4'-methylpropiophenone,CCC(=O)c1ccc(cc1)C,280.15,Organic
+"3-(chloromethyl)-1,2,4,5-tetramethylbenzene",ClCc1c(c(cc(c1C)C)C)C,342.65,Organic
+diisopropanolamine,CC(CNCC(C)O)O,315.15,Organic
+boc-alanine,O=C(OC(C)(C)C)N[C@H](C(=O)O)C,352.65,Organic
+4-Hydroxybenzoic acid,C1=CC(=CC=C1C(=O)O)O,489.15,Organic
+"2,4,4-trimethylhexane",CC(C)CC(C)(C)CC,160.14999999999998,Organic
+Lauric acid,O=C(O)CCCCCCCCCCC,318.15,Organic
+"1,2-dimethylcyclohexene",CC=1CCCCC=1C,189.14999999999998,Organic
+o-aminobenzamide,O=C(N)c1ccccc1N,386.15,Organic
+"2,3,3-trimethyl-1-butene",C=C(C)C(C)(C)C,163.14999999999998,Organic
+"2,4-diaminotoluene",Nc1cc(N)c(C)cc1,370.15,Organic
+methyl 4-chloro-3-nitrobenzoate,COC(=O)c1ccc(c(c1)[N+](=O)[O-])Cl,353.15,Organic
+"(2,3,6-Trichlorophenyl)acetic acid",Clc1c(CC(=O)O)c(Cl)ccc1Cl,429.15,Organic
+N-bromoacetamide,CC(=O)NBr,377.15,Organic
+"N,N'-dibenzylethylenediamine",c1ccc(cc1)CNCCNCc2ccccc2,297.15,Organic
+4-chloro-3-nitrobenzotrifluoride,c1cc(c(cc1C(F)(F)F)[N+](=O)[O-])Cl,270.15,Organic
+2-methoxyethyl_acetate,CC(=O)OCCOC,208.14999999999998,Organic
+Dimethyl malonate,O=C(OC)CC(=O)OC,211.14999999999998,Organic
+"2,6-Dimethylmorpholine",CC1CNCC(C)O1,188.14999999999998,Organic
+3-(trifluoromethyl)benzophenone,c1ccc(cc1)C(=O)c2cccc(c2)C(F)(F)F,325.15,Organic
+1-methylcyclopentanol,CC1(O)CCCC1,310.15,Organic
+thialbarbital,C=CCC2(C1CCCC=C1)C(=O)NC(=S)NC2=O,421.15,Organic
+p-methylsulfonylamphenicol,O=S(C)(=O)c1ccc(cc1)C(O)C(CO)NC(=O)C(Cl)Cl,438.15,Organic
+rhodanine,C1C(=O)NC(=S)S1,442.15,Organic
+N-methylformanilide,CN(C=O)c1ccccc1,284.15,Organic
+bromodichloromethane,BrC(Cl)Cl,218.14999999999998,Organic
+3-brombenzophenone,c1ccc(cc1)C(=O)c2cccc(c2)Br,349.15,Organic
+4-isopropylbenzoic acid,CC(C)c1ccc(cc1)C(=O)O,392.15,Organic
+"3,3-dimethylbutyric acid",CC(C)(C)CC(=O)O,279.15,Organic
+"1,4-dibromonaphthalene",c1ccc2c(c1)c(ccc2Br)Br,354.15,Organic
+2-Aminobenzoic acid,C1=CC=C(C(=C1)C(=O)O)N,417.15,Organic
+4-benzoylbiphenyl,c1ccc(cc1)c2ccc(cc2)C(=O)c3ccccc3,374.15,Organic
+"2,6-dimethoxynaphthalene",COc1ccc2cc(ccc2c1)OC,426.15,Organic
+"1,1,1-Trichloroethane",CC(Cl)(Cl)Cl,240.14999999999998,Organic
+3-Bromobenzoic acid,C1=CC(=CC(=C1)Br)C(=O)O,430.15,Organic
+tert-Butyl benzenecarboperoxoate,CC(C)(C)OOC(=O)c1ccccc1,281.15,Organic
+10-undecenoic acid,C=CCCCCCCCCC(=O)O,297.15,Organic
+cyclooctene,C1CC=CCCCC1,257.15,Organic
+cholic acid,C[C@H](CCC(=O)O)[C@H]1CC[C@@H]2[C@@]1([C@H](C[C@H]3[C@H]2[C@@H](C[C@H]4[C@@]3(CC[C@H](C4)O)C)O)O)C,474.15,Organic
+"4-amino-1,2,4-triazole",c1nncn1N,359.15,Organic
+Chromium,[Cr],2130.15,Element
+"2-Methyl-1-nitro-9,10-anthraquinone",O=[N+]([O-])c1c(C)ccc2C(=O)c3ccccc3C(=O)c12,541.15,Organic
+2-Fluorobiphenyl,Fc2ccccc2c1ccccc1,346.65,Organic
+Resorcinol,Oc1cccc(O)c1,384.15,Organic
+trans-4-methoxycinnamic acid,COc1ccc(cc1)/C=C/C(=O)O,446.15,Organic
+4-methyloctane,CC(CCC)CCCC,160.14999999999998,Organic
+2-hydroxy-4-n-octyloxybenzophenone,CCCCCCCCOc1ccc(c(c1)O)C(=O)c2ccccc2,321.15,Organic
+"4-Amino-1,5-dimethyl-2-phenyl-1,2-dihydro-3H-pyrazol-3-one",O=C2C(N)=C(C)N(C)N2c1ccccc1,380.15,Organic
+isobutyrophenone,CC(C)C(=O)c1ccccc1,274.15,Organic
+Diflunisal,OC(=O)c1cc(ccc1O)c2ccc(F)cc2F,488.65,Organic
+m-nitroanisole,COc1cccc(c1)[N+]([O-])=O,311.15,Organic
+p-toluoyl chloride,Cc1ccc(cc1)C(=O)Cl,271.15,Organic
+"2,4-Dihydroxybenzaldehyde",O=Cc1ccc(O)cc1O,409.15,Organic
+bis(trimethylsilyl)acetylene,C[Si](C)(C)C#C[Si](C)(C)C,295.15,Organic
+4-Hydroxy-3-methoxybenzaldehyde,Oc1ccc(cc1OC)C=O,355.15,Organic
+2-hydroxy-5-nitrobenzaldehyde,c1cc(c(cc1[N+](=O)[O-])C=O)O,398.15,Organic
+morazone,CC1C(OCCN1Cc3c(C)n(C)n(c2ccccc2)c3=O)c4ccccc4,422.15,Organic
+"1,7-heptanediol",C(CCCO)CCCO,291.15,Organic
+"1,4-difluoro-2-nitrobenzene",c1cc(c(cc1F)[N+](=O)[O-])F,261.15,Organic
+"2,3,5-trimethylphenol",Cc1cc(c(c(c1)O)C)C,367.15,Organic
+5-nitro-2-furaldehyde,c1cc(oc1C=O)[N+](=O)[O-],309.15,Organic
+2-naphthoic acid,c1ccc2cc(ccc2c1)C(=O)O,457.15,Organic
+cyanoacetamide,C(C#N)C(=O)N,393.15,Organic
+aspartic acid,C(C(C(=O)O)N)C(=O)O,548.15,Organic
+ethyl chloroformate,CCOC(=O)Cl,192.14999999999998,Organic
+Lead,[Pb],600.15,Element
+4-Methoxybenzoic acid,COc1ccc(cc1)C(=O)O,456.65,Organic
+Atrazine,CC/N=C/1\N/C(=N/C(C)C)/NC(=N1)Cl,450.15,Organic
+indole-3-carbonitrile,c1ccc2c(c1)c(c[nH]2)C#N,453.15,Organic
+Selenium,[Se],490.15,Element
+Butyl 4-hydroxybenzoate,CCCCOC(=O)C1=CC=C(C=C1)O,342.15,Organic
+3-bromobenzhydrazide,c1cc(cc(c1)Br)C(=O)NN,429.15,Organic
+4-phenyl-3-thiosemicarbazide,c1ccc(cc1)NC(=S)NN,411.15,Organic
+p-quaterphenyl,c1ccc(cc1)c2ccc(cc2)c3ccc(cc3)c4ccccc4,590.15,Organic
+2-hydroxyphenylacetic acid,c1ccc(c(c1)CC(=O)O)O,419.15,Organic
+2-methyl-1-octene,C=C(C)CCCCCC,195.14999999999998,Organic
+Octadecan-1-amine,CCCCCCCCCCCCCCCCCCN,329.15,Organic
+2-Chloropropane,CC(C)Cl,155.14999999999998,Organic
+4-bromothiophenol,c1cc(ccc1S)Br,348.15,Organic
+Aminohippurate,O=C(NCC(=O)O)c1ccc(N)cc1,472.65,Organic
+2-nitrobenzamide,c1ccc(c(c1)C(=O)N)[N+](=O)[O-],449.15,Organic
+"2,4-dimethoxybenzaldehyde",COc1cc(ccc1C=O)OC,345.15,Organic
+Butan-1-ol,CCCCO,184.14999999999998,Organic
+4-benzoylpyridine,c1ccc(cc1)C(=O)c2ccncc2,343.15,Organic
+Methyl 4-formylbenzoate,COC(=O)c1ccc(cc1)C=O,334.15,Organic
+"4'-Phenyl-3H,3'H-spiro[2-benzofuran-1,2'-furan]-3,3'-dione",O=C4OC1(OC=C(C1=O)c2ccccc2)c3ccccc34,428.15,Organic
+"1,4-dimethyl-2-ethylbenzene",Cc1ccc(C)cc1CC,219.14999999999998,Organic
+"1,trans-3-pentadiene",C=CC=CC,186.14999999999998,Organic
+2-methoxybiphenyl,COc1ccccc1c2ccccc2,303.15,Organic
+"4-Hydroxy-3,5-dimethoxybenzoic acid",COc1cc(cc(OC)c1O)C(=O)O,478.15,Organic
+2-Oxopropanoic acid,CC(=O)C(=O)O,285.15,Organic
+Nonacosane,CCCCCCCCCCCCCCCCCCCCCCCCCCCCC,339.15,Organic
+2-chlorotoluene,Cc1ccccc1Cl,237.14999999999998,Organic
+"2,3,4-trimethyl-2-pentene",C/C(C)=C(/C)C(C)C,160.14999999999998,Organic
+m-chlorophenylacetic_acid,Clc1cc(CC(=O)O)ccc1,351.15,Organic
+4-fluoro-3-nitroaniline,c1cc(c(cc1N)[N+](=O)[O-])F,369.15,Organic
+1-Cyanoguanidine,N=C(N)NC#N,481.15,Organic
+dibenzyl sulfide,c1ccc(cc1)CSCc2ccccc2,322.15,Organic
+p-nitrobenzonitrile,O=[N+]([O-])c1ccc(C#N)cc1,422.15,Organic
+"4,4'-diacetoxybiphenyl",CC(=O)Oc1ccc(cc1)c2ccc(cc2)OC(=O)C,437.15,Organic
+3-hexanone,CCCC(=O)CC,218.14999999999998,Organic
+4-cyclohexylaniline,Nc1ccc(cc1)C2CCCCC2,326.15,Organic
+"1,1-dimethylcyclohexane",CC1(C)CCCCC1,240.14999999999998,Organic
+4-(bromomethyl)benzoic acid,c1cc(ccc1CBr)C(=O)O,498.15,Organic
+methdilazine,CN1CCC(C1)CN3c2ccccc2Sc4ccccc34,360.15,Organic
+methyl 5-chloro-2-nitrobenzoate,COC(=O)c1cc(ccc1[N+](=O)[O-])Cl,322.15,Organic
+3-methyl-1-butyne,C#CC(C)C,183.14999999999998,Organic
+"4,4-dimethylcyclohexene",CC1(C)CC=CCC1,199.14999999999998,Organic
+"1,4-Dimethoxybenzene",COc1ccc(OC)cc1,331.15,Organic
+m-bromoiodobenzene,Ic1cccc(Br)c1,264.15,Organic
+o-bromobenzaldehyde,O=Cc1ccccc1Br,295.15,Organic
+4-Benzoylbenzoic acid,OC(=O)c1ccc(cc1)C(=O)c2ccccc2,471.15,Organic
+3-methylisoquinoline,[nH0]1cc2ccccc2cc1C,336.15,Organic
+o-chlorobenzamide,O=C(N)c1ccccc1Cl,416.15,Organic
+Bromoethene,BrC=C,134.14999999999998,Organic
+4-aminopyridine,c1cnccc1N,432.15,Organic
+"(1,2-dibromoethyl)benzene",c1ccc(cc1)C(CBr)Br,345.15,Organic
+2-phenylbenzothiazole,c1ccc(cc1)c2nc3ccccc3s2,387.15,Organic
+3'-nitroacetanilide,CC(=O)Nc1cccc(c1)[N+](=O)[O-],425.15,Organic
+4-Methylbenzoic acid,CC1=CC=C(C=C1)C(=O)O,454.15,Organic
+9-nitroanthracene,c1ccc2c(c1)cc3ccccc3c2[N+](=O)[O-],414.15,Organic
+Diphenyl carbonate,O=C(Oc1ccccc1)Oc2ccccc2,352.15,Organic
+3-acetylbenzonitrile,CC(=O)c1cccc(c1)C#N,372.15,Organic
+Tetrachloromethane,ClC(Cl)(Cl)Cl,250.14999999999998,Organic
+oxazepam,OC3N=C(c1ccccc1)c2cc(Cl)ccc2NC3=O,478.15,Organic
+2-acetylbenzoic_acid,OC(=O)c1ccccc1C(C)=O,389.15,Organic
+methyl_4-methoxybenzoate,COc1ccc(cc1)C(=O)OC,323.15,Organic
+"O,O-Dimethyl O-[3-methyl-4-(methylsulfanyl)phenyl] phosphorothioate",Cc1cc(ccc1SC)OP(=S)(OC)OC,280.15,Organic
+Osmium,[Os],3318.15,Element
+2-fluoroethanol,C(CF)O,246.14999999999998,Organic
+amphotalide,Nc3ccc(OCCCCCN2C(=O)c1ccccc1C2=O)cc3,386.15,Organic
+1-Phenylthiourea,S=C(N)Nc1ccccc1,422.15,Organic
+Isopentane,CC(C)CC,113.14999999999998,Organic
+5-tert-butyl-m-xylene,Cc1cc(cc(c1)C(C)(C)C)C,251.14999999999998,Organic
+Chloroethane,CCCl,134.14999999999998,Organic
+"2,2,3,4,4-pentamethylpentane",CC(C)(C)C(C)C(C)(C)C,234.14999999999998,Organic
+5-fluoro-2-nitrophenol,c1cc(c(cc1F)O)[N+](=O)[O-],306.15,Organic
+"2,6-Dimethyl-1,4-benzoquinone",O=C1C=C(C)C(=O)C(C)=C1,343.15,Organic
+ethylcyclopropane,CCC1CC1,124.14999999999998,Organic
+"1,1,2,2-Tetrachloroethane",ClC(Cl)C(Cl)Cl,230.14999999999998,Organic
+Thalidomide,C1CC(=O)NC(=O)C1N2C(=O)C3=CC=CC=C3C2=O,548.15,Organic
+terbutaline,CC(C)(C)NCC(O)c1cc(O)cc(O)c1,392.15,Organic
+1-tetralone,c1ccc2c(c1)CCCC2=O,280.15,Organic
+2-undecanol,CCCCCCCCCC(C)O,275.15,Organic
+"1,3-Dimethyl-2-nitrobenzene",Cc1cccc(C)c1[N+](=O)[O-],288.15,Organic
+probarbital,O=C1NC(=O)NC(=O)C1(C(C)C)CC,476.15,Organic
+Benzamide,NC(=O)c1ccccc1,400.15,Organic
+albendazole,CCCSc1ccc2c(c1)nc([nH]2)NC(=O)OC,482.15,Organic
+Actinium,[Ac],1323.15,Element
+"1,3-dimethyl-2-imidazolidinone",CN1CCN(C1=O)C,281.15,Organic
+Cesium,[Cs],302.15,Element
+ethyl 3-methyl-1h-pyrazole-5-carboxylate,CCOC(=O)c1cc(n[nH]1)C,355.15,Organic
+4-aminopyrimidine,c1cncnc1N,423.15,Organic
+4-bromophenyl isothiocyanate,c1cc(ccc1N=C=S)Br,331.15,Organic
+"4,4'-diaminodiphenyl sulfone",c1cc(ccc1N)S(=O)(=O)c2ccc(cc2)N,450.15,Organic
+"2',6'-dimethoxyacetophenone",CC(=O)c1c(cccc1OC)OC,343.15,Organic
+trimethylacetylacetonitrile,CC(C)(C)C(=O)CC#N,341.15,Organic
+Butyraldehyde,CCCC=O,177.14999999999998,Organic
+2-ethyl-1-butene,CCC(=C)CC,141.14999999999998,Organic
+4-fluorobenzotrifluoride,c1cc(ccc1C(F)(F)F)F,231.14999999999998,Organic
+pentafluorophenylhydrazine,c1(c(c(c(c(c1F)F)F)F)F)NN,349.15,Organic
+"2,4,5,6-Tetrafluoroisophthalonitrile",Fc1c(C#N)c(F)c(C#N)c(F)c1F,352.15,Organic
+4-iodobenzenesulfonyl chloride,c1cc(ccc1S(=O)(=O)Cl)I,355.15,Organic
+"1,3-Thiazolidine-4-carboxylic acid",O=C(O)C1CSCN1,468.15,Organic
+"N,N',N''-triphenylguanidine",c1ccc(cc1)NC(=Nc2ccccc2)Nc3ccccc3,417.15,Organic
+Pentachloronitrobenzene,C1(=C(C(=C(C(=C1Cl)Cl)Cl)Cl)Cl)[N+](=O)[O-],417.15,Organic
+Francium,[Fr],300.15,Element
+cyclohexanecarboxylic acid,C1CCC(CC1)C(=O)O,304.15,Organic
+Pentobarbital,O=C1NC(=O)NC(=O)C1(CC)C(C)CCC,402.65,Organic
+6-chloroindole,c1cc(cc2c1cc[nH]2)Cl,362.15,Organic
+molindone,CCc2c(C)[nH]c3CCC(CN1CCOCC1)C(=O)c23,453.15,Organic
+methyl carbazate,COC(=O)NN,345.15,Organic
+"2,4-Dinitro-N-phenylaniline",[O-][N+](=O)c2ccc(Nc1ccccc1)c(c2)[N+]([O-])=O,433.15,Organic
+exo-2-endo-3-norbornanediol,OC2C1CCC(C1)C2O,414.15,Organic
+2-phenylquinoline-4-carboxylic acid,c1ccc(cc1)c2cc(c3ccccc3n2)C(=O)O,488.15,Organic
+Lutetium,[Lu],1929.15,Element
+2-Methylpropanal,CC(C)C=O,208.14999999999998,Organic
+"methyl_3,5-dimethoxybenzoate",COc1cc(cc(OC)c1)C(=O)OC,316.15,Organic
+"1,2-diethoxybenzene",CCOc1ccccc1OCC,317.15,Organic
+bromoacetic acid,C(C(=O)O)Br,320.15,Organic
+9-fluorenylmethanol,c1ccc2c(c1)-c3ccccc3C2CO,377.15,Organic
+Terebinic Acid,O=C1OC(C)(C)C(C1)C(=O)O,449.15,Organic
+sebacoyl chloride,C(CCCCC(=O)Cl)CCCC(=O)Cl,268.15,Organic
+"2,4-dimethyl-2-pentene",CC(C)=C/C(C)C,145.14999999999998,Organic
+2-chlorothiophene,c1cc(sc1)Cl,201.14999999999998,Organic
+Hydrogen,[H],14.149999999999977,Element
+Phenindione,O=C2c1ccccc1C(=O)C2c3ccccc3,422.65,Organic
+2-nitroresorcinol,c1cc(c(c(c1)O)[N+](=O)[O-])O,356.15,Organic
+mono-methyl_terephthalate,COC(=O)c1ccc(cc1)C(=O)O,494.15,Organic
+4-chlorophenyl isothiocyanate,c1cc(ccc1N=C=S)Cl,318.15,Organic
+"4-bromo-n,n-dimethylaniline",CN(C)c1ccc(Br)cc1,328.15,Organic
+"1,6-dicyanohexane",N#CCCCCCCC#N,270.15,Organic
+cyclodecanone,O=C1CCCCCCCCC1,297.15,Organic
+2-hydroxyisobutyric acid,CC(C)(C(=O)O)O,352.15,Organic
+p-bromobenzyl alcohol,OCc1ccc(Br)cc1,349.15,Organic
+"2,5-dimethyl-2,4-hexadiene",C/C(C)=CC=C(/C)C,286.15,Organic
+Hafnium,[Hf],2423.15,Element
+"5,6-dimethylbenzimidazole",Cc1cc2c(cc1C)nc[nH]2,477.15,Organic
+N-acetyl-l-cysteine,CC(=O)N[C@@H](CS)C(=O)O,383.15,Organic
+4-bromomandelic acid,c1cc(ccc1C(C(=O)O)O)Br,390.15,Organic
+decanoyl chloride,CCCCCCCCCC(=O)Cl,238.14999999999998,Organic
+"2,4,5-trichlorophenol",Clc1cc(O)c(Cl)cc1Cl,342.15,Organic
+"2,5-dimethylphenol",Cc1ccc(c(c1)O)C,349.15,Organic
+"1,3-propanediol",OCCCO,246.14999999999998,Organic
+4-chloro-2-nitrotoluene,Cc1ccc(Cl)cc1[N+]([O-])=O,312.15,Organic
+"9,10-Diphenylanthracene",c1cccc4c1c(c2ccccc2c4c3ccccc3)c5ccccc5,522.15,Organic
+N-hexatriacontane,CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC,349.15,Organic
+Nickel,[Ni],1726.15,Element
+"3,3-dimethyl-2-butanol",CC(C(C)(C)C)O,278.15,Organic
+Fentiazac,C1=CC=C(C=C1)C2=NC(=C(S2)CC(=O)O)C3=CC=C(C=C3)Cl,434.15,Organic
+Bismuth,[Bi],544.15,Element
+Fluorodifen,C1=CC(=CC=C1[N+](=O)[O-])OC2=C(C=C(C=C2)C(F)(F)F)[N+](=O)[O-],363.15,Organic
+"17-(1,5-dimethylhexyl)-10,13-dimethylperhydrocyclopenta[a]phenanthrene-3,5,6-triol",OC1CCC2(C)C3CCC4(C)C(CCC4C(C)CCCC(C)C)C3CC(O)C2(O)C1,510.15,Organic
+Pyrazine,c1cnccn1,328.15,Organic
+4-phenylbutyric acid,c1ccc(cc1)CCCC(=O)O,324.15,Organic
+spermine,C(CCNCCCN)CNCCCN,302.15,Organic
+omeprazole,COc2ccc1[nH]c(nc1c2)S(=O)Cc3ncc(C)c(OC)c3C,429.15,Organic
+"1,3-Dichlorobenzene",Clc1cccc(Cl)c1,248.34999999999997,Organic
+"1,2,3-tribromopropane",C(C(CBr)Br)Br,290.15,Organic
+propylcyclopentane,CCCC1CCCC1,156.14999999999998,Organic
+Nitrogen,[N],63.14999999999998,Element
+2-methylnonane,CC(C)CCCCCCC,198.14999999999998,Organic
+Propanoic anhydride,CCC(=O)OC(=O)CC,228.14999999999998,Organic
+"1-bromo-2,3,5,6-tetramethylbenzene",Cc1cc(c(c(c1C)Br)C)C,333.15,Organic
+"N'',N'''-Diphenylcarbonohydrazide",O=C(NNc1ccccc1)NNc2ccccc2,446.15,Organic
+indole-3-butyric acid,c1ccc2c(c1)c(c[nH]2)CCCC(=O)O,396.15,Organic
+julolidine,c1cc2c3c(c1)CCCN3CCC2,308.15,Organic
+bromotrichloromethane,C(Cl)(Cl)(Cl)Br,267.15,Organic
+"Tricyclo[6.2.1.0~2,7~]undeca-4,9-diene-3,6-dione",O=C1C=CC(=O)C2C3C=CC(C3)C12,346.15,Organic
+"3,5-dibromosalicylaldehyde",c1c(cc(c(c1C=O)O)Br)Br,356.15,Organic
+cyanoacetic acid,C(C#N)C(=O)O,340.15,Organic
+Iodoform,IC(I)I,394.65,Organic
+"2,5-dichlorophenol",Clc1ccc(Cl)c(O)c1,330.15,Organic
+4-nitrophenyl isocyanate,c1cc(ccc1N=C=O)[N+](=O)[O-],331.15,Organic
+p-bromochlorobenzene,Clc1ccc(Br)cc1,340.15,Organic
+D-galactose,C([C@H]([C@@H]([C@@H]([C@H](C=O)O)O)O)O)O,439.15,Organic
+Dodecyl(dimethyl)amine oxide,C[N+]([O-])(C)CCCCCCCCCCCC,405.65,Organic
+"1,7-dihydroxynaphthalene",c1cc2ccc(cc2c(c1)O)O,455.15,Organic
+Hexan-1-amine,CCCCCCN,250.14999999999998,Organic
+dibenzosuberone,c1ccc2c(c1)CCc3ccccc3C2=O,306.15,Organic
+"4,4'-(1,1-Dioxido-3H-2,1-benzoxathiole-3,3-diyl)bis(2-bromo-6-methylphenol)",Cc1cc(cc(Br)c1O)C3(OS(=O)(=O)c2ccccc23)c4cc(C)c(O)c(Br)c4,514.15,Organic
+"1,3,5-Trinitro-1,3,5-triazinane",O=[N+]([O-])N1CN(CN(C1)[N+]([O-])=O)[N+]([O-])=O,478.15,Organic
+4-hydroxyacetophenone,O=C(C)c1ccc(O)cc1,381.15,Organic
+"2,2,4,4,6,6-Hexamethyl-1,3,5,2,4,6-trioxatrisilinane",C[Si]1(C)O[Si](C)(C)O[Si](C)(C)O1,333.15,Organic
+2-Methylbenzoic acid,CC1=CC=CC=C1C(=O)O,381.15,Organic
+theophylline-7-acetic acid,Cn1c2c(c(=O)n(c1=O)C)n(cn2)CC(=O)O,543.15,Organic
+2-hexyne,CCCC#CC,183.14999999999998,Organic
+Fluorene,C1C2=CC=CC=C2C3=CC=CC=C31,389.15,Organic
+apocynin,Oc1ccc(cc1OC)C(C)=O,387.65,Organic
+Dimethyl carbonate,O=C(OC)OC,274.15,Organic
+2-chloro-5-nitrobenzoic_acid,OC(=O)c1cc(ccc1Cl)[N+]([O-])=O,439.15,Organic
+"2,2,2-Trichloro-1,1-bis(4-chlorophenyl)ethanol",OC(c1ccc(Cl)cc1)(c2ccc(Cl)cc2)C(Cl)(Cl)Cl,351.65,Organic
+benzyl methyl ether,COCc1ccccc1,220.14999999999998,Organic
+lorazepam,OC3N=C(c1ccccc1Cl)c2cc(Cl)ccc2NC3=O,439.15,Organic
+4-(Dimethylamino)benzaldehyde,CN(C)c1ccc(C=O)cc1,347.15,Organic
+Fenbufen,C1=CC=C(C=C1)C2=CC=C(C=C2)C(=O)CCC(=O)O,459.15,Organic
+"2,5-dimethylbenzoic acid",Cc1ccc(c(c1)C(=O)O)C,407.15,Organic
+3-Methoxybenzoic acid,COC1=CC=CC(=C1)C(=O)O,379.15,Organic
+D-Ribitol,O[C@@H](CO)[C@H](O)[C@H](O)CO,375.15,Organic
+Pentafluorophenol,Fc1c(F)c(F)c(F)c(O)c1F,308.15,Organic
+ethyl 3-amino-1h-pyrazole-4-carboxylate,CCOC(=O)c1c[nH]nc1N,379.15,Organic
+2-chloroacetamide,C(C(=O)N)Cl,391.15,Organic
+hydroflumethiazide,NS(=O)(=O)c2cc1c(NCNS1(=O)=O)cc2C(F)(F)F,545.15,Organic
+piperine,c1cc2c(cc1/C=C/C=C/C(=O)N3CCCCC3)OCO2,404.15,Organic
+"3,5-dimethylbenzoic acid",Cc1cc(cc(c1)C(=O)O)C,443.15,Organic
+Undecanoic acid,O=C(O)CCCCCCCCCC,301.65,Organic
+"2,4-dichlorobenzyl alcohol",c1cc(c(cc1Cl)Cl)CO,332.15,Organic
+4-acetylbiphenyl,CC(=O)c1ccc(cc1)c2ccccc2,393.15,Organic
+benzofuroxan,c1ccc2c(c1)no[n+]2[O-],342.15,Organic
+secobarbital,O=C1NC(=O)NC(=O)C1(CC=C)C(C)CCC,368.15,Organic
+1-hexadecanethiol,CCCCCCCCCCCCCCCCS,294.15,Organic
+"N,N-dimethyl-4-nitroaniline",CN(C)c1ccc(cc1)[N+](=O)[O-],438.15,Organic
+"3,5-dichlorosalicylic acid",c1c(cc(c(c1C(=O)O)O)Cl)Cl,497.15,Organic
+Docosane,CCCCCCCCCCCCCCCCCCCCCC,315.15,Organic
+Benzaldehyde,O=Cc1ccccc1,217.14999999999998,Organic
+"4,4'-bipyridine",c1cnccc1c2ccncc2,386.15,Organic
+"1,4-Dichlorobutane",ClCCCCCl,235.14999999999998,Organic
+1-Nitro-3-vinylbenzene,O=[N+]([O-])c1cc(C=C)ccc1,268.15,Organic
+2-benzoxazolinone,c1ccc2c(c1)[nH]c(=O)o2,413.15,Organic
+o-iodobenzyl_alcohol,OCc1ccccc1I,365.15,Organic
+o-bromoaniline,Nc1ccccc1Br,303.15,Organic
+"2,4,6-triiodophenol",Ic1cc(I)c(O)c(I)c1,431.15,Organic
+4-Chloro-2-isopropyl-5-methylphenol,Oc1cc(C)c(Cl)cc1C(C)C,332.15,Organic
+"1,3,5-Trichloro-2-methoxybenzene",COc1c(Cl)cc(Cl)cc1Cl,334.15,Organic
+Dimethyl phthalate,COC(=O)c1ccccc1C(=O)OC,275.15,Organic
+1-propanethiol,CCCS,160.14999999999998,Organic
+Curium,[Cm],1613.15,Element
+"1,3,5-Tribromobenzene",C1=C(C=C(C=C1Br)Br)Br,395.15,Organic
+"2-iodo-1,3-dimethylbenzene",Cc1cccc(C)c1I,284.15,Organic
+Einsteinium,[Es],1133.15,Element
+3-cyanobenzaldehyde,O=Cc1cccc(C#N)c1,350.15,Organic
+"1,4-diethoxybenzene",CCOc1ccc(cc1)OCC,343.15,Organic
+"3,3,4-trimethylhexane",CC(CC)C(C)(C)CC,172.14999999999998,Organic
+"3,3-dimethyl-1-pentene",C=CC(C)(C)CC,139.14999999999998,Organic
+1-{[2-(4-Ethoxyphenyl)-2-methylpropoxy]methyl}-3-phenoxybenzene,CCOc1ccc(cc1)C(C)(C)COCc3cc(Oc2ccccc2)ccc3,309.15,Organic
+Mesitylene,Cc1cc(C)cc(C)c1,228.14999999999998,Organic
+"1,5-difluoro-2,4-dinitrobenzene",c1c(c(cc(c1[N+](=O)[O-])F)F)[N+](=O)[O-],347.15,Organic
+Henicosane,CCCCCCCCCCCCCCCCCCCCC,312.15,Organic
+"cyclopentane, 1,2,3-trimethyl-, (1.alpha.,2.alph",CC1CCC(C)C1C,156.74999999999997,Organic
+phenopyrazone,O=C1NN(C(=O)C1c2ccccc2)c3ccccc3,506.15,Organic
+N-(Butylcarbamoyl)-4-methylbenzenesulfonamide,Cc1ccc(cc1)S(=O)(=O)NC(=O)NCCCC,401.65,Organic
+3-nitrobenzamide,c1cc(cc(c1)[N+](=O)[O-])C(=O)N,415.15,Organic
+succinimide,C1CC(=O)NC1=O,397.15,Organic
+1-octanol,CCCCCCCCO,257.15,Organic
+"1,4-phenylene diisothiocyanate",c1cc(ccc1N=C=S)N=C=S,404.15,Organic
+3-hydroxy-4-methoxybenzoic acid,COc1ccc(cc1O)C(=O)O,526.15,Organic
+2-Ethoxyethyl acetate,CC(=O)OCCOCC,211.14999999999998,Organic
+"4,4'-difluorobenzophenone",c1cc(ccc1C(=O)c2ccc(cc2)F)F,381.15,Organic
+4-(trifluoromethoxy)benzoic acid,c1cc(ccc1C(=O)O)OC(F)(F)F,426.15,Organic
+"1,1,1,2-tetrachloropropane",CC(Cl)C(Cl)(Cl)Cl,208.14999999999998,Organic
+Triacontane,CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC,339.15,Organic
+2-Methyl-4-nitro-1H-imidazole,[O-][N+](=O)c1cnc(C)n1,526.15,Organic
+Cyclodecanol,OC1CCCCCCCCC1,313.0,Organic
+4-nitrophenyl isothiocyanate,c1cc(ccc1N=C=S)[N+](=O)[O-],381.15,Organic
+3-Chloro-4-methylaniline,Nc1cc(Cl)c(C)cc1,299.15,Organic
+3-ethoxy-4-hydroxybenzaldehyde,CCOc1cc(ccc1O)C=O,350.15,Organic
+"N,N-dimethyl-3-nitroaniline",CN(C)c1cccc(c1)[N+](=O)[O-],332.15,Organic
+N-butylurea,CCCCNC(=O)N,368.15,Organic
+octyl_cyanide,CCCCCCCCC#N,239.14999999999998,Organic
+"2,3-dimethylbenzoic acid",Cc1cccc(c1C)C(=O)O,418.15,Organic
+Butylcyclohexane,CCCCC1CCCCC1,198.14999999999998,Organic
+4-picoline n-oxide,Cc1cc[n+](cc1)[O-],457.15,Organic
+1-(Pyridin-2-yldiazenyl)-2-naphthol,Oc2ccc3ccccc3c2N=Nc1ccccn1,412.65,Organic
+1-(2-hydroxyethyl)piperidine,C1CCN(CC1)CCO,289.15,Organic
+"2,6-di-tert-butyl-p-benzoquinone",CC(C)(C)C1=CC(=O)C=C(C1=O)C(C)(C)C,340.15,Organic
+"2,4,4-trimethyl-2-pentene",CC(=CC(C)(C)C)C,167.14999999999998,Organic
+2-fluorobenzoyl chloride,c1ccc(c(c1)C(=O)Cl)F,278.15,Organic
+dibenzyl succinate,c1ccc(cc1)COC(=O)CCC(=O)OCc2ccccc2,318.15,Organic
+Dibutyl sulfide,CCCCSCCCC,193.14999999999998,Organic
+chlordiazepoxide,Clc1ccc2N=C(C[N+]([O-])=C(c2c1)c3ccccc3)NC,509.15,Organic
+1-chlorononane,CCCCCCCCCCl,234.14999999999998,Organic
+allylmalonic acid,C=CCC(C(=O)O)C(=O)O,377.15,Organic
+"3,3-Bis(4-hydroxy-5-isopropyl-2-methylphenyl)-2-benzofuran-1(3H)-one",CC(C)c1cc(c(C)cc1O)C3(OC(=O)c2ccccc23)c4cc(C(C)C)c(O)cc4C,523.15,Organic
+2-methylimidazole,Cc1[nH]ccn1,416.15,Organic
+"2,4-Diisocyanato-1-methylbenzene",O=C=N/c1cc(ccc1C)N=C=O,293.65,Organic
+methoxyacetic acid,COCC(=O)O,281.15,Organic
+N-phenylglycine ethyl ester,CCOC(=O)CNc1ccccc1,330.15,Organic
+Fluorobenzene,Fc1ccccc1,233.14999999999998,Organic
+N-octane,CCCCCCCC,216.14999999999998,Organic
+9-Methylanthracene,CC1=C2C=CC=CC2=CC3=CC=CC=C13,351.15,Organic
+Iodoacetic acid,ICC(=O)O,354.15,Organic
+cocaine,CN3[C@H]1CC[C@@H]3[C@H]([C@H](C1)OC(=O)c2ccccc2)C(=O)OC,371.15,Organic
+3-Methylbutan-1-ol,CC(C)CCO,156.14999999999998,Organic
+9-hexadecenoic acid,O=C(O)CCCCCCCC=CCCCCCC,273.65,Organic
+triphenylsilane,c1ccc(cc1)[SiH](c2ccccc2)c3ccccc3,316.15,Organic
+cyclooctane,C1CCCCCCC1,285.15,Organic
+Pyrocatechol,Oc1ccccc1O,378.15,Organic
+2-aminobenzaldehyde,O=Cc1ccccc1N,311.15,Organic
+diethylene glycol,C(COCCO)O,263.15,Organic
+2-biphenylmethanol,c1ccc(cc1)c2ccccc2CO,322.15,Organic
+2-(carboxymethoxy)benzoic acid,c1ccc(c(c1)C(=O)O)OCC(=O)O,462.15,Organic
+propoxyphene,CCC(=O)OC(Cc1ccccc1)(C(C)CN(C)C)c2ccccc2,348.15,Organic
+1-(2-methoxyphenyl)piperazine,COc1ccccc1N2CCNCC2,310.15,Organic
+"Methyl (3beta,16beta,17alpha,18beta,20alpha)-11,17-dimethoxy-18-{[(2E)-3-(3,4,5-trimethoxyphenyl)prop-2-enoyl]oxy}yohimban-16-carboxylate",COc1cc(cc(OC)c1OC)/C=C/C(=O)O[C@@H]3C[C@@H]4CN5CCc2c6ccc(OC)cc6nc2[C@H]5C[C@@H]4[C@@H]([C@H]3OC)C(=O)OC,511.15,Organic
+phenadoxone,CCC(=O)C(CC(C)N1CCOCC1)(c2ccccc2)c3ccccc3,348.15,Organic
+Dimethyl succinate,COC(=O)CCC(=O)OC,292.65,Organic
+dimethyl_oxalate,O=C(OC)C(=O)OC,325.15,Organic
+"2,4-dibromophenol",Brc1cc(Br)c(O)cc1,313.15,Organic
+Pentaerythritol,OCC(CO)(CO)CO,533.65,Organic
+p-iodoanisole,Ic1ccc(OC)cc1,323.15,Organic
+3'-bromoacetophenone,CC(=O)c1cccc(c1)Br,281.15,Organic
+4-chloro-o-anisidine,Nc1ccc(Cl)cc1OC,324.15,Organic
+famotidine,NC(N)=Nc1nc(CSCCC(N)=NS(N)(=O)=O)cs1,436.15,Organic
+3-hydroxybenzaldehyde,O=Cc1cc(O)ccc1,378.15,Organic
+Americium,[Am],1267.15,Element
+1-pentadecanol,CCCCCCCCCCCCCCCO,319.15,Organic
+4-methoxybiphenyl,COc1ccc(cc1)c2ccccc2,361.15,Organic
+4-nitrostyrene,C=Cc1ccc(cc1)[N+](=O)[O-],300.15,Organic
+m-chlorobenzaldehyde,O=Cc1cc(Cl)ccc1,291.15,Organic
+"(2S,3S)-2,3-Dihydroxysuccinic acid",O=C(O)[C@@H](O)[C@H](O)C(O)=O,446.15,Organic
+1-bromo-2-methylpropane,CC(C)CBr,155.14999999999998,Organic
+"4',5,7-trihydroxyisoflavone",c1cc(ccc1c2coc3cc(cc(c3c2=O)O)O)O,573.15,Organic
+2-Nitrophenol,O=[N+]([O-])c1ccccc1O,317.15,Organic
+capobenicacid,COc1cc(cc(OC)c1OC)C(=O)NCCCCCC(O)=O,394.15,Organic
+benzarone,CCc2oc1ccccc1c2C(=O)c3ccc(O)cc3,397.15,Organic
+"1,1'-Methylenebis(4-isocyanatobenzene)",O=C=Nc1ccc(cc1)Cc2ccc(N=C=O)cc2,310.34999999999997,Organic
+4-tert-butylbenzoic_acid,CC(C)(C)c1ccc(cc1)C(=O)O,438.15,Organic
+"(1R,2S,5R)-2-Isopropyl-5-methylcyclohexanol",CC(C)[C@@H]1CC[C@@H](C)C[C@H]1O,315.15,Organic
+Titanium,[Ti],1933.15,Element
+"2,4,6,8-tetramethyl-2,4,6,8-tetravinylcyclotetrasiloxane",C[Si]1(O[Si](O[Si](O[Si](O1)(C)C=C)(C)C=C)(C)C=C)C=C,230.14999999999998,Organic
+isopropyl acetate,CC(C)OC(=O)C,200.14999999999998,Organic
+1-iododecane,CCCCCCCCCCI,257.15,Organic
+benzeneboronic acid,B(c1ccccc1)(O)O,490.15,Organic
+3-methylcatechol,Cc1cccc(c1O)O,338.15,Organic
+methyl indole-3-carboxylate,COC(=O)c1c[nH]c2c1cccc2,424.15,Organic
+Molybdenum,[Mo],2890.15,Element
+3-bromo-4-methylaniline,Cc1ccc(cc1Br)N,300.15,Organic
+"2-Amino-2-methylpropane-1,3-diol",CC(N)(CO)CO,384.15,Organic
+4-phenylsemicarbazide,c1ccc(cc1)NC(=O)NN,397.15,Organic
+haloperidol,OC2(CCN(CCCC(=O)c1ccc(F)cc1)CC2)c3ccc(Cl)cc3,421.15,Organic
+3-chlorobenzamide,c1cc(cc(c1)Cl)C(=O)N,408.15,Organic
+acetohexamide,CC(=O)c1ccc(cc1)S(=O)(=O)NC(=O)NC2CCCCC2,461.15,Organic
+"3-(4-chlorophenoxy)-1,2-propanediol",c1cc(ccc1OCC(CO)O)Cl,353.15,Organic
+4-phenylcyclohexanone,c1ccc(cc1)C2CCC(=O)CC2,353.15,Organic
+"Hexane-1,6-diamine",NCCCCCCN,312.15,Organic
+"4,6-Dichloro-N-(2-chlorophenyl)-1,3,5-triazin-2-amine",Clc2nc(Nc1ccccc1Cl)nc(Cl)n2,432.65,Organic
+6-heptenoic acid,C=CCCCCC(=O)O,267.15,Organic
+4-methyl-1-pentene,CC(C)CC=C,120.14999999999998,Organic
+"5,7-dichloro-8-hydroxyquinoline",c1cc2c(cc(c(c2nc1)O)Cl)Cl,454.15,Organic
+6-aza-2-thiothymine,Cc1c(=O)[nH]c(=S)[nH]n1,493.15,Organic
+"1,2-dibromo-2,4-dicyanobutane",C(CC(CBr)(C#N)Br)C#N,323.15,Organic
+Opianyl,O=C1OCc2ccc(OC)c(OC)c21,374.15,Organic
+"N,N-Dimethylformamide",CN(C)C=O,212.14999999999998,Organic
+3-aminopyridine,c1cc(cnc1)N,334.15,Organic
+cyclohexanecarbaldehyde,O=CC1CCCCC1,307.65,Organic
+"1,3-phenylene diisocyanate",c1cc(cc(c1)N=C=O)N=C=O,321.15,Organic
+letrozole,N#Cc1ccc(cc1)C(c2ccc(C#N)cc2)n3cncn3,454.15,Organic
+"2,3-Dimethylbutane",CC(C)C(C)C,145.14999999999998,Organic
+Ethaneperoxoic acid,CC(=O)OO,273.25,Organic
+octanenitrile,CCCCCCCC#N,228.14999999999998,Organic
+2-(trifluoromethyl)phenylacetonitrile,c1ccc(c(c1)CC#N)C(F)(F)F,303.15,Organic
+"N,N'-diphenyl-p-phenylenediamine",c1ccc(cc1)Nc2ccc(cc2)Nc3ccccc3,420.15,Organic
+3-ethylpentane,CCC(CC)CC,154.14999999999998,Organic
+"Butane-1,4-diamine",NCCCCN,300.65,Organic
+methyl isobutyrate,CC(C)C(=O)OC,188.14999999999998,Organic
+diethyl acetylenedicarboxylate,CCOC(=O)C#CC(=O)OCC,275.15,Organic
+Methyl salicylate,Oc1ccccc1C(=O)OC,264.15,Organic
+"a,a'-dichloro-m-xylene",ClCc1cccc(CCl)c1,309.15,Organic
+2-hydroxy-4-methoxybenzophenone,COc1ccc(c(c1)O)C(=O)c2ccccc2,337.15,Organic
+acetone,CC(=O)C,179.14999999999998,Organic
+2-mercapto-1-methylimidazole,Cn1ccnc1S,419.15,Organic
+[5-Chloro-2-(methylamino)phenyl](phenyl)methanone,CNc1ccc(Cl)cc1C(=O)c2ccccc2,367.15,Organic
+2-hydroxyquinoline,c1ccc2c(c1)ccc(=O)[nH]2,471.15,Organic
+1-bromo-2-ethylbenzene,CCc1ccccc1Br,205.14999999999998,Organic
+Rubidium,[Rb],312.15,Element
+Alclofenac,C=CCOC1=C(C=C(C=C1)CC(=O)O)Cl,365.15,Organic
+"3,5-dichlorobenzaldehyde",c1c(cc(cc1Cl)Cl)C=O,336.15,Organic
+pyrrole-2-carboxaldehyde,c1cc([nH]c1)C=O,316.15,Organic
+3-ethyl-1-pentene,C=CC(CC)CC,146.14999999999998,Organic
+4-isopropylphenol,CC(C)c1ccc(O)cc1,334.15,Organic
+"1,3,5-benzenetricarbonyl chloride",c1c(cc(cc1C(=O)Cl)C(=O)Cl)C(=O)Cl,309.15,Organic
+propionamide,CCC(=O)N,351.15,Organic
+2-fluoro-4-nitrophenol,c1cc(c(cc1[N+](=O)[O-])F)O,392.15,Organic
+Tricosane,CCCCCCCCCCCCCCCCCCCCCCC,322.15,Organic
+"3,5-di-tert-butyl-4-hydroxybenzoic acid",CC(C)(C)c1cc(cc(c1O)C(C)(C)C)C(=O)O,481.15,Organic
+"2,3-Dichloroquinoxaline",Clc1nc2ccccc2nc1Cl,425.15,Organic
+"2,6-dichlorophenylacetic acid",Clc1cccc(Cl)c1CC(=O)O,432.15,Organic
+1H-Benzimidazole,c1cccc2ncnc12,444.15,Organic
+dipentaerythritol,C(C(CO)(CO)COCC(CO)(CO)CO)O,490.15,Organic
+ethyl trimethylacetate,CCOC(=O)C(C)(C)C,183.14999999999998,Organic
+Phthalaldehyde,O=Cc1ccccc1C=O,329.15,Organic
+3-picoline n-oxide,Cc1ccc[n+](c1)[O-],311.15,Organic
+Zonisamide,NS(=O)(=O)Cc2noc1ccccc12,435.15,Organic
+4-ethoxybenzonitrile,CCOc1ccc(cc1)C#N,335.15,Organic
+"3,5-dinitrobenzamide",c1c(cc(cc1[N+](=O)[O-])[N+](=O)[O-])C(=O)N,455.15,Organic
+N-(4-Nitrophenyl)acetamide,O=C(C)Nc1ccc(cc1)[N+]([O-])=O,488.15,Organic
+piperonylonitrile,c1cc2c(cc1C#N)OCO2,366.15,Organic
+p-chlorobenzyl_mercaptan,SCc1ccc(Cl)cc1,292.15,Organic
+2-Nitrofuran,[O-][N+](=O)c1ccco1,304.15,Organic
+(3-Chlorophenyl)acetonitrile,Clc1cc(CC#N)ccc1,284.65,Organic
+1-Nitro-4-(trifluoromethyl)benzene,O=[N+]([O-])c1ccc(cc1)C(F)(F)F,312.15,Organic
+2-tert-butyl-4-methylphenol,Cc1ccc(c(c1)C(C)(C)C)O,325.15,Organic
+2-methyl-2-butanol,CCC(C)(C)O,261.15,Organic
+"2,2'-(1,4-Phenylene)bis(4-methyl-5-phenyl-1,3-oxazole)",Cc2nc(oc2c1ccccc1)c3ccc(cc3)c4nc(C)c(o4)c5ccccc5,505.15,Organic
+ethylmalonic acid,CCC(C(=O)O)C(=O)O,386.15,Organic
+5-indanol,c1cc2c(cc1O)CCC2,326.15,Organic
+ethyl oxanilate,CCOC(=O)C(=O)Nc1ccccc1,340.15,Organic
+Gold,[Au],1337.15,Element
+Zirconium,[Zr],2125.15,Element
+6-nitrophthalide,c1cc2c(cc1[N+](=O)[O-])C(=O)OC2,416.15,Organic
+benzoic anhydride,c1ccc(cc1)C(=O)OC(=O)c2ccccc2,315.15,Organic
+citraconic anhydride,CC1=CC(=O)OC1=O,281.15,Organic
+tetroxoprim,Nc2nc(N)ncc2Cc1cc(OC)c(OCCOC)c(OC)c1,427.65,Organic
+Valodex,O(CCN(C)C)c1ccc(cc1)C(c1ccccc1)=C(CC)c1ccccc1,369.15,Organic
+p-toluenesulfonylmethyl isocyanide,O=S(=O)(c1ccc(cc1)C)C[N+]#[C-],385.65,Organic
+2-acetylbenzo[b]furan,CC(=O)c1cc2ccccc2o1,344.15,Organic
+3-Nitropropanoic acid,[O-][N+](=O)CCC(=O)O,337.15,Organic
+N-(4-Dimethylaminobenzylidene)aniline,N(=C/c1ccc(N(C)C)cc1)\c2ccccc2,372.15,Organic
+D-biotin,C1[C@H]2[C@@H]([C@@H](S1)CCCCC(=O)O)NC(=O)N2,503.15,Organic
+1-Phenylethanone,CC(=O)c1ccccc1,292.15,Organic
+4-Amino-2-chlorophenol,Nc1cc(Cl)c(O)cc1,424.65,Organic
+3-methoxyphenylacetic acid,COc1cccc(c1)CC(=O)O,343.15,Organic
+"2,4-dihydroxypteridine",c1cnc2c(n1)c(=O)[nH]c(=O)[nH]2,621.15,Organic
+2-methoxybenzophenone,COc1ccccc1C(=O)c2ccccc2,310.15,Organic
+4-(trifluoromethyl)phenylacetonitrile,c1cc(ccc1CC#N)C(F)(F)F,318.15,Organic
+3-piperidinemethanol,C1CC(CNC1)CO,333.15,Organic
+homopiperazine,C1CNCCNC1,314.15,Organic
+"1,2-dibenzoylethane",c1ccc(cc1)C(=O)CCC(=O)c2ccccc2,419.15,Organic
+"methyl 2,4-dihydroxybenzoate",COC(=O)c1ccc(cc1O)O,391.15,Organic
+Chloromethane,CCl,176.14999999999998,Organic
+2-hydroxybenzhydrazide,c1ccc(c(c1)C(=O)NN)O,421.15,Organic
+Acetamide,CC(N)=O,354.15,Organic
+sec-butyl_acetate,CC(=O)OC(C)CC,174.14999999999998,Organic
+Hexafluoroethane,FC(F)(F)C(F)(F)F,173.14999999999998,Organic
+"2,6-di-tert-butyl-4-ethylphenol",CCc1cc(c(c(c1)C(C)(C)C)O)C(C)(C)C,316.15,Organic
+Tribromoacetic acid,BrC(Br)(Br)C(=O)O,404.65,Organic
+diphenyl disulfide,c1ccc(cc1)SSc2ccccc2,333.15,Organic
+m-aminoacetophenone,O=C(C)c1cc(N)ccc1,370.15,Organic
+Californium,[Cf],1173.15,Element
+"2,6-Dimethylpyridine",Cc1cccc(C)n1,267.15,Organic
+2-phenoxyaniline,c1ccc(cc1)Oc2ccccc2N,320.15,Organic
+2-Phenyl-4H-benzo[h]chromen-4-one,O=C2C=C(Oc1c3ccccc3ccc12)c4ccccc4,426.15,Organic
+noxythiolin,OCNC(=S)NC,361.15,Organic
+"2,6-Di-tert-butylphenol",CC(C)(C)c1cccc(c1O)C(C)(C)C,309.65,Organic
+"N,N-dimethyldodecylamine",CCCCCCCCCCCCN(C)C,253.14999999999998,Organic
+"2,2':5',2''-terthiophene",c1cc(sc1)c2ccc(s2)c3cccs3,365.15,Organic
+2-carboxyphenyl phosphate,c1ccc(c(c1)C(=O)O)OP(=O)(O)O,437.15,Organic
+Diphenylmethanol,OC(c1ccccc1)c2ccccc2,339.15,Organic
+3-aminobenzonitrile,N#Cc1cc(N)ccc1,325.15,Organic
+tri(p-tolyl)phosphine,Cc1ccc(cc1)P(c2ccc(cc2)C)c3ccc(cc3)C,418.15,Organic
+Terephthalonitrile,N#Cc1ccc(C#N)cc1,498.65,Organic
+PCB-15,C1=CC(=CC=C1C2=CC=C(C=C2)Cl)Cl,422.15,Organic
+4-octyne,CCCC#CCCC,170.14999999999998,Organic
+mercaptosuccinic acid,C(C(C(=O)O)S)C(=O)O,425.15,Organic
+methyl palmitate,CCCCCCCCCCCCCCCC(=O)OC,304.15,Organic
+benzo[h]quinoline,c1ccc2c(c1)ccc3c2nccc3,323.15,Organic
+2-methyl-2-pentanol,CCCC(C)(C)O,170.14999999999998,Organic
+Ethanethioamide,CC(N)=S,388.15,Organic
+octafluorotoluene,c1(c(c(c(c(c1F)F)F)F)F)C(F)(F)F,207.14999999999998,Organic
+"3,5-dichloro-4-hydroxybenzoic acid",c1c(cc(c(c1Cl)O)Cl)C(=O)O,541.15,Organic
+2-hydroxycarbazole,c1ccc2c(c1)c3ccc(cc3[nH]2)O,545.15,Organic
+"1,3-Dichloro-5,5-dimethylimidazolidine-2,4-dione",O=C1N(Cl)C(=O)N(Cl)C1(C)C,408.15,Organic
+deoxybenzoin,c1ccc(cc1)CC(=O)c2ccccc2,328.15,Organic
+Pyridine-2-thiol 1-oxide,[O-][n+]1ccccc1S,343.65,Organic
+benzo[b]thiophene,c1ccc2c(c1)ccs2,303.15,Organic
+2-hydroxy-3-methoxybenzoic acid,COc1cccc(c1O)C(=O)O,425.15,Organic
+Anthracene,C1=CC=C2C=C3C=CC=CC3=CC2=C1,489.45,Organic
+L-m-tyrosine,c1cc(cc(c1)O)C[C@@H](C(=O)O)N,538.15,Organic
+2-chloro-3-nitrobenzoic_acid,O=[N+]([O-])c1cccc(C(=O)O)c1Cl,454.15,Organic
+2-bromoisovaleric acid,CC(C)C(C(=O)O)Br,312.15,Organic
+"cis-5-norbornene-endo-2,3-dicarboxylic anhydride",C1C2C=CC1C3C2C(=O)OC3=O,439.15,Organic
+primidone,CCC1(C(=O)NCNC1=O)c2ccccc2,554.15,Organic
+3-cyanobenzoic_acid,OC(=O)c1cccc(C#N)c1,496.15,Organic
+Ethanamine,CCN,192.14999999999998,Organic
+zomepirac,Cc1cc(CC(O)=O)n(C)c1C(=O)c2ccc(Cl)cc2,451.15,Organic
+9-fluorenone oxime,c1ccc2c(c1)-c3ccccc3C2=NO,467.15,Organic
+4-Methylpentan-2-one,CC(C)CC(C)=O,193.14999999999998,Organic
+phencarbamide,CCN(CC)CCSC(=O)N(c1ccccc1)c2ccccc2,321.15,Organic
+4'-aminoacetanilide,CC(=O)Nc1ccc(cc1)N,436.15,Organic
+"N,N-Dimethyl-2,2-diphenylacetamide",O=C(C(c1ccccc1)c2ccccc2)N(C)C,406.65,Organic
+4-chlorophenoxyacetic acid,c1cc(ccc1OCC(=O)O)Cl,432.15,Organic
+"1,4-bis(3-aminopropyl)piperazine",C1CN(CCN1CCCN)CCCN,287.15,Organic
+4-fluorobenzamide,c1cc(ccc1C(=O)N)F,429.15,Organic
+"N-(3-Aminopropyl)butane-1,4-diamine",NCCCNCCCCN,296.65,Organic
+4-Nitroquinoline 1-oxide,[O-][N+](=O)c2cc[n+]([O-])c1ccccc12,427.15,Organic
+"O,O-Diethyl O-(3,5,6-trichloropyridin-2-yl) phosphorothioate",Clc1cc(Cl)c(Cl)nc1OP(=S)(OCC)OCC,315.65,Organic
+"2',4'-dihydroxypropiophenone",CCC(=O)c1ccc(cc1O)O,373.15,Organic
+(Bromomethyl)benzene,BrCc1ccccc1,270.15,Organic
+3-acetylpyridine,CC(=O)c1cccnc1,285.15,Organic
+N-(2-bromoethyl)phthalimide,c1ccc2c(c1)C(=O)N(C2=O)CCBr,355.15,Organic
+3-chloroaniline,c1cc(cc(c1)Cl)N,263.15,Organic
+"2,4,6-trifluorobenzoic acid",c1c(cc(c(c1F)C(=O)O)F)F,414.15,Organic
+Hydroxy(diphenyl)acetic acid,OC(C(=O)O)(c1ccccc1)c2ccccc2,424.65,Organic
+bupivacaine,CCCCN1CCCCC1C(=O)Nc2c(C)cccc2C,380.15,Organic
+4-fluorobenzonitrile,c1cc(ccc1C#N)F,309.15,Organic
+But-1-ene,C=CCC,88.14999999999998,Organic
+"Butane-1,4-diol",OCCCCO,291.15,Organic
+"3,5,7-trihydroxyflavone",c1ccc(cc1)c2c(c(=O)c3c(cc(cc3o2)O)O)O,488.15,Organic
+3-nitrobenzyl_alcohol,O=[N+]([O-])c1cc(CO)ccc1,305.15,Organic
+"1-Fluoro-2,4-dinitrobenzene",Fc1ccc(cc1[N+](=O)[O-])[N+]([O-])=O,300.15,Organic
+trans-decahydronaphthalene,C1CC[C@H]2CCCC[C@@H]2C1,241.14999999999998,Organic
+2-Methoxyaniline,Nc1ccccc1OC,278.15,Organic
+3-picoline,Cc1cccnc1,255.14999999999998,Organic
+cyclopropanecarboxylic acid,C1(CC1)C(=O)O,291.15,Organic
+3-chloro-2-methylaniline,Cc1c(cccc1Cl)N,275.15,Organic
+palmitoyl chloride,CCCCCCCCCCCCCCCC(=O)Cl,284.15,Organic
+sulfolane,C1CCS(=O)(=O)C1,300.15,Organic
+Propan-1-ol,CCCO,146.14999999999998,Organic
+sulfathiourea,Nc1ccc(cc1)S(=O)(=O)NC(N)=S,455.15,Organic
+4-Acetamidobenzoic acid,O=C(C)Nc1ccc(cc1)C(=O)O,529.15,Organic
+p-bromobenzamide,O=C(N)c1ccc(Br)cc1,464.15,Organic
+Pentazocine,C/C(C)=CCN1CC[C@@]2(C)c3cc(O)ccc3C[C@@H]1[C@@H]2C,419.45,Organic
+5-nitroisoquinoline,c1cc2cnccc2c(c1)[N+](=O)[O-],381.15,Organic
+4-chlorodiphenyl sulfone,c1ccc(cc1)S(=O)(=O)c2ccc(cc2)Cl,365.15,Organic
+2-bromo-4'-chloroacetophenone,c1cc(ccc1C(=O)CBr)Cl,369.15,Organic
+"4-Nitrobenzene-1,2-diamine",Nc1ccc(cc1N)[N+]([O-])=O,472.15,Organic
+Deferoxamine,CC(=O)N(O)CCCCCNC(=O)CCC(=O)N(O)CCCCCNC(=O)CCC(=O)N(O)CCCCCN,412.15,Organic
+2-aminobutane,CCC(C)N,169.14999999999998,Organic
+4-Aminophenol,Nc1ccc(O)cc1,462.15,Organic
+(phenylthio)acetic acid,c1ccc(cc1)SCC(=O)O,337.15,Organic
+tridecanal,CCCCCCCCCCCCC=O,288.15,Organic
+Nitrosobenzene,O=Nc1ccccc1,338.15,Organic
+glutethimide,CCC1(CCC(=O)NC1=O)c2ccccc2,360.65,Organic
+ethane,CC,89.81999999999996,Organic
+Dibutyl ether,CCCCOCCCC,175.24999999999997,Organic
+pentafluorobenzoic acid,c1(c(c(c(c(c1F)F)F)F)F)C(=O)O,375.15,Organic
+o-formyl_benzoic_acid,OC(=O)c1ccccc1C=O,370.15,Organic
+6-methyl-5-hepten-2-one,CC(=CCCC(=O)C)C,206.14999999999998,Organic
+p-diisopropenylbenzene,CC(=C)c1ccc(cc1)C(=C)C,339.15,Organic
+"N,N'-diphenylbenzidine",c1ccc(cc1)Nc2ccc(cc2)c3ccc(cc3)Nc4ccccc4,521.15,Organic
+"2-Hydroxy-3,5-dinitrobenzoic acid",O=[N+]([O-])c1cc(cc(C(=O)O)c1O)[N+]([O-])=O,443.65,Organic
+"2-chloro-1,3-dinitrobenzene",c1cc(c(c(c1)[N+](=O)[O-])Cl)[N+](=O)[O-],359.15,Organic
+7-Isopropyl-1-methylphenanthrene,CC(C)c2cc3ccc1c(cccc1C)c3cc2,372.15,Organic
+2-phenylhydroquinone,c1ccc(cc1)c2cc(ccc2O)O,374.15,Organic
+Diphenylamine,C1=CC=C(C=C1)NC2=CC=CC=C2,326.15,Organic
+"4-Amino-2,6-dichlorophenol",Clc1cc(N)cc(Cl)c1O,441.65,Organic
+"5-Chloro-2-(2,4-dichlorophenoxy)phenol",Clc2cc(Cl)ccc2Oc1ccc(Cl)cc1O,330.15,Organic
+benzoylacetone,O=C(CC(C)=O)c1ccccc1,332.15,Organic
+Thorium,[Th],2023.15,Element
+naphthalene-2-carbonitrile,c1ccc2cc(ccc2c1)C#N,338.15,Organic
+ethylcyclopentane,CCC1CCCC1,135.14999999999998,Organic
+5-methylbenzimidazole,Cc1ccc2c(c1)nc[nH]2,388.15,Organic
+dehydroacetic acid,CC1=CC(=O)C(C(=O)O1)C(=O)C,384.15,Organic
+Ethyl 4-hydroxybenzoate,CCOC(=O)C1=CC=C(C=C1)O,389.15,Organic
+Azepan-2-one,O=C1CCCCCN1,342.15,Organic
+halazepam,FC(F)(F)CN2C(=O)CN=C(c1ccccc1)c3cc(Cl)ccc23,437.15,Organic
+"2',5'-dihydroxypropiophenone",CCC(=O)c1cc(ccc1O)O,371.15,Organic
+Methanamine,CN,180.14999999999998,Organic
+Ethyl bis(4-chlorophenyl)(hydroxy)acetate,OC(c1ccc(Cl)cc1)(c2ccc(Cl)cc2)C(=O)OCC,309.15,Organic
+3-nitrophthalimide,c1cc2c(c(c1)[N+](=O)[O-])C(=O)NC2=O,492.15,Organic
+5-aminoindane,c1cc2c(cc1N)CCC2,308.15,Organic
+"a,a'-dichloro-o-xylene",ClCc1ccccc1CCl,329.15,Organic
+Nicotinonitrile,N#Cc1cccnc1,323.15,Organic
+"3,5-dimethylaniline",Cc1cc(cc(c1)N)C,283.15,Organic
+1-Naphthyl methylcarbamate,CNC(=O)Oc2cccc1ccccc12,415.15,Organic
+1-benzylimidazole,c1ccc(cc1)Cn2ccnc2,344.15,Organic
+4-(trifluoromethyl)phenylacetic acid,c1cc(ccc1CC(=O)O)C(F)(F)F,353.15,Organic
+Hexadecane,CCCCCCCCCCCCCCCC,291.15,Organic
+Niobium,[Nb],2741.15,Element
+piprozolin,CCOC(=O)C=C2SC(N1CCCCC1)C(=O)N2CC,359.15,Organic
+benzyl carbamate,c1ccc(cc1)COC(=O)N,360.15,Organic
+"2,3,3-tribromobutane",BrC(C)C(Br)(Br)C,275.15,Organic
+Hexachlorobenzene,C1(=C(C(=C(C(=C1Cl)Cl)Cl)Cl)Cl)Cl,503.15,Organic
+Dimethyl ether,COC,135.14999999999998,Organic
+"Penta-1,4-diene",C=CCC=C,125.14999999999998,Organic
+Theophylline,CN1C2=C(C(=O)N(C1=O)C)N=CN2,547.15,Organic
+Triethyl phosphate,CCOP(=O)(OCC)OCC,217.14999999999998,Organic
+Clozapine,CN1CCN(CC1)C2=Nc4cc(Cl)ccc4Nc3ccccc23,456.65,Organic
+ethyl 2-methylthiazole-4-carboxylate,CCOC(=O)c1csc(n1)C,328.15,Organic
+Ethyl 4-aminobenzoate,CCOC(=O)C1=CC=C(C=C1)N,362.15,Organic
+"3,4-dimethoxyacetophenone",COc1cc(ccc1OC)C(C)=O,324.15,Organic
+cyclobarbital,O=C1NC(=O)NC(=O)C1(CC)C2=CCCCC2,445.65,Organic
+3-methyl-1-butene,C=CC(C)C,105.14999999999998,Organic
+4-n-decylaniline,CCCCCCCCCCc1ccc(cc1)N,297.15,Organic
+1-n-hexyltheobromine,CCCCCCn1c(=O)c2c(ncn2C)n(c1=O)C,354.15,Organic
+4-chloro-2-methoxybenzoic_acid,OC(=O)c1ccc(Cl)cc1OC,419.15,Organic
+"2,5-dimethoxybenzaldehyde",COc1ccc(cc1C=O)OC,325.15,Organic
+N-(Methylcarbamoyl)acetamid,O=C(NC)NC(=O)C,451.15,Organic
+p-diethylaminobenzaldehyde,CCN(CC)c1ccc(cc1)C=O,313.15,Organic
+ethyl_cyanoacetate,N#CCC(=O)OCC,251.14999999999998,Organic
+isopropyl acetoacetate,CC(C)OC(=O)CC(=O)C,246.14999999999998,Organic
+o-dinitrobenzene,O=[N+]([O-])c1ccccc1[N+]([O-])=O,391.15,Organic
+"2,6-Dimethylaniline",Cc1cccc(C)c1N,281.15,Organic
+1-fluoro-2-iodobenzene,c1ccc(c(c1)F)I,231.14999999999998,Organic
+"3,4-dichlorobenzaldehyde",Clc1ccc(C=O)cc1Cl,317.15,Organic
+2-(trifluoromethyl)acrylic acid,C=C(C(=O)O)C(F)(F)F,323.15,Organic
+1-fluoro-2-nitrobenzene,c1ccc(c(c1)[N+](=O)[O-])F,265.15,Organic
+acenaphthenequinone,c1cc2cccc3c2c(c1)C(=O)C3=O,531.15,Organic
+"2,4-dimethoxy-1-nitrobenzene",COc1ccc(c(c1)OC)[N+](=O)[O-],347.15,Organic
+"2,4,5-Trichlorobiphenyl",C1=CC=C(C=C1)C2=CC(=C(C=C2Cl)Cl)Cl,351.15,Organic
+"2,3-dichloropyridine",c1cc(c(nc1)Cl)Cl,340.15,Organic
+N-octadecane,CCCCCCCCCCCCCCCCCC,301.15,Organic
+Methylphosphonic dichloride,CP(Cl)(Cl)=O,308.15,Organic
+felbamate,NC(=O)OCC(COC(N)=O)c1ccccc1,424.15,Organic
+o-benzoic sulfimide,c1ccc2c(c1)C(=O)NS2(=O)=O,502.15,Organic
+"1-Methyl-4-phenyl-1,2,3,6-tetrahydropyridine",CN1CC=C(CC1)c2ccccc2,311.65,Organic
+Trioctylphosphine oxide,CCCCCCCCP(=O)(CCCCCCCC)CCCCCCCC,325.15,Organic
+4-phenoxyaniline,c1ccc(cc1)Oc2ccc(cc2)N,357.15,Organic
+modafinil,NC(=O)CS(=O)C(c1ccccc1)c2ccccc2,437.15,Organic
+Salicylic acid,C1=CC=C(C(=C1)C(=O)O)O,432.15,Organic
+"2,5-diphenyloxazole",c1ccc(cc1)c2cnc(o2)c3ccccc3,345.15,Organic
+"1,1-dimethylcyclopentane",CC1(C)CCCC1,203.14999999999998,Organic
+Ethylene,C=C,104.14999999999998,Organic
+Dibenz[ah]anthracene,C1=CC=C2C(=C1)C=CC3=CC4=C(C=CC5=CC=CC=C54)C=C32,542.15,Organic
+phthaloyl chloride,c1ccc(c(c1)C(=O)Cl)C(=O)Cl,285.15,Organic
+4-Chloroaniline,Nc1ccc(Cl)cc1,345.65,Organic
+(E)-1-(4-Methoxyphenyl)-2-phenyldiazene,O(C)c1ccc(N=Nc2ccccc2)cc1,326.15,Organic
+"3',5,7-trihydroxy-4'-methoxyflavanone",COc1ccc(cc1O)[C@@H]2CC(=O)c3c(cc(cc3O2)O)O,503.15,Organic
+6-azathymine,Cc1c(=O)[nH]c(=O)[nH]n1,486.15,Organic
+glycidyl phenyl ether,c1ccc(cc1)OCC2CO2,277.15,Organic
+camphoric acid,O=C(O)C1CCC(C(=O)O)(C)C1(C)C,460.15,Organic
+"2,4-Dinitroaniline",O=[N+]([O-])c1cc(ccc1N)[N+]([O-])=O,449.65,Organic
+2-aminobenzothiazole,c1ccc2c(c1)nc(s2)N,401.15,Organic
+2-bromo-4-nitrotoluene,Cc1ccc(cc1Br)[N+]([O-])=O,349.15,Organic
+3-Oxo-N-phenylbutanamide,O=C(Nc1ccccc1)CC(C)=O,359.15,Organic
+But-3-yn-1-ol,C#CCCO,209.54999999999998,Organic
+isophthalic_acid,OC(=O)c1cccc(c1)C(=O)O,615.15,Organic
+1-chlorodecane,CCCCCCCCCCCl,242.14999999999998,Organic
+4-Methoxy-4-oxobutanoic acid,O=C(O)CCC(=O)OC,330.65,Organic
+2-vinylnaphthalene,C=Cc1ccc2ccccc2c1,338.15,Organic
+"cis-1,3-dimethylcyclopentane",C[C@@H]1CC[C@H](C)C1,139.14999999999998,Organic
+Palladium,[Pd],1825.15,Element
+"N,N-Diethylethanamine",CCN(CC)CC,158.14999999999998,Organic
+2-Iodobenzoic acid,OC(=O)c1ccccc1I,435.65,Organic
+3-amino-4-chlorobenzoic acid,c1cc(c(cc1C(=O)O)N)Cl,489.15,Organic
+Biacetyl,CC(=O)C(C)=O,270.15,Organic
+"2,6-diaminopyridine",c1cc(nc(c1)N)N,393.15,Organic
+"3,5,5-Trimethylcyclohex-2-en-1-one",O=C1C=C(C)CC(C)(C)C1,265.15,Organic
+"6,7,8,9-Tetrahydro-5H-tetrazolo[1,5-a]azepine",C1CCCc2nnnn2C1,330.65,Organic
+4-chloro-3-nitrobenzoic acid,c1cc(c(cc1C(=O)O)[N+](=O)[O-])Cl,455.15,Organic
+1-Chloro-2-(trifluoromethyl)benzene,FC(F)(F)c1ccccc1Cl,265.75,Organic
+3-chloro-4-hydroxybenzoic acid,c1cc(c(cc1C(=O)O)Cl)O,442.15,Organic
+3-chlorophenoxyacetic acid,c1cc(cc(c1)Cl)OCC(=O)O,381.15,Organic
+Dodecanedioic acid,O=C(O)CCCCCCCCCCC(=O)O,402.15,Organic
+"2,4-dimethyl-3-isopropylpentane",CC(C)C(C(C)C)C(C)C,191.14999999999998,Organic
+3-ethyl-3-pentanol,CCC(CC)(CC)O,260.15,Organic
+o-nitrobenzonitrile,O=[N+]([O-])c1ccccc1C#N,382.15,Organic
+tetrachlorothiophene,c1(c(c(sc1Cl)Cl)Cl)Cl,301.15,Organic
+Benzophenone,O=C(c1ccccc1)c2ccccc2,321.15,Organic
+methyl_4-chlorobenzoate,Clc1ccc(cc1)C(=O)OC,317.15,Organic
+2-Nitro-9H-fluorene,[O-][N+](=O)c1ccc2c3ccccc3Cc2c1,429.15,Organic
+"1,1'-(Dioxydipropane-2,2-diyl)dibenzene",CC(C)(OOC(C)(C)c1ccccc1)c2ccccc2,313.15,Organic
+"2',4-dihydroxy-3-methoxychalcone",COc1cc(ccc1O)/C=C/C(=O)c2ccccc2O,401.15,Organic
+diallylamine,C=CCNCC=C,185.14999999999998,Organic
+4-(Hydroxymethyl)-2-methoxyphenol,Oc1ccc(cc1OC)CO,387.15,Organic
+"1,2-dibromobenzene",c1ccc(c(c1)Br)Br,278.15,Organic
+"2,2'-dihydroxy-4,4'-dimethoxybenzophenone",COc1ccc(c(c1)O)C(=O)c2ccc(cc2O)OC,408.15,Organic
+2-amino-4-tert-butylphenol,CC(C)(C)c1ccc(c(c1)N)O,436.15,Organic
+Cyclododecane,C1CCCCCCCCCCC1,334.15,Organic
+3-nitrophenylacetic acid,c1cc(cc(c1)[N+](=O)[O-])CC(=O)O,392.15,Organic
+"1,cis-3-pentadiene",C=CC=C/C,132.14999999999998,Organic
+tropolone,c1ccc(c(=O)cc1)O,326.15,Organic
+4-bromodiphenyl ether,c1ccc(cc1)Oc2ccc(cc2)Br,291.15,Organic
+acephate,O=C(NP(=O)(OC)SC)C,361.15,Organic
+ethyl 4-methoxybenzoate,CCOC(=O)c1ccc(cc1)OC,281.15,Organic
+"1,2-dimethyl-3-ethylbenzene",CCc1cccc(C)c1C,223.14999999999998,Organic
+4-methyl_benzyl_chloride,Cc1ccc(CCl)cc1,277.15,Organic
+2-ethoxyphenol,CCOc1ccccc1O,299.15,Organic
+1-ethyl-3-phenylbenzene,CCc1cccc(c1)c2ccccc2,245.14999999999998,Organic
+4-hydroxybenzaldehyde,O=Cc1ccc(O)cc1,391.15,Organic
+m-bromotoluene,Cc1cc(Br)ccc1,233.14999999999998,Organic
+4-(Dipropylsulfamoyl)benzoic acid,O=S(=O)(N(CCC)CCC)c1ccc(cc1)C(=O)O,468.15,Organic
+"3,4-Dimethoxybenzoic acid",COC1=C(C=C(C=C1)C(=O)O)OC,454.15,Organic
+4-methylsalicylic acid,Cc1ccc(c(c1)O)C(=O)O,451.15,Organic
+stirofos,Clc1cc(C(=CCl)OP(=O)(OC)OC)c(Cl)cc1Cl,370.65,Organic
+2-methylindole,Cc1cc2ccccc2[nH]1,331.15,Organic
+4-Chloro-3-methylphenol,Oc1ccc(Cl)c(C)c1,340.15,Organic
+piperidine,C1CCNCC1,262.15,Organic
+"1,10-phenanthroline, anhydrous",c1cc2ccc3cccnc3c2nc1,391.15,Organic
+Heptan-3-one,CCC(=O)CCCC,234.14999999999998,Organic
+"2,4'-bipyridine",c1ccnc(c1)c2ccncc2,334.15,Organic
+p-vinylbenzoic_acid,OC(=O)c1ccc(C=C)cc1,415.15,Organic
+2-methylhexane,CC(C)CCCC,155.14999999999998,Organic
+benzyl phenyl sulfide,c1ccc(cc1)CSc2ccccc2,314.15,Organic
+Antimony,[Sb],903.15,Element
+"2,4-Difluoroaniline",Fc1ccc(N)c(F)c1,265.65,Organic
+"2,6-Dichlorobenzoic acid",OC(=O)c1c(Cl)cccc1Cl,417.15,Organic
+4'-bromopropiophenone,CCC(=O)c1ccc(cc1)Br,319.15,Organic
+(Trichloromethyl)benzene,ClC(Cl)(Cl)c1ccccc1,268.15,Organic
+2-methyl-3-ethylpentane,CC(C)C(CC)CC,158.14999999999998,Organic
+"1,12-dodecanediol",C(CCCCCCO)CCCCCO,356.15,Organic
+heptanoyl chloride,CCCCCCC(=O)Cl,189.14999999999998,Organic
+4-bromo-2-methylphenol,Cc1cc(ccc1O)Br,337.15,Organic
+1-Isopropyl-4-methylbenzene,Cc1ccc(cc1)C(C)C,205.14999999999998,Organic
+Ibuprofen,CC(C)CC1=CC=C(C=C1)C(C)C(=O)O,349.15,Organic
+4-bromocinnamic_acid,Brc1ccc(/C=C/C(=O)O)cc1,535.15,Organic
+4-Nitrobenzamide,O=[N+]([O-])c1ccc(cc1)C(N)=O,475.65,Organic
+3-pyridinemethanol,c1cc(cnc1)CO,266.15,Organic
+Magnesium,[Mg],912.15,Element
+m-bromobenzonitrile,N#Cc1cc(Br)ccc1,312.15,Organic
+tirofiban,CCCCS(=O)(=O)NC(Cc2ccc(OCCCCC1CCNCC1)cc2)C(O)=O,496.15,Organic
+Holmium,[Ho],1743.15,Element
+Fenuron,CN(C)C(=O)NC1=CC=CC=C1,405.15,Organic
+2-methyl-2-heptanol,CC(C)(O)CCCCC,222.74999999999997,Organic
+1-methylisatin,CN1c2ccccc2C(=O)C1=O,404.15,Organic
+1-indanol,c1ccc2c(c1)CCC2O,325.15,Organic
+Diphenyl ether,c1ccccc1Oc2ccccc2,300.15,Organic
+3-methyl-3-pentanol,CC(O)(CC)CC,249.14999999999998,Organic
+"2,3-dimethyl-1-pentene",C=C(C)C(C)CC,139.14999999999998,Organic
+"ethyl 3,4-dimethoxybenzoate",CCOC(=O)c1ccc(c(c1)OC)OC,317.15,Organic
+1H-Pyrrole,c1cccn1,250.14999999999998,Organic
+"2,6-dimethylquinoline",Cc1ccc2c(c1)ccc(n2)C,330.15,Organic
+azacyclonol,OC(C1CCNCC1)(c2ccccc2)c3ccccc3,433.15,Organic
+"1,3-dihydroxynaphthalene",c1ccc2c(c1)cc(cc2O)O,398.15,Organic
+triphosgene,C(=O)(OC(Cl)(Cl)Cl)OC(Cl)(Cl)Cl,357.15,Organic
+N-Ethyl-N-isopropylpropan-2-amine,CC(C)N(CC)C(C)C,223.14999999999998,Organic
+3-(Dimethylamino)phenol,CN(C)c1cccc(O)c1,356.15,Organic
+2-amino-4-methylpyridine,Cc1ccnc(c1)N,372.15,Organic
+cis-Decahydronaphthalene,C1CC[C@@H]2CCCC[C@@H]2C1,230.14999999999998,Organic
+2-nitrobenzhydrazide,c1ccc(c(c1)C(=O)NN)[N+](=O)[O-],394.15,Organic
+piroxicam,CN2C(=C(O)c1ccccc1S2(=O)=O)C(=O)Nc3ccccn3,471.15,Organic
+beta-Alanine,NCCC(=O)O,469.15,Organic
+quinazoline,c1ccc2c(c1)cncn2,320.15,Organic
+N-propyl propionate,CCCOC(=O)CC,197.14999999999998,Organic
+diisopropyl_ether,CC(C)OC(C)C,187.14999999999998,Organic
+Nicotinamide,NC(=O)c1cccnc1,403.15,Organic
+1-Bromo-4-methylbenzene,Cc1ccc(Br)cc1,301.65,Organic
+4-ethoxyphenol,CCOc1ccc(cc1)O,339.15,Organic
+"pinane, endo exo",CC1CCC2CC1C2(C)C,220.14999999999998,Organic
+6-acetamidohexanoic acid,CC(=O)NCCCCCC(=O)O,377.15,Organic
+"2,4-Dimethoxyaniline",Nc1ccc(cc1OC)OC,306.65,Organic
+p-chloroacetanilide,Clc1ccc(NC(C)=O)cc1,451.15,Organic
+"1,2,4-Tribromobenzene",C1=CC(=C(C=C1Br)Br)Br,317.15,Organic
+prednisone,O=C(CO)[C@@]3(O)CC[C@H]2[C@@H]4CC\C1=C\C(=O)\C=C/[C@]1(C)[C@H]4C(=O)C[C@@]23C,507.15,Organic
+4-Fluorophenol,Fc1ccc(O)cc1,318.65,Organic
+4-dimethylaminobenzophenone,CN(C)c1ccc(cc1)C(=O)c2ccccc2,362.15,Organic
+Diuron,CN(C)C(=O)NC1=CC(=C(C=C1)Cl)Cl,432.15,Organic
+trans-3-heptene,CCCC=CCC,136.14999999999998,Organic
+"(5alpha,6alpha)-3-Methoxy-17-methyl-7,8-didehydro-4,5-epoxymorphinan-6-ol",COc1ccc2C[C@H]4N(C)CC[C@@]35[C@@H](Oc1c23)[C@@H](O)C=C[C@@H]45,428.15,Organic
+diacetone acrylamide,CC(=O)CC(C)(C)NC(=O)C=C,328.15,Organic
+Pentadecanoic acid,O=C(O)CCCCCCCCCCCCCC,325.15,Organic
+Technetium,[Tc],2473.15,Element
+"1,3,5-Trichlorobenzene",C1=C(C=C(C=C1Cl)Cl)Cl,337.15,Organic
+1-[(E)-Phenyldiazenyl]-2-naphthol,Oc3ccc1ccccc1c3/N=N/c2ccccc2,405.15,Organic
+"1,2,4,5-Tetramethylbenzene",CC1=CC(=C(C=C1C)C)C,352.15,Organic
+"2,3,5,6-tetrachloropyridine",c1c(c(nc(c1Cl)Cl)Cl)Cl,364.15,Organic
+"2,2,5-trimethylhexane",CC(C)CCC(C)(C)C,167.14999999999998,Organic
+m-bromophenylacetonitrile,Brc1cc(CC#N)ccc1,301.15,Organic
+isovaleric acid,CC(C)CC(=O)O,240.14999999999998,Organic
+Iodine,II,386.65,Organic
+3-nitrobenzyl_bromide,O=[N+]([O-])c1cc(CBr)ccc1,332.15,Organic
+2-octanol,CC(O)CCCCCC,241.14999999999998,Organic
+1-bromodecane,CCCCCCCCCCBr,243.14999999999998,Organic
+"3,5-dimethyl-1h-pyrazole",Cc1cc(n[nH]1)C,380.15,Organic
+phenolphthalein,c1ccc2c(c1)C(=O)OC2(c3ccc(cc3)O)c4ccc(cc4)O,533.15,Organic
+1-bromooctadecane,CCCCCCCCCCCCCCCCCCBr,301.15,Organic
+2-hydroxyacetophenone,O=C(CO)c1ccccc1,279.15,Organic
+isopentyl butyrate,CCCC(=O)OCCC(C)C,200.14999999999998,Organic
+benzyl_cyanide,N#CCc1ccccc1,249.14999999999998,Organic
+"2-amino-3,6-dichlorobenzoic acid",c1cc(c(c(c1Cl)C(=O)O)N)Cl,425.15,Organic
+"4,4'-dihydroxybiphenyl",Oc1ccc(cc1)c2ccc(O)cc2,551.15,Organic
+"2,2-bis(hydroxymethyl)propionic acid",CC(CO)(CO)C(=O)O,462.15,Organic
+m-bromocinnamic_acid,Brc1cc(/C=C/C(=O)O)ccc1,450.15,Organic
+Estrone,Oc3cc4CC[C@@H]1[C@H](CC[C@]2(C)C(=O)CC[C@@H]12)c4cc3,528.4,Organic
+Nonane,CCCCCCCCC,220.14999999999998,Organic
+o-xylene,Cc1ccccc1C,248.14999999999998,Organic
+Propiononitrile,CCC#N,181.14999999999998,Organic
+"1,2-dimethoxy-4-nitrobenzene",COc1cc(ccc1OC)[N+]([O-])=O,370.15,Organic
+nonanoic acid,CCCCCCCCC(=O)O,283.15,Organic
+Acetaldehyde,CC=O,149.14999999999998,Organic
+Calcium,[Ca],1112.15,Element
+acemetacin,COc3ccc2n(C(=O)c1ccc(Cl)cc1)c(C)c(CC(=O)OCC(O)=O)c2c3,423.15,Organic
+(S)-2-(6-methoxy-2-naphthyl)propionic acid,C[C@@H](c1ccc2cc(ccc2c1)OC)C(=O)O,428.15,Organic
+meso-erythritol,C(C(C(CO)O)O)O,395.15,Organic
+"(3-bromo-2,4,6-trimethylphenylcarbamoyl)methyliminodiacetic acid",Cc1cc(c(c(c1NC(=O)CN(CC(=O)O)CC(=O)O)C)Br)C,467.15,Organic
+"trans-1,4-dichloro-2-butene",ClCC=CCCl,275.15,Organic
+"2-bromo-4,6-dinitroaniline",c1c(cc(c(c1[N+](=O)[O-])N)Br)[N+](=O)[O-],425.15,Organic
+4-methylbenzylamine,Cc1ccc(cc1)CN,285.15,Organic
+Decanoic acid,O=C(O)CCCCCCCCC,304.15,Organic
+1-bromonaphthalene,Brc2cccc1ccccc12,272.15,Organic
+2-tridecanol,CCCCCCCCCCCC(C)O,298.15,Organic
+penbutolol,CC(C)(C)NCC(O)COc1ccccc1C2CCCC2,341.15,Organic
+N-p-Tolyl-benzamide,O=C(Nc1ccc(C)cc1)c1ccccc1,429.15,Organic
+N-propyl hexanoate,CCCCCC(=O)OCCC,204.14999999999998,Organic
+4-ethoxybenzaldehyde,CCOc1ccc(cc1)C=O,287.15,Organic
+"2,2-Dimethyl-3-methylenebicyclo[2.2.1]heptane",CC2(C)C(=C)C1CCC2C1,323.15,Organic
+Profluralin,CCCN(CC1CC1)C2=C(C=C(C=C2[N+](=O)[O-])C(F)(F)F)[N+](=O)[O-],305.15,Organic
+Butyric acid,CCCC(=O)O,268.15,Organic
+1-heptene,CCCCCC=C,154.14999999999998,Organic
+(4-Chlorophenyl)methanol,OCc1ccc(Cl)cc1,344.15,Organic
+Hydroxyurea,NC(=O)NO,417.15,Organic
+metolazone,CC2Nc1cc(Cl)c(cc1C(=O)N2c3ccccc3C)S(N)(=O)=O,525.15,Organic
+2-methyl-4-nitroaniline,Cc1cc(ccc1N)[N+](=O)[O-],405.15,Organic
+glybenzcyclamide,COc1ccc(cc1C(=O)NCCc2ccc(cc2)S(=O)(=O)NC(=O)NC3CCCCC3)Cl,446.15,Organic
+1-bromo-2-nitrobenzene,c1ccc(c(c1)[N+](=O)[O-])Br,315.15,Organic
+tetrachloroethylene,C(=C(Cl)Cl)(Cl)Cl,251.14999999999998,Organic
+1-bromo-3-chloropropane,C(CCl)CBr,214.14999999999998,Organic
+1-Isothiocyanatonaphthalene,S=C=Nc2cccc1ccccc12,331.15,Organic
+camphorquinone,CC1(C2CCC1(C(=O)C2=O)C)C,473.15,Organic
+4-methyldiphenylmethane,Cc2ccc(Cc1ccccc1)cc2,278.15,Organic
+2-pentadecanone,CCCCCCCCCCCCCC(=O)C,312.15,Organic
+Glycol acid,O=C(O)CO,353.15,Organic
+1-bromoheptane,CCCCCCCBr,215.14999999999998,Organic
+Anthracene-9-carbonitrile,N#Cc2c3ccccc3cc1ccccc12,448.15,Organic
+4-methylcyclohexene,CC1CC=CCC1,158.14999999999998,Organic
+"3,4-dinitrotoluene",O=[N+]([O-])c1cc(C)ccc1[N+]([O-])=O,329.15,Organic
+"1,2,3,4-Tetrahydronaphthalene",c1ccc2CCCCc2c1,242.14999999999998,Organic
+Protactinium,[Pa],1841.15,Element
+3-Nitrophenol,O=[N+]([O-])c1cccc(O)c1,370.15,Organic
+2-Hydroxy-3-methoxybenzaldehyde,Oc1c(cccc1OC)C=O,314.15,Organic
+3'-methoxyacetophenone,CC(=O)c1cccc(c1)OC,266.15,Organic
+phenyl_benzoate,O=C(Oc1ccccc1)c2ccccc2,343.15,Organic
+p-formyl_benzoic_acid,OC(=O)c1ccc(C=O)cc1,520.15,Organic
+"1,1,1-Trifluoroethane",CC(F)(F)F,162.14999999999998,Organic
+chlorazanil,Nc2ncnc(Nc1ccc(Cl)cc1)n2,506.15,Organic
+quinidine,COc1ccc2c(c1)c(ccn2)[C@@H]([C@H]3C[C@@H]4CC[N@]3C[C@@H]4C=C)O,443.15,Organic
+adamantane-1-carboxylic acid,C1C2CC3CC1CC(C2)(C3)C(=O)O,448.15,Organic
+2-Methylbut-1-ene,C=C(C)CC,136.14999999999998,Organic
+ethyl_propionate,CCC(=O)OCC,200.14999999999998,Organic
+cyclobutane,C1CCC1,182.14999999999998,Organic
+Diethyl (2Z)-but-2-enedioate,O=C(C=C/C(=O)OCC)OCC,263.15,Organic
+propallylonal,CC(C)C1(CC(Br)=C)C(=O)NC(=O)NC1=O,450.15,Organic
+2-Fluorophenol,Fc1ccccc1O,288.15,Organic
+Ethyl acetate,CC(=O)OCC,189.14999999999998,Organic
+quinoline,c1ccc2c(c1)cccn2,258.15,Organic
+isonicotinamide,c1cnccc1C(=O)N,430.15,Organic
+"2-amino-4,6-dichloropyrimidine",c1c(nc(nc1Cl)N)Cl,493.15,Organic
+tetraethylsilane,CC[Si](CC)(CC)CC,191.14999999999998,Organic
+Pyren-1-amine,Nc4ccc1ccc2cccc3ccc4c1c23,389.15,Organic
+1-Phenylpyrazolidin-3-one,O=C1CCN(N1)c2ccccc2,395.15,Organic
+nitroethane,CC[N+](=O)[O-],184.14999999999998,Organic
+4-nitrobenzenesulfonamide,c1cc(ccc1[N+](=O)[O-])S(=O)(=O)N,453.15,Organic
+dotriacontane,CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC,343.15,Organic
+14-heptacosanone,CCCCCCCCCCCCCC(=O)CCCCCCCCCCCCC,351.15,Organic
+"5,6-Dichlor-2-benzofuran-1,3-dion",Clc1cc2c(cc1Cl)C(=O)OC2=O,459.15,Organic
+Chlorine,[Cl],172.14999999999998,Element
+2-Ethylanthraquinone,CCC1=CC2=C(C=C1)C(=O)C3=CC=CC=C3C2=O,382.15,Organic
+Naproxen,CC(C1=CC2=C(C=C1)C=C(C=C2)OC)C(=O)O,428.15,Organic
+quinoline-4-carboxaldehyde,c1ccc2c(c1)c(ccn2)C=O,323.15,Organic
+2-amino-5-nitropyridine,c1cc(ncc1[N+](=O)[O-])N,461.15,Organic
+"1,6-Dibromohexane",BrCCCCCCBr,275.15,Organic
+2-Methylpropan-2-ol,CC(C)(C)O,298.15,Organic
+bis(4-bromophenyl) ether,c1cc(ccc1Oc2ccc(cc2)Br)Br,331.15,Organic
+"1,3-benzenedimethanol",OCc1cccc(CO)c1,331.15,Organic
+m-diisopropylbenzene,CC(C)c1cccc(c1)C(C)C,210.14999999999998,Organic
+"1-(3,5-Difluoro-4-hydroxyphenyl)propan-1-one",Fc1cc(cc(F)c1O)C(=O)CC,400.15,Organic
+2-{(E)-[4-(Dimethylamino)phenyl]diazenyl}benzoic acid,CN(C)c2ccc(/N=N/c1ccccc1C(=O)O)cc2,453.65,Organic
+"3,3-dimethylhexane",CC(C)(CC)CCC,147.14999999999998,Organic
+Tetradec-1-ene,CCCCCCCCCCCCC=C,260.15,Organic
+3-methylquinoline,Cc1cc2ccccc2nc1,288.15,Organic
+6-azauracil,c1c(=O)[nH]c(=O)[nH]n1,549.15,Organic
+"2,3-Dimethoxy-5-methyl-1,4-benzoquinone",COC1=C(OC)C(=O)C(C)=CC1=O,331.65,Organic
+Triphenyl phosphite,O(P(Oc1ccccc1)Oc2ccccc2)c3ccccc3,296.15,Organic
+"biphenyl-4,4'-dicarbonitrile",c1cc(ccc1C#N)c2ccc(cc2)C#N,507.15,Organic
+2-Bromo-1-(4-bromophenyl)ethanone,O=C(CBr)c1ccc(Br)cc1,382.15,Organic
+benzoxazole,c1ccc2c(c1)nco2,303.15,Organic
+Salicylonitrile,N#Cc1ccccc1O,366.65,Organic
+1-iodohexane,CCCCCCI,198.14999999999998,Organic
+4'-(trifluoromethyl)biphenyl-2-carboxylic acid,c1ccc(c(c1)c2ccc(cc2)C(F)(F)F)C(=O)O,442.15,Organic
+3-bromopentane,BrC(CC)CC,147.14999999999998,Organic
+Furosemide,C1=COC(=C1)CNC2=CC(=C(C=C2C(=O)O)S(=O)(=O)N)Cl,479.15,Organic
+PCB-3,C1=CC=C(C=C1)C2=CC=C(C=C2)Cl,351.15,Organic
+Tungsten,[W],3683.15,Element
+2-O-Acetyl-3-O-bromo-D-glucose,Br[C@H]1O[C@H](COC(C)=O)[C@@H](OC(C)=O)[C@H](OC(C)=O)[C@H]1OC(C)=O,362.65,Organic
+1-Chloro-3-nitrobenzene,O=[N+]([O-])c1cc(Cl)ccc1,318.15,Organic
+"1,2,3-Trichlorobenzene",C1=CC(=C(C(=C1)Cl)Cl)Cl,326.15,Organic
+phenylphosphonic acid,c1ccc(cc1)P(=O)(O)O,434.15,Organic
+"1-ethylpiperazine-2,3-dione",CCN1CCNC(=O)C1=O,383.15,Organic
+"dimethyl 1,10-decanedicarboxylate",COC(=O)CCCCCCCCCCC(=O)OC,303.15,Organic
+m-anisidine,Nc1cccc(OC)c1,273.15,Organic
+2-cyanobenzaldehyde,c1ccc(c(c1)C=O)C#N,377.15,Organic
+2-benzyl-4-chlorophenol,c1ccc(cc1)Cc2cc(ccc2O)Cl,321.15,Organic
+"2,6-di-tert-butyl-4-(dimethylaminomethyl)phenol",CC(C)(C)c1cc(cc(c1O)C(C)(C)C)CN(C)C,364.15,Organic
+2-methyldecane,CCCCCCCCC(C)C,224.14999999999998,Organic
+Mercury,[Hg],234.14999999999998,Element
+5-bromovaleric acid,C(CCBr)CC(=O)O,313.15,Organic
+"2,4-dihydroxybenzoic_acid",OC(=O)c1ccc(O)cc1O,498.15,Organic
+diethyl sulfone,CCS(=O)(=O)CC,345.15,Organic
+Ytterbium,[Yb],1097.15,Element
+p-toluamide,Cc1ccc(cc1)C(=O)N,436.15,Organic
+2-methyl-2-hexene,C/C(C)=CCCC,143.14999999999998,Organic
+"(3,4-Dimethoxyphenyl)acetic acid",COc1cc(ccc1OC)CC(=O)O,371.15,Organic
+7-Methylquinoline,Cc1cc2ncccc2cc1,309.65,Organic
+2-nitrobenzyl_alcohol,O=[N+]([O-])c1ccccc1CO,345.15,Organic
+zoxazolamine,Nc2nc1cc(Cl)ccc1o2,457.15,Organic
+"(1R,2S)-2-(Methylamino)-1-phenylpropan-1-ol",O[C@@H]([C@H](C)NC)c1ccccc1,309.15,Organic
+"1,3,5-trifluorobenzene",c1c(cc(cc1F)F)F,267.15,Organic
+"2,5-dibromonitrobenzene",O=[N+]([O-])c1cc(Br)ccc1Br,355.15,Organic
+Diethyl sulfate,O=S(=O)(OCC)OCC,249.14999999999998,Organic
+"5-Methyl-1,3,4-thiadiazol-2-amine",n1nc(sc1C)N,498.0,Organic
+"4-octanol, (.+-.)-",CCCC(O)CCCC,232.45,Organic
+2-Phenyloxirane,c1ccccc1C2CO2,236.14999999999998,Organic
+ethyl_p-toluenesulfonate,O=S(=O)(OCC)c1ccc(C)cc1,307.15,Organic
+Iron,[Fe],1808.15,Element
+2-bromofluorene,c1ccc-2c(c1)Cc3c2ccc(c3)Br,385.15,Organic
+"N,N-Diethylaniline",CCN(CC)c1ccccc1,235.14999999999998,Organic
+2-(trifluoromethyl)cinnamic acid,c1ccc(c(c1)/C=C/C(=O)O)C(F)(F)F,475.15,Organic
+(+/+)-indoprofen,O=C(O)C(C)c1ccc(cc1)N2Cc3ccccc3C2=O,485.65,Organic
+2-Nitrobenzoic acid,C1=CC=C(C(=C1)C(=O)O)[N+](=O)[O-],419.15,Organic
+4-pentynoic acid,C#CCCC(=O)O,329.15,Organic
+2-Iodo-2-methylpropane,CC(C)(C)I,235.14999999999998,Organic
+3-Chlorophenol,Oc1cc(Cl)ccc1,306.15,Organic
+Sulfamerazine,CC1=NC(=NC=C1)NS(=O)(=O)C2=CC=C(C=C2)N,508.15,Organic
+"1-bromo-2,4-dichlorobenzene",c1cc(c(cc1Cl)Cl)Br,300.15,Organic
+indole-3-carboxaldehyde,c1ccc2c(c1)c(c[nH]2)C=O,470.15,Organic
+"5,7-dimethoxycoumarin",COc1cc2c(ccc(=O)o2)c(c1)OC,421.15,Organic
+Cyclopentanol,OC1CCCC1,254.14999999999998,Organic
+iodobenzene,c1ccc(cc1)I,242.14999999999998,Organic
+"2,4,6-trimethylphenol",Cc1cc(c(c(c1)C)O)C,345.15,Organic
+Phenanthrene,C1=CC=C2C(=C1)C=CC3=CC=CC=C32,374.15,Organic
+4-phenylazophenol,c1ccc(cc1)/N=N/c2ccc(cc2)O,427.15,Organic
+diethylsilane,CC[SiH2]CC,141.14999999999998,Organic
+4-chloro-2-methoxyphenol,COc1cc(ccc1O)Cl,290.15,Organic
+6-Mercaptopurine,C1=NC2=C(N1)C(=S)N=CN2,587.15,Organic
+isovaleramide,CC(C)CC(=O)N,409.15,Organic
+Heptadecanoic acid,O=C(O)CCCCCCCCCCCCCCCC,333.15,Organic
+Iodoethane,CCI,165.14999999999998,Organic
+(2E)-But-2-ene,CC=CC,168.14999999999998,Organic
+Aluminum,[Al],933.15,Element
+1H-Benzotriazol-1-ol,On2nnc1ccccc12,432.15,Organic
+Iridium,[Ir],2683.15,Element
+"2,6-dichloroaniline",Clc1cccc(Cl)c1N,313.15,Organic
+phenylglyoxylic acid,c1ccc(cc1)C(=O)C(=O)O,338.15,Organic
+lepidine,Cc1ccnc2c1cccc2,283.15,Organic
+2-Aminoethanethiol,NCCS,369.15,Organic
+"1,1-diphenylpropane",CCC(c1ccccc1)c2ccccc2,287.15,Organic
+N-tert-butylacrylamide,CC(C)(C)NC(=O)C=C,402.15,Organic
+2-[(Carbamoyloxy)methyl]-2-methylpentyl carbamate,O=C(N)OCC(C)(COC(=O)N)CCC,378.15,Organic
+"2,3-Benzofluorene Benzo[b]fluorene",C1C2=CC=CC=C2C3=CC4=CC=CC=C4C=C31,483.15,Organic
+9-Methyl-9H-carbazole,Cn3c1ccccc1c2ccccc23,364.15,Organic
+Sulfathiazole,C1=CC(=CC=C1N)S(=O)(=O)NC2=NC=CS2,473.15,Organic
+4-Chlorobenzoyl chloride,O=C(Cl)c1ccc(Cl)cc1,286.15,Organic
+"1,2-Diiodoethane",ICCI,353.15,Organic
+"2,4-dihydroxybenzophenone",c1ccc(cc1)C(=O)c2ccc(cc2O)O,419.15,Organic
+"5-nitro-1,3-dimethylbenzene",Cc1cc(C)cc(c1)[N+](=O)[O-],347.15,Organic
+Europium,[Eu],1095.15,Element
+2-Nitro-N-phenylacetamide,O=C(Nc1ccccc1)C[N+]([O-])=O,366.15,Organic
+2-methyl-1-pentene,CCCC(=C)C,137.14999999999998,Organic
+2-amino-4-nitrophenol,Nc1cc(ccc1O)[N+]([O-])=O,417.15,Organic
+dansyl amide,CN(C)c1cccc2c1cccc2S(=O)(=O)N,493.15,Organic
+2-Iodoacetamide,ICC(N)=O,367.15,Organic
+Xanthene,C1C2=CC=CC=C2OC3=CC=CC=C31,374.15,Organic
+"2,5-dimethyl-1,3,4-thiadiazole",Cc1nnc(s1)C,336.15,Organic
+3-bromopropionic acid,C(CBr)C(=O)O,333.15,Organic
+Isonicotinohydrazide,O=C(NN)c1ccncc1,444.15,Organic
+"1-Methyl-2,4-dinitrobenzene",Cc1ccc(cc1[N+](=O)[O-])[N+]([O-])=O,341.65,Organic
+vinylbital,CCCC(C)C1(C=C)C(=O)NC(=O)NC1=O,363.15,Organic
+Phentolamine,Cc1ccc(cc1)N(CC2=NCCN2)c3cc(O)ccc3,447.65,Organic
+"2,2,4,4-tetramethylpentane",CC(C)(C)CC(C)(C)C,206.14999999999998,Organic
+Amiloride,Clc1nc(C(=O)N=C(/N)N)c(N)nc1N,513.15,Organic
+"Ethane-1,2-diamine",NCCN,281.65,Organic
+2-(n-hexyloxy)ethanol,CCCCCCOCCO,231.14999999999998,Organic
+Perylene,C1=CC2=C3C(=C1)C4=CC=CC5=C4C(=CC=C5)C3=CC=C2,551.15,Organic
+methyl dodecanoate,CCCCCCCCCCCC(=O)OC,278.15,Organic
+Nobelium,[No],1100.15,Element
+"2,2,4-trimethyl-3-pentanol",CC(C)C(O)C(C)(C)C,260.15,Organic
+papaverine,COc1ccc(cc1OC)Cc2c3cc(c(cc3ccn2)OC)OC,420.15,Organic
+1-(Chloromethyl)-2-methylbenzene,Cc1ccccc1CCl,271.15,Organic
+Succinic acid,O=C(O)CCC(=O)O,458.15,Organic
+butyric acid hydrazide,CCCC(=O)NN,317.15,Organic
+4-aminobenzonitrile,N#Cc1ccc(N)cc1,357.15,Organic
+"3,4-dibromothiophene",c1c(c(cs1)Br)Br,278.15,Organic
+4'-chloroacetophenone,CC(=O)c1ccc(cc1)Cl,292.15,Organic
+1-bromo-4-fluorobenzene,c1cc(ccc1F)Br,257.15,Organic
+"2,6-Diiodo-4-nitrophenol",Ic1cc(cc(I)c1O)[N+]([O-])=O,430.15,Organic
+"2,5-dichloropyridine",c1cc(ncc1Cl)Cl,334.15,Organic
+"3-methyl-1,2-butadiene",CC(=C=C)C,159.14999999999998,Organic
+"1,4-diethylbenzene",CCc1ccc(cc1)CC,230.14999999999998,Organic
+Platinum,[Pt],2045.15,Element
+3-chloro-4-methylphenol,Cc1ccc(cc1Cl)O,325.15,Organic
+4-(trifluoromethyl)benzamide,c1cc(ccc1C(=O)N)C(F)(F)F,457.15,Organic
+"1,3-diethoxybenzene",CCOc1cccc(c1)OCC,284.15,Organic
+sulpiride,CCN1CCCC1CNC(=O)c2cc(ccc2OC)S(N)(=O)=O,451.15,Organic
+2-Amino-2-methylpropan-1-ol,CC(C)(N)CO,303.15,Organic
+Methyl 4-hydroxybenzoate,COC(=O)C1=CC=C(C=C1)O,404.15,Organic
+octanoic acid,CCCCCCCC(=O)O,290.15,Organic
+"1,4-Dibromobenzene",C1=CC(=CC=C1Br)Br,361.15,Organic
+"2,3-dichlorotoluene",Cc1cccc(Cl)c1Cl,279.15,Organic
+1H-Imidazole,c1cncn1,363.15,Organic
+3-methyl-trans-2-pentene,CC=C(/C)CC,135.14999999999998,Organic
+2-Methylprop-1-ene,C=C(C)C,133.14999999999998,Organic
+2-methoxyphenyl benzoate,COc1ccccc1OC(=O)c2ccccc2,332.15,Organic
+2-(bromomethyl)naphthalene,c1ccc2cc(ccc2c1)CBr,326.15,Organic
+biphenyl-4-carboxylic acid,c1ccc(cc1)c2ccc(cc2)C(=O)O,498.15,Organic
+dl-norvaline,CCCC(N)C(=O)O,576.15,Organic
+"1,4-dibenzyloxybenzene",c1ccc(cc1)COc2ccc(cc2)OCc3ccccc3,400.15,Organic
+Arsenic,[As],1089.9499999999998,Element
+Diphenylpropionic acid,O=C(O)C(C)(c1ccccc1)c1ccccc1,446.15,Organic
+"oxirane, 2,3-dimethyl-, trans-",CC1OC1C,188.14999999999998,Organic
+o-toluamide,Cc1ccccc1C(=O)N,415.15,Organic
+3-chloropropionitrile,ClCCC#N,223.14999999999998,Organic
+"(8alpha,9R)-Cinchonan-9-ol",O[C@H](c2ccnc1ccccc12)[C@@H]4C[C@@H]3CC[N@]4C[C@@H]3C=C,473.15,Organic
+diethyl disulfide,CCSSCC,171.14999999999998,Organic
+"O,O-Dimethyl S-[(4-oxo-1,2,3-benzotriazin-3(4H)-yl)methyl] phosphorodithioate",COP(=S)(OC)SCN1N=Nc2ccccc2C1=O,345.15,Organic
+4-Nitrophenyl carbonochloridate,O=C(Cl)Oc1ccc(cc1)[N+]([O-])=O,351.15,Organic
+Alprenolol,CC(C)NCC(O)COc1ccccc1CC=C,381.15,Organic
+4-methylbenzyl_alcohol,Cc1ccc(CO)cc1,334.15,Organic
+(chloromethyl)cyclopropane,C1CC1CCl,182.14999999999998,Organic
+"1,4-diazabicyclo[2.2.2]octane",C1CN2CCN1CC2,431.15,Organic
+1-octadecyne,CCCCCCCCCCCCCCCCC#C,300.15,Organic
+norbornene,C1CC2CC1C=C2,319.15,Organic
+"1,4-Anhydro-6-O-stearoyl-D-glucitol",O[C@H](COC(=O)CCCCCCCCCCCCCCCCC)[C@H]1OC[C@H](O)[C@H]1O,330.15,Organic
+3-nitrobenzyl_chloride,O=[N+]([O-])c1cc(CCl)ccc1,320.15,Organic
+(Pentafluorophenyl)(phenyl)methanone,Fc1c(c(F)c(F)c(F)c1F)C(=O)c2ccccc2,310.65,Organic
+nomifensine,CN3CC(c1ccccc1)c2cccc(N)c2C3,452.15,Organic
+Chloroacetic acid,ClCC(=O)O,336.15,Organic
+isopropylcyclopropane,CC(C)C1CC1,160.14999999999998,Organic
+clotrimazole,Clc1ccccc1C(c2ccccc2)(c3ccccc3)n4ccnc4,420.15,Organic
+2-chloro-6-fluorobenzoic acid,c1cc(c(c(c1)Cl)C(=O)O)F,431.15,Organic
+"3-heptanol, 5-methyl-",CC(CC)CC(O)CC,181.95,Organic
+3-carboxybenzaldehyde,c1cc(cc(c1)C(=O)O)C=O,447.15,Organic
+2-methylstyrene,Cc1ccccc1C=C,204.14999999999998,Organic
+octamethylcyclotetrasilazane,C[Si]1(N[Si](N[Si](N[Si](N1)(C)C)(C)C)(C)C)C,369.15,Organic
+4-acetamidobenzaldehyde,CC(=O)Nc1ccc(cc1)C=O,429.15,Organic
+"2,6-Dichlorobenzaldehyde",O=Cc1c(Cl)cccc1Cl,343.65,Organic
+Sodium,[Na],371.15,Element
+2-acetyl-5-bromothiophene,CC(=O)c1ccc(s1)Br,368.15,Organic
+ethyl benzilate,CCOC(=O)C(c1ccccc1)(c2ccccc2)O,303.15,Organic
+4-Phenoxyphenol,Oc2ccc(Oc1ccccc1)cc2,353.15,Organic
+Glutaric acid,O=C(O)CCCC(=O)O,369.65,Organic
+Estriol,Oc3cc4CC[C@@H]2[C@H](CC[C@@]1(C)[C@H]2C[C@@H](O)[C@@H]1O)c4cc3,555.15,Organic
+1H-Benzimidazole-2-thiol,Sc1nc2ccccc2n1,576.15,Organic
+2-chlorobenzotrichloride,c1ccc(c(c1)C(Cl)(Cl)Cl)Cl,303.15,Organic
+"1,2,2,3-tetrabromopropane",BrC(Br)(CBr)CBr,284.15,Organic
+Bromobenzene,Brc1ccccc1,242.14999999999998,Organic
+2-chlorobenzyl alcohol,OCc1ccccc1Cl,343.15,Organic
+"(4R,4aS,6R)-4,4a-Dimethyl-6-(prop-1-en-2-yl)-4,4a,5,6,7,8-hexahydronaphthalen-2(3H)-one",C=C(C)[C@@H]1CCC2=CC(=O)C[C@@H](C)[C@]2(C)C1,309.15,Organic
+di-2-thienyl ketone,c1cc(sc1)C(=O)c2cccs2,362.15,Organic
+"2,3-dichloronitrobenzene",Clc1c(cccc1Cl)[N+]([O-])=O,335.15,Organic
+tert-butylcyclohexane,CC(C)(C)C1CCCCC1,232.14999999999998,Organic
+4-bromo-2-chlorophenol,c1cc(c(cc1Br)Cl)O,322.15,Organic
+4-Ethoxyaniline,CCOc1ccc(N)cc1,276.15,Organic
+methyl phenyl sulfoxide,CS(=O)c1ccccc1,302.15,Organic
+1-Chlorobutane,CCCCCl,150.14999999999998,Organic
+4-picoline,Cc1ccncc1,276.15,Organic
+Benzo[a]pyrene,C1=CC=C2C3=C4C(=CC2=C1)C=CC5=C4C(=CC=C5)C=C3,449.15,Organic
+4-(2-Phenylpropan-2-yl)phenol,CC(C)(c1ccc(O)cc1)c2ccccc2,344.65,Organic
+"2-Methyl-1,4-naphthoquinone",O=C2C=C(C)C(=O)c1ccccc12,375.15,Organic
+Propyl 4-hydroxybenzoate,CCCOC(=O)C1=CC=C(C=C1)O,369.15,Organic
+6-methoxy-1-tetralone,COc1ccc2c(c1)CCCC2=O,352.15,Organic
+"2,3-Dichlorophenol",Oc1cccc(Cl)c1Cl,329.15,Organic
+p-nitrophenylacetonitrile,O=[N+]([O-])c1ccc(CC#N)cc1,389.15,Organic
+2-Methyl-5-nitroaniline,Cc1ccc(cc1N)[N+]([O-])=O,380.65,Organic
+4'-fluoroacetanilide,CC(=O)Nc1ccc(cc1)F,425.15,Organic
+N-Ethyl-4-nitroaniline,CCNc1ccc(cc1)[N+]([O-])=O,369.15,Organic
+ethyl methyl sulfide,CCSC,167.14999999999998,Organic
+"(1E,4E)-1,5-Di(2-naphthyl)-1,4-pentadien-3-one",O=C(\C=C\c2ccc1c(cccc1)c2)\C=C\c2ccc1c(cccc1)c2,515.15,Organic
+Hexane,CCCCCC,178.14999999999998,Organic
+"5-Nitro-1,2-dihydroacenaphthylene",[O-][N+](=O)c1ccc2CCc3cccc1c23,376.65,Organic
+o-bromobenzonitrile,N#Cc1ccccc1Br,328.15,Organic
+"1,2,3,4-tetrahydrocarbazole",c1ccc2c(c1)c3c([nH]2)CCCC3,392.15,Organic
+1-methyl-2-propylbenzene,CCCc1ccccc1C,213.14999999999998,Organic
+N-butyl acrylate,CCCCOC(=O)C=C,209.14999999999998,Organic
+"2,3,5,6-tetrafluorophenylhydrazine",c1c(c(c(c(c1F)F)NN)F)F,362.15,Organic
+Rhenium,[Re],3453.15,Element
+triphenylsilanol,c1ccc(cc1)[Si](c2ccccc2)(c3ccccc3)O,425.15,Organic
+caroxazone,NC(=O)CN2Cc1ccccc1OC2=O,476.15,Organic
+Pent-1-ene,CCCC=C,108.14999999999998,Organic
+3-phenoxyaniline,c1ccc(cc1)Oc2cccc(c2)N,309.15,Organic
+4-Methylbenzenesulfonyl chloride,Cc1ccc(cc1)S(=O)(Cl)=O,341.15,Organic
+"3,3'-thiodipropionic acid",C(CSCCC(=O)O)C(=O)O,404.15,Organic
+benzyl mercaptan,c1ccc(cc1)CS,243.14999999999998,Organic
+malononitrile,N#CCC#N,307.15,Organic
+1-Methoxy-2-nitrobenzene,COc1ccccc1[N+]([O-])=O,282.54999999999995,Organic
+4-acetylphenoxyacetic acid,CC(=O)c1ccc(cc1)OCC(=O)O,446.15,Organic
+"(2E,4E)-Hexa-2,4-dienoic acid",CC=CC=CC(=O)O,407.15,Organic
+4-hydroxypyridine,c1cnccc1O,418.15,Organic
+4-Nitroaniline,O=[N+]([O-])c1ccc(N)cc1,421.15,Organic
+levulinic acid,CC(=O)CCC(=O)O,302.15,Organic
+2-bromobenzoyl chloride,c1ccc(c(c1)C(=O)Cl)Br,283.15,Organic
+4H-Cyclopenta[def]phenanthrene,c1cc2cccc3Cc4cccc1c4c23,389.15,Organic
+diphenyl phosphate,c1ccc(cc1)OP(=O)(O)Oc2ccccc2,339.15,Organic
+m-xylene,Cc1cccc(c1)C,226.14999999999998,Organic
+Biphenyl,C1=CC=C(C=C1)C2=CC=CC=C2,342.15,Organic
+3-(trifluoromethyl)benzonitrile,c1cc(cc(c1)C(F)(F)F)C#N,289.15,Organic
+2-methylbenzothiazole,Cc1nc2ccccc2s1,285.15,Organic
+1-Iodo-3-nitrobenzene,Ic1cccc(c1)[N+](=O)[O-],310.15,Organic
+isobutyramide,CC(C)C(N)=O,402.15,Organic
+5-nitrosalicylic acid,c1cc(c(cc1[N+](=O)[O-])C(=O)O)O,505.15,Organic
+Methanethiol,CS,152.14999999999998,Organic
+Indomethacin,CC1=C(C2=C(N1C(=O)C3=CC=C(C=C3)Cl)C=CC(=C2)OC)CC(=O)O,432.15,Organic
+"propanoic acid, 2-(2-chlorophenoxy)-",Clc1ccccc1OC(C)C(=O)O,387.15,Organic
+"2,2,2-trichloroethanol",C(C(Cl)(Cl)Cl)O,291.15,Organic
+2-(trifluoromethyl)aniline,c1ccc(c(c1)C(F)(F)F)N,239.14999999999998,Organic
+pindolol,CC(C)NCC(O)COc1cccc2[nH]ccc12,443.15,Organic
+Hex-1-ene,C=CCCCC,133.14999999999998,Organic
+p-vinylphenol,C=Cc1ccc(O)cc1,346.15,Organic
+N-propyl 4-aminobenzoate,CCCOC(=O)c1ccc(cc1)N,347.15,Organic
+5-chloro-2(3h)-benzoxazolone,c1cc2c(cc1Cl)nc(o2)O,464.15,Organic
+"1-Amino-2-methyl-9,10-anthraquinone",O=C3c1ccccc1C(=O)c2c3ccc(C)c2N,478.15,Organic
+1-naphthylacetonitrile,c1ccc2c(c1)cccc2CC#N,307.15,Organic
+"2,3-dimethyl-1-butene",CC(C)C(=C)C,116.14999999999998,Organic
+4-fluorobiphenyl,c1ccc(cc1)c2ccc(cc2)F,347.15,Organic
+Glycerol,OCC(O)CO,290.95,Organic
+Methyl 4-aminobenzoate,COC(=O)C1=CC=C(C=C1)N,387.15,Organic
+2-ethylaniline,CCc1ccccc1N,229.14999999999998,Organic
+2-cyanobenzamide,c1ccc(c(c1)C#N)C(=O)N,446.15,Organic
+diethyl_succinate,O=C(CCC(=O)OCC)OCC,253.14999999999998,Organic
+Sulfuryl difluoride,FS(F)(=O)=O,137.34999999999997,Organic
+N-phenylmaleimide,c1ccc(cc1)N2C(=O)C=CC2=O,362.15,Organic
+4-butoxyphenol,Oc1ccc(OCCCC)cc1,338.15,Organic
+diethyl_sebacate,O=C(CCCCCCCCC(=O)OCC)OCC,275.15,Organic
+4-(aminomethyl)pyridine,c1cnccc1CN,265.15,Organic
+bis(4-chlorophenyl) disulfide,c1cc(ccc1SSc2ccc(cc2)Cl)Cl,346.15,Organic
+2-mercaptoimidazole,c1cnc([nH]1)S,498.15,Organic
+delavirdine,CC(C)Nc1cccnc1N2CCN(CC2)C(=O)c4cc3cc(NS(C)(=O)=O)ccc3[nH]4,499.15,Organic
+o-chloroiodobenzene,Ic1ccccc1Cl,274.15,Organic
+1-bromobutane,CCCCBr,161.14999999999998,Organic
+"2,6-dichloro-3-cyano-4-methylpyridine",Cc1cc(nc(c1C#N)Cl)Cl,383.15,Organic
+"1,5-dichloropentane",C(CCCl)CCCl,201.14999999999998,Organic
+"1,1,2-tribromoethane",BrC(Br)CBr,244.14999999999998,Organic
+"3,4-dihydroxyphenylacetic acid",c1cc(c(cc1CC(=O)O)O)O,402.15,Organic
+Yttrium,[Y],1796.15,Element
+4-ethyltoluene,CCc1ccc(cc1)C,211.14999999999998,Organic
+naphthalene-2-sulfonyl chloride,c1ccc2cc(ccc2c1)S(=O)(=O)Cl,349.15,Organic
+heptafluorobutyric acid,C(=O)(C(C(C(F)(F)F)(F)F)(F)F)O,255.14999999999998,Organic
+"5,5-dimethylhydantoin",CC1(C(=O)NC(=O)N1)C,449.15,Organic
+2-(trifluoromethyl)benzoic acid,c1ccc(c(c1)C(=O)O)C(F)(F)F,382.15,Organic
+(2E)-But-2-enal,CC=CC=O,197.14999999999998,Organic
+3-(4-hydroxyphenyl)propionic acid,c1cc(ccc1CCC(=O)O)O,402.15,Organic
+tetradecyl_aldehyde,CCCCCCCCCCCCCC=O,297.15,Organic
+Rhodium,[Rh],2239.15,Element
+Germanium,[Ge],1210.15,Element
+3-benzoylpropionic acid,c1ccc(cc1)C(=O)CCC(=O)O,390.15,Organic
+2-fluorobenzoic acid,c1ccc(c(c1)C(=O)O)F,397.15,Organic
+allyl iodide,C=CCI,174.14999999999998,Organic
+"O,O-Dimethyl S-[2-(methylamino)-2-oxoethyl] phosphorodithioate",COP(=S)(OC)SCC(=O)NC,324.65,Organic
+2-isopropylnaphthalene,CC(C)c1ccc2ccccc2c1,287.15,Organic
+2-chlorobenzhydrazide,c1ccc(c(c1)C(=O)NN)Cl,391.15,Organic
+2-methylbenzimidazole,Cc1[nH]c2ccccc2n1,449.15,Organic
+4-methylcyclohexanone,CC1CCC(=O)CC1,232.14999999999998,Organic
+1H-Benzotriazole,c1cccc2nnnc12,370.15,Organic
+Cyclopentanone,O=C1CCCC1,222.14999999999998,Organic
+4-hydroxy-2-methylquinoline,Cc1cc(c2ccccc2n1)O,508.15,Organic
+piperonal,c1cc2c(cc1C=O)OCO2,309.15,Organic
+Oxygen,[O],55.14999999999998,Element
+N-propyl formate,CCCOC=O,180.14999999999998,Organic
+dextromoramide,CC(CN1CCOCC1)C(C(=O)N2CCCC2)(c3ccccc3)c4ccccc4,453.15,Organic
+acrylamide,C=CC(N)=O,357.15,Organic
+4-bromophenylacetic acid,c1cc(ccc1CC(=O)O)Br,390.15,Organic
+vinylacetic acid,C=CCC(=O)O,234.14999999999998,Organic
+"2,4,5-trimethoxybenzoic acid",COc1cc(c(cc1OC)OC)C(=O)O,417.15,Organic
+Dodec-1-ene,CCCCCCCCCCC=C,238.14999999999998,Organic
+6-Aminohexan-1-ol,NCCCCCCO,329.15,Organic
+"N,N-dimethylurea",CN(C)C(=O)N,453.15,Organic
+Bromoform,BrC(Br)Br,282.15,Organic
+4-chloro-3-nitroaniline,O=[N+]([O-])c1cc(N)ccc1Cl,373.15,Organic
+isopropylcyclopentane,CC(C)C1CCCC1,162.14999999999998,Organic
+azoxybenzene,c1ccc(cc1)/N=[N+](/c2ccccc2)[O-],308.15,Organic
+allylamine,C=CCN,185.14999999999998,Organic
+16-hydroxyhexadecanoic acid,C(CCCCCCCC(=O)O)CCCCCCCO,372.15,Organic
+1-octadecanol,CCCCCCCCCCCCCCCCCCO,334.15,Organic
+2-amino-5-chlorobenzonitrile,c1cc(c(cc1Cl)C#N)N,369.15,Organic
+m-bromoaniline,Nc1cc(Br)ccc1,290.15,Organic
+(1R)-camphor,C[C@@]12CC[C@@H](C1(C)C)CC2=O,451.15,Organic
+"2,3,4,5,6-pentamethylbenzyl chloride",Cc1c(c(c(c(c1C)C)CCl)C)C,356.15,Organic
+"1,2,4-Trimethylbenzene",Cc1cc(C)c(C)cc1,229.34999999999997,Organic
+ethyl indole-2-carboxylate,CCOC(=O)c1cc2ccccc2[nH]1,397.15,Organic
+"1,4-benzenedimethanol",OCc1ccc(CO)cc1,391.15,Organic
+2-naphthoyl chloride,c1ccc2cc(ccc2c1)C(=O)Cl,323.15,Organic
+biphenyl-4-carboxaldehyde,c1ccc(cc1)c2ccc(cc2)C=O,332.15,Organic
+4'-methylacetanilide,Cc1ccc(cc1)NC(=O)C,422.15,Organic
+bis(2-nitrophenyl) disulfide,c1ccc(c(c1)[N+](=O)[O-])SSc2ccccc2[N+](=O)[O-],467.15,Organic
+nonanoyl chloride,CCCCCCCCC(=O)Cl,212.14999999999998,Organic
+Pentan-3-one,CCC(=O)CC,233.14999999999998,Organic
+1-Ethoxy-2-(2-ethoxyethoxy)ethane,CCOCCOCCOCC,229.14999999999998,Organic
+Methanol,CO,175.14999999999998,Organic
+2-methyl-6-nitroaniline,Cc1cccc(c1N)[N+](=O)[O-],368.15,Organic
+2-naphthaldehyde,c1ccc2cc(ccc2c1)C=O,334.15,Organic
+2-bromo-1-butene,BrC(=C)CC,140.14999999999998,Organic
+Anthracen-9(10H)-one,O=C1c3ccccc3Cc2ccccc12,429.65,Organic
+m-tolunitrile,N#Cc1cccc(C)c1,250.14999999999998,Organic
+4-phenoxybenzaldehyde,c1ccc(cc1)Oc2ccc(cc2)C=O,298.15,Organic
+2-amino-3-methylpyridine,Cc1cccnc1N,304.15,Organic
+2-bromopentane,CCCC(C)Br,177.14999999999998,Organic
+"2,5-dimethyl-1,5-hexadiene",CC(=C)CCC(=C)C,198.14999999999998,Organic
+Tetraethyl orthosilicate,CCO[Si](OCC)(OCC)OCC,187.14999999999998,Organic
+"2,4-dichlorotoluene",Cc1ccc(cc1Cl)Cl,260.15,Organic
+"1,4-bis(bromomethyl)benzene",BrCc1ccc(cc1)CBr,415.15,Organic
+"2,6-Di-tert-butylpyridine",CC(C)(C)c1cccc(n1)C(C)(C)C,275.15,Organic
+"2,4,6-Trimethylpyridine",Cc1cc(C)cc(C)n1,227.14999999999998,Organic
+"2,4,6-trichloropyrimidine",c1c(nc(nc1Cl)Cl)Cl,296.15,Organic
+2-Methylbut-3-yn-2-ol,C#CC(C)(C)O,275.75,Organic
+phenoxyacetic_acid,O=C(O)COc1ccccc1,373.15,Organic
+Propionic acid,CCC(=O)O,252.34999999999997,Organic
+pentachloroaniline,c1(c(c(c(c(c1Cl)Cl)Cl)Cl)Cl)N,505.15,Organic
+o-xylylene dibromide,c1ccc(c(c1)CBr)CBr,367.15,Organic
+4-methylcatechol,Cc1ccc(c(c1)O)O,341.15,Organic
+2-aminobenzonitrile,N#Cc1ccccc1N,321.15,Organic
+tropicamide,CCN(Cc1ccncc1)C(=O)C(CO)c2ccccc2,369.15,Organic
+2-hydroxybenzothiazole,c1ccc2c(c1)nc(s2)O,411.15,Organic
+3-hydroxybenzyl_alcohol,OCc1cc(O)ccc1,345.15,Organic
+butalbital,CC(C)CC1(CC=C)C(=O)NC(=O)NC1=O,411.15,Organic
+Sebacic acid,O=C(O)CCCCCCCCC(=O)O,407.65,Organic
+cimetidine,CNC(NCCSCc1nc[nH]c1C)=NC#N,414.15,Organic
+"1,3-diiodobenzene",c1cc(cc(c1)I)I,309.15,Organic
+Acetanilide,CC(=O)NC1=CC=CC=C1,387.15,Organic
+N-methylsuccinimide,CN1C(=O)CCC1=O,339.15,Organic
+N-phenylanthranilic acid,c1ccc(cc1)Nc2ccccc2C(=O)O,460.15,Organic
+4-chlorobenzenesulfonamide,O=S(N)(=O)c1ccc(Cl)cc1,418.15,Organic
+3-iodopropionic acid,C(CI)C(=O)O,355.15,Organic
+amobarbital,CCC1(CCC(C)C)C(=O)NC(=O)NC1=O,429.15,Organic
+p-tolylacetic acid,Cc1ccc(cc1)CC(=O)O,365.15,Organic
+"2,4,6-trimethylbenzoic acid",Cc1cc(c(c(c1)C)C(=O)O)C,427.15,Organic
+Terbium,[Tb],1633.15,Element
+2-phenylquinoline,c1ccc(cc1)c2ccc3ccccc3n2,356.15,Organic
+2-isopropylphenol,CC(C)c1ccccc1O,289.15,Organic
+"3,5-lutidine",Cc1cc(cnc1)C,264.15,Organic
+diphenylcarbamyl chloride,c1ccc(cc1)N(c2ccccc2)C(=O)Cl,357.15,Organic
+"2,6-dichlorothiobenzamide",c1cc(c(c(c1)Cl)C(=S)N)Cl,424.15,Organic
+Pentabromophenol,Brc1c(O)c(Br)c(Br)c(Br)c1Br,503.15,Organic
+2-methyldiphenylmethane,Cc2ccccc2Cc1ccccc1,280.15,Organic
+di-n-pentyl sulfide,CCCCCSCCCCC,222.14999999999998,Organic
+phthalic anhydride,c1ccc2c(c1)C(=O)OC2=O,405.15,Organic
+tetramethylethylene,CC(=C(C)C)C,198.14999999999998,Organic
+Diazoxide,Clc1ccc2NC(C)=NS(=O)(=O)c2c1,603.65,Organic
+bromopentamethylbenzene,Cc1c(c(c(c(c1C)C)Br)C)C,435.15,Organic
+Fluoroform,FC(F)F,113.14999999999998,Organic
+"4,4'-DDT",C1=CC(=CC=C1C(C2=CC=C(C=C2)Cl)C(Cl)(Cl)Cl)Cl,383.15,Organic
+"1,2,4,5-Tetrachlorobenzene",C1=C(C(=CC(=C1Cl)Cl)Cl)Cl,412.15,Organic
+"2,3-difluorobenzoic acid",c1cc(c(c(c1)F)F)C(=O)O,435.15,Organic
+2-chloro-4-nitrobenzamide,c1cc(c(cc1[N+](=O)[O-])Cl)C(=O)N,443.15,Organic
+diisobutylamine,CC(C)CNCC(C)C,196.14999999999998,Organic
+Butyl 4-aminobenzoate,CCCCOC(=O)C1=CC=C(C=C1)N,331.15,Organic
+methyl phenyl sulfone,CS(=O)(=O)c1ccccc1,360.15,Organic
+o-methoxy_phenylacetonitrile,COc1ccccc1CC#N,339.15,Organic
+p-chlorocumene,CC(C)c1ccc(Cl)cc1,261.15,Organic
+"2,4-dichloroaniline",Clc1cc(Cl)c(N)cc1,334.15,Organic
+Acrylaldehyde,C=CC=O,186.14999999999998,Organic
+Ethanethiol,CCS,125.14999999999998,Organic
+Butan-2-one,CC(=O)CC,186.14999999999998,Organic
+p-bromophenol,Oc1ccc(Br)cc1,339.15,Organic
+acetaldehyde dimethyl acetal,CC(OC)OC,160.14999999999998,Organic
+1-formylpiperidine,C1CCN(CC1)C=O,242.14999999999998,Organic
+Sulfapyridine,C1=CC=NC(=C1)NS(=O)(=O)C2=CC=C(C=C2)N,463.15,Organic
+"2,4,4-Trimethylpent-1-ene",C=C(C)CC(C)(C)C,179.14999999999998,Organic
+Vanadium,[V],2163.15,Element
+Hexan-2-one,CC(=O)CCCC,216.14999999999998,Organic
+tetrabromothiophene,c1(c(c(sc1Br)Br)Br)Br,388.15,Organic
+Propyl acetate,CC(=O)OCCC,178.14999999999998,Organic
+"4,4'-thiodiphenol",c1cc(ccc1O)Sc2ccc(cc2)O,426.15,Organic
+"1,4-dihydroxyanthraquinone",c1ccc2c(c1)C(=O)c3c(ccc(c3C2=O)O)O,470.15,Organic
+4-methoxybenzyl_alcohol,COc1ccc(CO)cc1,299.15,Organic
+Biphenyl-2-amine,Nc2ccccc2c1ccccc1,324.65,Organic
+9-octadecynoic acid,CCCCCCCCC#CCCCCCCCC(=O)O,318.15,Organic
+Benzo[e]acephenanthrylene,c1cccc5c1cc4c2c5cccc2c3ccccc34,437.15,Organic
+"3,4-dimethoxyphenol",COc1cc(O)ccc1OC,356.15,Organic
+2-Methylpentane,CC(C)CCC,119.14999999999998,Organic
+reserpine,COc1ccc2c(c1)[nH]c3c2CCN4[C@@H]3C[C@H]5[C@@H](C4)C[C@H]([C@@H]([C@H]5C(=O)OC)OC)OC(=O)c6cc(c(c(c6)OC)OC)OC,538.15,Organic
+methyl dichloroacetate,COC(=O)C(Cl)Cl,221.14999999999998,Organic
+Butan-1-amine,CCCCN,224.14999999999998,Organic
+methyl_3-hydroxybenzoate,Oc1cc(ccc1)C(=O)OC,347.15,Organic
+3-methyl-2-pyridone,Cc1ccc[nH]c1=O,413.15,Organic
+bis-2-ethylhexyl_phthalate,CCC(CCCC)COC(=O)c1ccccc1C(=O)OCC(CC)CCCC,223.14999999999998,Organic
+quinoline-4-carboxylic acid,c1ccc2c(c1)c(ccn2)C(=O)O,527.15,Organic
+1-Methoxypropan-2-ol,CC(O)COC,176.14999999999998,Organic
+Suberic acid,O=C(O)CCCCCCC(=O)O,416.15,Organic
+"2-bromo-4,6-dichloroaniline",c1c(cc(c(c1Cl)N)Br)Cl,353.15,Organic
+D-pantolactone,CC1(COC(=O)C1O)C,363.15,Organic
+Nitrobenzene,[O-][N+](=O)c1ccccc1,278.15,Organic
+Samarium,[Sm],1345.15,Element
+desyl chloride,c1ccc(cc1)C(C(=O)c2ccccc2)Cl,340.15,Organic
+2-(2-Methyl-5-nitro-1H-imidazol-1-yl)ethanol,Cc1ncc([N+]([O-])=O)n1CCO,433.15,Organic
+"2,6-difluorobenzonitrile",c1cc(c(c(c1)F)C#N)F,303.15,Organic
+1-bromo-4-tert-butylbenzene,CC(C)(C)c1ccc(Br)cc1,289.15,Organic
+4-fluoro-2-nitrophenol,c1cc(c(cc1F)[N+](=O)[O-])O,348.15,Organic
+4-ethoxy-3-methoxybenzaldehyde,CCOc1ccc(cc1OC)C=O,334.15,Organic
+o-anisic_acid,COc1ccccc1C(=O)O,372.15,Organic
+"(2,4-Dichlorophenoxy)acetic acid",Clc1cc(Cl)ccc1OCC(=O)O,411.15,Organic
+3-methyl-cis-2-pentene,CC=C(C)CC,138.14999999999998,Organic
+2-picolinic acid,c1ccnc(c1)C(=O)O,410.15,Organic
+fenoxycarb,O=C(OCC)NCCOc1ccc(cc1)Oc2ccccc2,326.65,Organic
+"3,5-dichlorophenol",Oc1cc(Cl)cc(Cl)c1,341.15,Organic
+9H-Fluoren-9-ol,OC3c1ccccc1c2ccccc23,426.65,Organic
+"b-Chlordane, trans-Chlordane",C1C2C(C(C1Cl)Cl)C3(C(=C(C2(C3(Cl)Cl)Cl)Cl)Cl)Cl,377.15,Organic
+1-methyl-1-ethylcyclopropane,CC1(CC)CC1,143.14999999999998,Organic
+Pyrimidine,c1ccncn1,294.15,Organic
+4-hydroxyphenylacetic acid,c1cc(ccc1CC(=O)O)O,422.15,Organic
+3-methylbiphenyl,Cc1cccc(c1)c2ccccc2,278.15,Organic
+1-Methyl-3-nitrobenzene,Cc1cc(ccc1)[N+](=O)[O-],288.65,Organic
+Erbium,[Er],1795.15,Element
+2-methylheptane,CC(C)CCCCC,164.14999999999998,Organic
+trans-Stilbene,C1=CC=C(C=C1)/C=C/C2=CC=CC=C2,398.15,Organic
+Nonadecane,CCCCCCCCCCCCCCCCCCC,306.15,Organic
+"5-bromo-1,2,4-trimethylbenzene",Cc1cc(C)c(Br)cc1C,344.15,Organic
+"6-Methoxy-1,3-benzothiazol-2-amine",COc1ccc2nc(N)sc2c1,439.15,Organic
+"1,8-octanediol",C(CCCCO)CCCO,333.15,Organic
+pentyl_butyrate,O=C(CCC)OCCCCC,200.14999999999998,Organic
+taurolidine,O=S1(=O)CCN(CN1)CN2CCS(=O)(=O)NC2,427.15,Organic
+Trifluoroacetic anhydride,FC(F)(F)C(=O)OC(=O)C(F)(F)F,210.14999999999998,Organic
+"3,5-dichlorobenzoic_acid",Clc1cc(cc(Cl)c1)C(=O)O,459.15,Organic
+ethyl_4-nitrobenzoate,O=[N+]([O-])c1ccc(cc1)C(=O)OCC,331.15,Organic
+"2,4'-dichloroacetophenone",c1cc(ccc1C(=O)CCl)Cl,374.15,Organic
+Cyclohexane,C1CCCCC1,280.15,Organic
+tribenzylamine,c1ccc(cc1)CN(Cc2ccccc2)Cc3ccccc3,366.15,Organic
+Ipronidazole,CC(C)C1=NC=C(N1C)[N+](=O)[O-],334.15,Organic
+Aprobarbital,O=C1NC(=O)NC(=O)C1(CC=C)C(C)C,414.15,Organic
+4-n-nonylphenol,CCCCCCCCCc1ccc(cc1)O,318.15,Organic
+triadimenol,CC(C)(C)C(O)C(Oc1ccc(Cl)cc1)n2cncn2,408.65,Organic
+cyclobutanone,C1CC(=O)C1,222.14999999999998,Organic
+2-hexadecanol,CC(O)CCCCCCCCCCCCCC,320.15,Organic
+perphenazine,OCCN4CCN(CCCN2c1ccccc1Sc3ccc(Cl)cc23)CC4,367.15,Organic
+Amitriptyline,CN(C)CCC=C1c3ccccc3CCc2ccccc12,469.65,Organic
+"2,2-Dimethylbutane",CC(C)(C)CC,173.14999999999998,Organic
+"1,2-O-[(1R)-2,2,2-Trichloroethylidene]-alpha-D-glucofuranose",OC[C@@H](O)[C@H]1O[C@@H]2O[C@@H](O[C@@H]2[C@H]1O)C(Cl)(Cl)Cl,460.15,Organic
+perazine,CN1CCN(CC1)CCCN2c4ccccc4Sc3ccccc23,326.15,Organic
+"2,6-dimethoxytoluene",Cc1c(cccc1OC)OC,313.15,Organic
+6-nitropiperonal,c1c(c(cc2c1OCO2)[N+](=O)[O-])C=O,368.15,Organic
+Oxosulfane oxide,O=S=O,200.14999999999998,Organic
+"1,2-bis(2-chloroethoxy)ethane",C(COCCCl)OCCCl,241.14999999999998,Organic
+4-aminobenzyl_cyanide,Nc1ccc(CC#N)cc1,318.15,Organic
+p-anisaldehyde,COc1ccc(C=O)cc1,272.15,Organic
+4-fluorophenylacetic acid,c1cc(ccc1CC(=O)O)F,356.15,Organic
+Methyl 3-nitrobenzoate,O=[N+]([O-])c1cc(ccc1)C(=O)OC,351.15,Organic
+isobutylcyclopentane,CC(C)CC1CCCC1,158.14999999999998,Organic
+3-Chloro-4-fluoroaniline,Nc1cc(Cl)c(F)cc1,318.65,Organic
+3-hydroxy-2-naphthoic acid,c1ccc2cc(c(cc2c1)C(=O)O)O,493.15,Organic
+isobutyl isobutyrate,CC(C)COC(=O)C(C)C,192.14999999999998,Organic
+N-isopropyl-n'-phenyl-p-phenylenediamine,CC(C)Nc1ccc(cc1)Nc2ccccc2,350.15,Organic
+3-methyl-3-ethylpentane,CC(CC)(CC)CC,182.14999999999998,Organic
+benzenesulfonamide,O=S(=O)(N)c1ccccc1,424.15,Organic
+"2,6-dichloro-4-nitroaniline",c1c(cc(c(c1Cl)N)Cl)[N+](=O)[O-],462.15,Organic
+"2-amino-5-ethyl-1,3,4-thiadiazole",CCc1nnc(s1)N,473.15,Organic
+4-fluoroaniline,c1cc(ccc1N)F,271.15,Organic
+1-acetamidoadamantane,CC(=O)NC12CC3CC(C1)CC(C3)C2,421.15,Organic
+Decafluorobiphenyl,Fc1c(c(F)c(F)c(F)c1F)c2c(F)c(F)c(F)c(F)c2F,340.15,Organic
+2-chloroacrylic acid,C=C(C(=O)O)Cl,338.15,Organic
+4-methoxyphenyl isothiocyanate,COc1ccc(cc1)N=C=S,292.15,Organic
+"2,2'-dimethylbiphenyl",Cc2ccccc2c1ccccc1C,291.15,Organic
+4-chloro-3-nitrobenzonitrile,c1cc(c(cc1C#N)[N+](=O)[O-])Cl,373.15,Organic
+"2,4-dimethyl-1-pentene",C=C(C)CC(C)C,149.14999999999998,Organic
+bis(diphenylphosphino)methane,c1ccc(cc1)P(CP(c2ccccc2)c3ccccc3)c4ccccc4,392.15,Organic
+2-phenyl-2-propanol,CC(O)(C)c1ccccc1,307.15,Organic
+2-bromobiphenyl,Brc2ccccc2c1ccccc1,275.15,Organic
+ethylcyclobutane,CCC1CCC1,130.14999999999998,Organic
+dibenzothiophene,c1ccc2c(c1)c3ccccc3s2,372.15,Organic
+ethyl 2-nitrobenzoate,CCOC(=O)c1ccccc1[N+](=O)[O-],301.15,Organic
+3-chloro-p-anisidine,COc1ccc(N)cc1Cl,323.15,Organic
+Manganese,[Mn],1518.15,Element
+terephthaloyl chloride,c1cc(ccc1C(=O)Cl)C(=O)Cl,354.15,Organic
+4-hydroxyindole,c1cc2c(cc[nH]2)c(c1)O,371.15,Organic
+4-hydroxyquinoline,c1ccc2c(c1)c(ccn2)O,476.15,Organic
+ethyl nicotinate,CCOC(=O)c1cccnc1,282.15,Organic
+4-nitrophthalic acid,c1cc(c(cc1[N+](=O)[O-])C(=O)O)C(=O)O,436.15,Organic
+"2,6-dimethylheptane",CC(C)CCCC(C)C,170.14999999999998,Organic
+N-Hydroxybutan-2-imine,CC(CC)=NO,243.64999999999998,Organic
+hyodeoxycholic acid,C[C@H](CCC(=O)O)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2C[C@@H]([C@H]4[C@@]3(CC[C@H](C4)O)C)O)C,471.15,Organic
+isobutyric anhydride,CC(C)C(=O)OC(=O)C(C)C,217.14999999999998,Organic
+1H-Phenalen-1-one,O=C3C=Cc2cccc1cccc3c12,427.65,Organic
+methyl n-methylanthranilate,CNc1ccccc1C(=O)OC,291.15,Organic
+Biphenyl-4-amine,Nc1ccc(cc1)c2ccccc2,326.15,Organic
+N-octyl gallate,CCCCCCCCOC(=O)c1cc(c(c(c1)O)O)O,372.15,Organic
+o-cyanobiphenyl,N#Cc2ccccc2c1ccccc1,311.15,Organic
+"2,4,5-trimethoxybenzaldehyde",COc1cc(OC)c(cc1OC)C=O,387.15,Organic
+benzanilide,O=C(Nc1ccccc1)c2ccccc2,436.15,Organic
+Butan-2-ol,CC(O)CC,158.14999999999998,Organic
+pentachloropyridine,c1(c(c(nc(c1Cl)Cl)Cl)Cl)Cl,398.15,Organic
+catechol diacetate,O=C(C)Oc1ccccc1OC(C)=O,337.15,Organic
+m-aminobenzamide,O=C(N)c1cc(N)ccc1,388.15,Organic
+(6E)-N-(4-Hydroxy-3-methoxybenzyl)-8-methylnon-6-enamide,Oc1ccc(cc1OC)CNC(=O)CCCC/C=C/C(C)C,339.15,Organic
+phenyl carbamate,c1ccc(cc1)OC(=O)N,424.15,Organic
+ethyl stearate,CCCCCCCCCCCCCCCCCC(=O)OCC,308.15,Organic
+"2,5-Dihydrothiophene 1,1-dioxide",O=S1(=O)CC=CC1,337.65,Organic
+o-bromoiodobenzene,Ic1ccccc1Br,283.15,Organic
+benzyl cinnamate,c1ccc(cc1)COC(=O)/C=C/c2ccccc2,308.15,Organic
+hexamethyldisilane,C[Si](C)(C)[Si](C)(C)C,285.15,Organic
+astemizole,COc5ccc(CCN1CCC(CC1)Nc3nc2ccccc2n3Cc4ccc(F)cc4)cc5,422.15,Organic
+phenanthrene-9-carboxaldehyde,c1ccc2c(c1)cc(c3c2cccc3)C=O,375.15,Organic
+4-iodobenzonitrile,c1cc(ccc1C#N)I,399.15,Organic
+triacetoxy(methyl)silane,CC(=O)O[Si](C)(OC(=O)C)OC(=O)C,316.15,Organic
+tetraphenylsilane,c1ccc(cc1)[Si](c2ccccc2)(c3ccccc3)c4ccccc4,510.15,Organic
+mcpp,Clc1cc(C)c(OC(C)C(=O)O)cc1,367.15,Organic
+p-bromophenylacetonitrile,Brc1ccc(CC#N)cc1,321.15,Organic
+phthalimide,c1ccc2c(c1)C(=O)NC2=O,507.15,Organic
+2-amino-5-nitrobenzophenone,c1ccc(cc1)C(=O)c2cc(ccc2N)[N+](=O)[O-],440.15,Organic
+D-Ribose,O[C@@H](C=O)[C@H](O)[C@H](O)CO,355.15,Organic
+"3,3-dimethylacrylic acid",CC(=CC(=O)O)C,340.15,Organic
+"1,8-naphthalic anhydride",c1cc2cccc3c2c(c1)C(=O)OC3=O,544.15,Organic
+hydroquinone,Oc1ccc(O)cc1,448.15,Organic
+"2,3-dimethylaniline",Cc1cccc(N)c1C,275.15,Organic
+"4',5,7-trihydroxyflavanone",c1cc(ccc1C2CC(=O)c3c(cc(cc3O2)O)O)O,523.15,Organic
+diphenylacetyl chloride,c1ccc(cc1)C(c2ccccc2)C(=O)Cl,326.15,Organic
+gemfibrozil,Cc1ccc(C)c(OCCCC(C)(C)C(O)=O)c1,334.15,Organic
+1-Chloro-4-(trifluoromethyl)benzene,FC(F)(F)c1ccc(Cl)cc1,237.14999999999998,Organic
+4-bromo-3-methylphenol,Cc1cc(ccc1Br)O,332.15,Organic
+Hexanoic acid,CCCCCC(=O)O,270.15,Organic
+phenylacetic_acid,OC(=O)Cc1ccccc1,352.15,Organic
+Methyl benzoate,COC(=O)c1ccccc1,261.15,Organic
+"2,3,4,5,6-pentafluorobenzamide",c1(c(c(c(c(c1F)F)F)F)F)C(=O)N,421.15,Organic
+"(2E)-2-(Hydroxyimino)-1,2-diphenylethanol",OC(C(=NO)c1ccccc1)c2ccccc2,427.15,Organic
+kojic acid,c1c(occ(c1=O)O)CO,427.15,Organic
+5-bromo-2-hydroxybenzyl alcohol,c1cc(c(cc1Br)CO)O,382.15,Organic
+"pregnane, (5.beta.)-",CCC2CCC3C4CCC1CCCCC1(C)C4CCC23C,356.65,Organic
+"1,2-Oxathiolane 2,2-dioxide",O=S1(=O)CCCO1,305.15,Organic
+(2E)-3-Phenylacrylaldehyde,O=CC=Cc1ccccc1,266.15,Organic
+formic acid hydrazide,C(=O)NN,330.15,Organic
+quinoline-2-carboxaldehyde,c1ccc2c(c1)ccc(n2)C=O,341.15,Organic
+m-phenylenediamine,Nc1cccc(N)c1,338.15,Organic
+"1H-Indole-2,3-dione",O=C1c2ccccc2NC1=O,473.15,Organic
+p-tolyl isothiocyanate,Cc1ccc(cc1)N=C=S,298.15,Organic
+methyl chloroacetate,COC(=O)CCl,241.14999999999998,Organic
+"4-bromo-n,n-diethylaniline",CCN(CC)c1ccc(cc1)Br,307.15,Organic
+"1,2,3-trichloropropane",C(C(CCl)Cl)Cl,259.15,Organic
+"2,4-Dichlorophenol",C1=CC(=C(C=C1Cl)Cl)O,315.65,Organic
+4-{4-[Bis(2-chloroethyl)amino]phenyl}butanoic acid,O=C(O)CCCc1ccc(cc1)N(CCCl)CCCl,337.15,Organic
+lotrifen,Clc1ccc(cc1)c4nc3c2ccccc2ccn3n4,511.15,Organic
+m-toluidine,Cc1cccc(c1)N,243.14999999999998,Organic
+"2-bromo-2-nitropropane-1,3-diol",C(C(CO)([N+](=O)[O-])Br)O,400.15,Organic
+"2,5-dibromo-p-xylene",Cc1cc(c(cc1Br)C)Br,346.15,Organic
+"2,2-dimethylpentane",CC(C)(C)CCC,149.14999999999998,Organic
+4-Ethylphenol,CCc1ccc(O)cc1,316.65,Organic
+a-hexachlorocyclohexane,[C@@H]1([C@@H]([C@@H]([C@H]([C@H]([C@@H]1Cl)Cl)Cl)Cl)Cl)Cl,432.15,Organic
+"1,2,3-Trimethylbenzene",Cc1cccc(C)c1C,248.14999999999998,Organic
+"N,N-Dimethylmethanamine",CN(C)C,156.14999999999998,Organic
+2-acetyl-1-naphthol,CC(=O)c1ccc2ccccc2c1O,372.15,Organic
+N-Phenylnaphthalen-1-amine,c1ccc3ccccc3c1Nc2ccccc2,334.15,Organic
+Nialamide,O=C(NNCCC(=O)NCc1ccccc1)c2ccncc2,424.75,Organic
+"2,2,4,4,6,6,8,8-Octamethyl-1,3,5,7,2,4,6,8-tetroxatetrasilocane",C[Si]1(C)O[Si](C)(C)O[Si](C)(C)O[Si](C)(C)O1,290.65,Organic
+2-aminofluorene,c1ccc-2c(c1)Cc3c2ccc(c3)N,401.15,Organic
+phthalazine,c1ccc2cnncc2c1,364.15,Organic
+(2E)-But-2-enedinitrile,N#CC=CC#N,370.15,Organic
+methacrylonitrile,C=C(C)C#N,237.14999999999998,Organic
+Chlorobenzene,Clc1ccccc1,228.14999999999998,Organic
+2-chloropyridine,c1ccnc(c1)Cl,227.14999999999998,Organic
+3-hydroxybenzoic_acid,OC(=O)c1cc(O)ccc1,476.15,Organic
+5-chloro-o-anisidine,COc1ccc(Cl)cc1N,356.15,Organic
+"3,5,5-trimethyloxazolidine-2,4-dione",CC1(C(=O)N(C(=O)O1)C)C,320.15,Organic
+Pyridine,c1ccccn1,231.14999999999998,Organic
+"4,5,6,7-Tetrachloro-2-benzofuran-1,3-dione",O=C1OC(=O)c2c1c(Cl)c(Cl)c(Cl)c2Cl,528.65,Organic
+3-nitro-4-[(E)-2-(4-nitrophenyl)ethenyl]aniline,O=[N+]([O-])c1ccc(cc1)C=Cc1ccc(N)cc1[N+](=O)[O-],471.15,Organic
+4'-ethoxyacetophenone,CCOc1ccc(cc1)C(=O)C,310.15,Organic
+2-chloro-6-nitrotoluene,Cc1c(cccc1Cl)[N+]([O-])=O,309.15,Organic
+"2,5-dimethylthiophene",Cc1ccc(s1)C,210.14999999999998,Organic
+"2,4,6-Trimethyl-1,3,5-trioxane",CC1OC(C)OC(C)O1,285.15,Organic
+"2,2'-dibromobiphenyl",c1ccc(c(c1)c2ccccc2Br)Br,353.15,Organic
+N-methylbenzamide,CNC(=O)c1ccccc1,352.15,Organic
+m-chlorobenzoic_acid,OC(=O)c1cc(Cl)ccc1,429.15,Organic
+2-decanol,CCCCCCCCC(C)O,268.15,Organic
+Propionaldehyde,CCC=O,192.14999999999998,Organic
+2-(Methylamino)ethanol,CNCCO,268.65,Organic
+Metoxuron,Clc1cc(ccc1OC)NC(=O)N(C)C,400.15,Organic
+1-hexyne,CCCCC#C,141.14999999999998,Organic
+"2',3',4'-trihydroxyacetophenone",CC(=O)c1ccc(c(c1O)O)O,444.15,Organic
+"1,2,3,5-Tetrachlorobenzene",C1=C(C=C(C(=C1Cl)Cl)Cl)Cl,324.65,Organic
+"2,2'-Methylenebis(3,4,6-trichlorophenol)",Clc2c(Cc1c(O)c(Cl)cc(Cl)c1Cl)c(O)c(Cl)cc2Cl,437.15,Organic
+"2,6-dibromophenol",c1cc(c(c(c1)Br)O)Br,328.15,Organic
+"5,7-dibromo-8-hydroxyquinoline",c1cc2c(cc(c(c2nc1)O)Br)Br,474.15,Organic
+tryptophol,c1ccc2c(c1)c(c[nH]2)CCO,331.15,Organic
+"1,1'-Ethyne-1,2-diyldibenzene",C(#Cc1ccccc1)c2ccccc2,333.15,Organic
+Tributyl phosphate,CCCCOP(=O)(OCCCC)OCCCC,193.14999999999998,Organic
+erythrocentaurin,c1cc(C=O)c2CCOC(c2c1)=O,413.15,Organic
+3-(benzyloxy)androstan-17-one,O=C1CCC2C3CCC4CC(OCc5ccccc5)CCC4(C)C3CCC12C,489.15,Organic
+2-amino-4-methylpyrimidine,Cc1ccnc(n1)N,433.15,Organic
+4-nitrophenyl benzoate,c1ccc(cc1)C(=O)Oc2ccc(cc2)[N+](=O)[O-],416.15,Organic
+"1,1'-(2,2-Dichloroethane-1,1-diyl)bis(4-chlorobenzene)",Clc1ccc(cc1)C(C(Cl)Cl)c2ccc(Cl)cc2,382.15,Organic
+piperidione,CCC1(CC)C(=O)CCNC1=O,375.15,Organic
+Benzenesulfonyl chloride,O=S(=O)(Cl)c1ccccc1,288.15,Organic
+4-chlorobenzenesulfonyl chloride,c1cc(ccc1S(=O)(=O)Cl)Cl,325.15,Organic
+"3,4-dinitrobenzoic acid",c1cc(c(cc1C(=O)O)[N+](=O)[O-])[N+](=O)[O-],438.15,Organic
+Sulfamethoxazole,CC1=CC(=NO1)NS(=O)(=O)C2=CC=C(C=C2)N,441.15,Organic
+2-naphthyl benzoate,c1ccc(cc1)C(=O)Oc2ccc3ccccc3c2,380.15,Organic
+"1,4-dibromopentane",CC(CCCBr)Br,239.14999999999998,Organic
+3-chloro-2-nitrobenzoic_acid,O=[N+]([O-])c1c(cccc1Cl)C(=O)O,510.15,Organic
+4-acetylbutyric acid,CC(=O)CCCC(=O)O,285.15,Organic
+"2,2-Dibromo-2-cyanoacetamide",BrC(Br)(C#N)C(N)=O,396.65,Organic
+Decylbenzene,CCCCCCCCCCc1ccccc1,259.15,Organic
+ethyl valerate,CCCCC(=O)OCC,182.14999999999998,Organic
+"3,4-dimethoxytoluene",Cc1ccc(c(c1)OC)OC,300.15,Organic
+m-chlorobenzophenone,O=C(c1cc(Cl)ccc1)c2ccccc2,355.15,Organic
+"1,3,5-Trimethyl-1,3,5-triazinane-2,4,6-trione",O=C1N(C(=O)N(C(=O)N1C)C)C,449.0,Organic
+o-dianisidine,COc1cc(ccc1N)c2ccc(c(c2)OC)N,409.15,Organic
+2'-acetonaphthone,CC(=O)c1ccc2ccccc2c1,326.15,Organic
+Alprostadil,O[C@@H]1CC(=O)[C@H](CCCCCCC(=O)O)[C@H]1/C=C/[C@@H](O)CCCCC,388.65,Organic
+"1,3-Dinitronaphthalene",[O-][N+](=O)c2cc(cc1ccccc12)[N+]([O-])=O,420.15,Organic
+"2-carboxy-3,4-dimethoxybenzaldehyde",COc1ccc(c(c1OC)C(=O)O)C=O,420.15,Organic
+Urea,NC(N)=O,409.15,Organic
+"5,7-Dihydroxy-6-methoxy-2-(4-methoxyphenyl)-4H-chromen-4-one",O=C1c3c(O)c(OC)c(O)cc3OC(=C1)c2ccc(OC)cc2,498.15,Organic
+"2-chloro-4,6-bis(ethylamino)-1,3,5-triazine",CCNc1nc(nc(n1)Cl)NCC,501.15,Organic
+3'-fluoroacetanilide,CC(=O)Nc1cccc(c1)F,361.15,Organic
+benzo-15-crown-5,c1ccc2c(c1)OCCOCCOCCOCCO2,353.15,Organic
+3-Nitrophthalic acid,O=[N+]([O-])c1cccc(c1C(=O)O)C(=O)O,483.15,Organic
+3-thiaheptane,CCSCCCC,178.14999999999998,Organic
+Dimethyl sulfate,O=S(=O)(OC)OC,241.14999999999998,Organic
+chlorodibromomethane,BrC(Br)Cl,251.14999999999998,Organic
+"methyl_3,4,5-trimethoxybenzoate",COc1c(cc(cc1OC)C(=O)OC)OC,357.15,Organic
+"2,5-dimethyl-2,5-hexanediol",CC(C)(CCC(C)(C)O)O,362.15,Organic
+4-heptanol,CCCC(O)CCC,231.95,Organic
+isopropylidene malonate,CC1(OC(=O)CC(=O)O1)C,367.15,Organic
+"3,6-dimethyl-4-octyn-3,6-diol",CCC(C)(C#CC(C)(CC)O)O,327.15,Organic
+o-Cresol,Cc1ccccc1O,306.15,Organic
+Cobalt,[Co],1768.15,Element
+allyl bromide,C=CCBr,154.14999999999998,Organic
+12-tricosanone,CCCCCCCCCCCC(=O)CCCCCCCCCCC,340.15,Organic
+"4,4'-dimethylbenzophenone",Cc1ccc(cc1)C(=O)c2ccc(cc2)C,367.15,Organic
+2-Phenoxyethanol,OCCOc1ccccc1,285.15,Organic
+[1(r)-endo]-(+)-3-bromocampher,CC2(C)C1CCC2(C)C(=O)C1Br,349.15,Organic
+"2,4-Dichloro-1-nitrobenzene",O=[N+]([O-])c1ccc(Cl)cc1Cl,303.65,Organic
+Indium,[In],430.15,Element
+Azulene,c1cccc2cccc2c1,372.65,Organic
+2-chloroquinoline,c1ccc2c(c1)ccc(n2)Cl,309.15,Organic
+tetramethylsilane,C[Si](C)(C)C,173.14999999999998,Organic
+Ethyl 4-(dimethylamino)benzoate,CN(C)c1ccc(cc1)C(=O)OCC,336.65,Organic
+Alprazolam,Clc1cc2C(=NCc3nnc(C)n3c2cc1)c4ccccc4,501.4,Organic
+3-Methylbenzoic acid,CC1=CC(=CC=C1)C(=O)O,383.15,Organic
+"1,2-dichlorobenzene",c1ccc(c(c1)Cl)Cl,255.14999999999998,Organic
+Salicylamide,C1=CC=C(C(=C1)C(=O)N)O,415.15,Organic
+p-chlorobenzophenone,O=C(c1ccc(Cl)cc1)c2ccccc2,349.15,Organic
+m-methoxybenzamide,COc1cc(ccc1)C(N)=O,406.15,Organic
+5-methoxyindole,COc1ccc2c(c1)cc[nH]2,327.15,Organic
+3-ethoxybenzoic acid,CCOc1cccc(c1)C(=O)O,409.15,Organic
+diallyl sulfide,C=CCSCC=C,190.14999999999998,Organic
+4-methoxybenzonitrile,COc1ccc(C#N)cc1,332.15,Organic
+3-(trifluoromethyl)phenol,c1cc(cc(c1)O)C(F)(F)F,271.15,Organic
+Biphenyl-2-ol,Oc2ccccc2c1ccccc1,330.15,Organic
+"1,1',1''-(Bromomethanetriyl)tribenzene",BrC(c1ccccc1)(c2ccccc2)c3ccccc3,426.15,Organic
+Nonadecanoic acid,O=C(O)CCCCCCCCCCCCCCCCCC,342.15,Organic
+"1,2,4,5-tetraisopropylbenzene",CC(C)c1cc(c(cc1C(C)C)C(C)C)C(C)C,392.15,Organic
+2-mercapto-4-methylthiazole,Cc1csc(n1)S,361.15,Organic
+2-(4-hydroxyphenyl)ethanol,c1cc(ccc1CCO)O,364.15,Organic
+3-methyloctane,CC(CC)CCCCC,165.14999999999998,Organic
+Tetrafluoromethane,FC(F)(F)F,89.14999999999998,Organic
+Toluene,Cc1ccccc1,180.14999999999998,Organic
+"1,8-diaminonaphthalene",c1cc2cccc(c2c(c1)N)N,336.15,Organic
+tyramine,NCCc1ccc(O)cc1,437.15,Organic
+2-propanol,CC(C)O,183.14999999999998,Organic
+"1,1-dichloroethane",CC(Cl)Cl,176.14999999999998,Organic
+o-iodoaniline,Ic1ccccc1N,331.15,Organic
+methyl 4-bromobenzoate,COC(=O)c1ccc(cc1)Br,352.15,Organic
+DCC,N(=C=N\C1CCCCC1)\C2CCCCC2,307.65,Organic
+Anisole,COc1ccccc1,236.14999999999998,Organic
+diphenic acid,c1ccc(c(c1)c2ccccc2C(=O)O)C(=O)O,502.15,Organic
+4-methylcyclopentene,CC1CC=CC1,112.14999999999998,Organic
+2-methylbiphenyl,Cc1ccccc1c2ccccc2,273.15,Organic
+4-aminostyrene,C=Cc1ccc(cc1)N,297.15,Organic
+Neon,[Ne],24.149999999999977,Element
+2-cyanopyridine,c1ccnc(c1)C#N,300.15,Organic
+7H-Benzo[de]anthracen-7-one,O=C3c4ccccc4c2cccc1cccc3c12,443.15,Organic
+"2,5-dibromobenzoic acid",c1cc(c(cc1Br)C(=O)O)Br,428.15,Organic
+"3,4,5-trimethoxybenzoic acid",COc1cc(cc(c1OC)OC)C(=O)O,443.15,Organic
+spiperone,Fc1ccc(cc1)C(=O)CCCN2CCC3(CC2)N(CNC3=O)c4ccccc4,463.15,Organic
+Hexafluorobenzene,Fc1c(F)c(F)c(F)c(F)c1F,277.04999999999995,Organic
+ethyl_propyl_ether,CCOCCC,146.14999999999998,Organic
+cyclopentanone oxime,C1CCC(=NO)C1,329.15,Organic
+celiprolol,CCN(CC)C(=O)Nc1ccc(OCC(O)CNC(C)(C)C)c(c1)C(C)=O,383.15,Organic
+4-bromobenzenesulfonyl chloride,c1cc(ccc1S(=O)(=O)Cl)Br,348.15,Organic
+4-fluoro-2-nitrotoluene,Cc1ccc(cc1[N+](=O)[O-])F,299.15,Organic
+"O,O-Dimethyl O-(4-nitrophenyl) phosphorothioate",S=P(Oc1ccc(cc1)[N+]([O-])=O)(OC)OC,309.15,Organic
+sulthiame,NS(=O)(=O)c1ccc(cc1)N2CCCCS2(=O)=O,453.15,Organic
+methyl 3-hydroxy-2-naphthoate,COC(=O)c1cc2ccccc2cc1O,346.15,Organic
+3-(trifluoromethyl)benzoic acid,c1cc(cc(c1)C(F)(F)F)C(=O)O,378.15,Organic
+3-iodobenzaldehyde,c1cc(cc(c1)I)C=O,329.15,Organic
+2-nitrothiophene,c1cc(sc1)[N+](=O)[O-],317.15,Organic
+Acenaphthylene,c1cc2cccc3C=Cc(c1)c23,364.15,Organic
+methyltriphenylsilane,C[Si](c1ccccc1)(c2ccccc2)c3ccccc3,340.15,Organic
+o-anisaldehyde,COc1ccccc1C=O,311.15,Organic
+4'-acetoxyacetophenone,CC(=O)c1ccc(cc1)OC(=O)C,326.15,Organic
+ubenimex,CC(C)CC(NC(=O)C(O)C(N)Cc1ccccc1)C(O)=O,506.15,Organic
+2-bromoisobutyric acid,CC(C)(C(=O)O)Br,317.15,Organic
+2-[4-(2-Hydroxyethyl)piperazin-4-ium-1-yl]ethanesulfonate,[O-]S(=O)(=O)CCN1CC[NH+](CC1)CCO,509.15,Organic
+1-Fluoro-4-nitrobenzene,Fc1ccc(cc1)[N+](=O)[O-],294.15,Organic
+Formamide,NC=O,275.15,Organic
+m-xylylene dibromide,BrCc1cccc(c1)CBr,348.15,Organic
+Uranium,[U],1405.15,Element
+di-n-butyl sebacate,CCCCOC(=O)CCCCCCCCC(=O)OCCCC,262.15,Organic
+"2,4-lutidine",Cc1ccnc(c1)C,213.14999999999998,Organic
+1-Methoxy-4-[(1E)-prop-1-en-1-yl]benzene,COc1ccc(/C=C/C)cc1,294.15,Organic
+4'-methoxyacetanilide,CC(=O)Nc1ccc(cc1)OC,400.15,Organic
+bis(pentabromophenyl) ether,c1(c(c(c(c(c1Br)Br)Br)Br)Br)Oc2c(c(c(c(c2Br)Br)Br)Br)Br,579.15,Organic
+diphenyl phthalate,c1ccc(cc1)OC(=O)c2ccccc2C(=O)Oc3ccccc3,348.15,Organic
+4-bromo-2-nitroaniline,c1cc(c(cc1Br)[N+](=O)[O-])N,385.15,Organic
+4-Ethylmorpholine,CCN1CCOCC1,210.14999999999998,Organic
+"2,4-dimethylphenol",Cc1ccc(c(c1)C)O,295.15,Organic
+5-methylpyrimidine,Cc1cncnc1,303.15,Organic
+4-Chlorobenzoic acid,OC(=O)c1ccc(Cl)cc1,516.15,Organic
+"benzaldehyde, oxime, (z)-",ON=Cc1ccccc1,309.65,Organic
+Lanthanum,[La],1193.15,Element
+2-(2-hydroxyethyl)pyridine,c1ccnc(c1)CCO,265.15,Organic
+1-nonanethiol,CCCCCCCCCS,253.14999999999998,Organic
+isonitrosoacetophenone,c1ccc(cc1)C(=O)/C=N/O,400.15,Organic
+p-bromoacetophenone,O=C(C)c1ccc(Br)cc1,324.15,Organic
+m-nitrobenzaldehyde,O=[N+]([O-])c1cc(C=O)ccc1,332.15,Organic
+2-Nitropropane,CC(C)[N+]([O-])=O,180.14999999999998,Organic
+5-chloro-2-methylaniline,Cc1ccc(cc1N)Cl,296.15,Organic
+Thioxanthen-9-one,C1=CC=C2C(=C1)C(=O)C3=CC=CC=C3S2,484.15,Organic
+"N,N-Dimethylpyridin-4-amine",CN(C)c1ccncc1,384.15,Organic
+"cyclopentane, 1,2,4-trimethyl-, (1.alpha.,2.alph",CC1CC(C)C(C)C1,140.54999999999998,Organic
+"2,4,6-Tris(allyloxy)-1,3,5-triazine",C=CCOc1nc(nc(OCC=C)n1)OCC=C,299.15,Organic
+3-acetylindole,CC(=O)c1c[nH]c2c1cccc2,462.15,Organic
+"1,3-cyclohexanedione",C1CC(=O)CC(=O)C1,376.15,Organic
+Propane,CCC,85.14999999999998,Organic
+2-chloroanthraquinone,c1ccc2c(c1)C(=O)c3ccc(cc3C2=O)Cl,482.15,Organic
+"2,4-dichlorobenzyl chloride",c1cc(c(cc1Cl)Cl)CCl,270.15,Organic
+2-chlorobenzyl chloride,c1ccc(c(c1)CCl)Cl,260.15,Organic
+3-nitrobenzoyl chloride,c1cc(cc(c1)[N+](=O)[O-])C(=O)Cl,306.15,Organic
+Pentan-2-one,CC(=O)CCC,195.14999999999998,Organic
+3-(trifluoromethyl)phenylacetic acid,c1cc(cc(c1)C(F)(F)F)CC(=O)O,351.15,Organic
+4-methylimidazole,Cc1c[nH]cn1,324.15,Organic
+"alpha,alpha-dimethylphenylacetic acid",CC(C)(c1ccccc1)C(=O)O,354.15,Organic
+Triphenylene,C1=CC=C2C(=C1)C3=CC=CC=C3C4=CC=CC=C24,470.15,Organic
+N-Cyclohexyl-4-methylbenzenesulfonamide,O=S(=O)(NC1CCCCC1)c2ccc(C)cc2,357.65,Organic
+"2,3,4-trimethylpentane",CC(C)C(C)C(C)C,163.14999999999998,Organic
+ethyl phenylacetate,CCOC(=O)Cc1ccccc1,244.14999999999998,Organic
+4-Aminobenzoic acid,C1=CC(=CC=C1C(=O)O)N,462.15,Organic
+p-chloroiodobenzene,Ic1ccc(Cl)cc1,327.15,Organic
+quinoxaline,c1ccc2c(c1)nccn2,303.15,Organic
+"3,4-Dichlorophenol",Oc1cc(Cl)c(Cl)cc1,340.15,Organic
+propoxur,CC(C)Oc1ccccc1OC(=O)NC,364.65,Organic
+5-methyl-2-nitrophenol,Cc1ccc(c(c1)O)[N+](=O)[O-],328.15,Organic
+2-methylheptadecane,CC(C)CCCCCCCCCCCCCCC,279.15,Organic
+benzyl phenyl sulfone,c1ccc(cc1)CS(=O)(=O)c2ccccc2,422.15,Organic
+2-hexynoic acid,CCCC#CC(=O)O,298.15,Organic
+"2',4',5'-trimethylacetophenone",Cc1cc(c(cc1C)C(=O)C)C,283.15,Organic
+benperidol,Fc1ccc(cc1)C(=O)CCCN2CCC(CC2)n3c(=O)[nH]c4ccccc34,443.15,Organic
+2-chloro-5-(trifluoromethyl)pyridine,c1cc(ncc1C(F)(F)F)Cl,304.15,Organic
+Morpholine,C1CNCCO1,268.15,Organic
+3-fluoro-4-methylaniline,Cc1ccc(cc1F)N,306.15,Organic
+Trichloroacetic acid,ClC(Cl)(Cl)C(=O)O,330.15,Organic
+9-fluorenone,C1=CC=C2C(=C1)C3=CC=CC=C3C2=O,356.15,Organic
+"2,2,3,3,4-pentamethylpentane",CC(C)(C)C(C)(C)C(C)C,237.14999999999998,Organic
+Retinol,CC=1CCC[C@](C)(C)C=1/C=CC(C)=CC=CC(C)=CCO,336.15,Organic
+pentaerythrityl_tetrachloride,ClCC(CCl)(CCl)CCl,368.15,Organic
+acetic hydrazide,CC(=O)NN,337.15,Organic
+1-eicosene,C=CCCCCCCCCCCCCCCCCCC,302.15,Organic
+4-acetylbenzonitrile,O=C(C)c1ccc(C#N)cc1,331.15,Organic
+Tetranitromethane,O=[N+]([O-])C([N+]([O-])=O)([N+](=O)[O-])[N+]([O-])=O,287.15,Organic
+2-phenoxypropionic acid,CC(C(=O)O)Oc1ccccc1,391.15,Organic
+5-methylnonane,CCCCC(C)CCCC,185.14999999999998,Organic
+4-tert-butylcyclohexanone,O=C1CCC(CC1)C(C)(C)C,322.15,Organic
+2-chloro-5-nitroaniline,Nc1cc(ccc1Cl)[N+]([O-])=O,391.15,Organic
+p-bromoanisole,COc1ccc(Br)cc1,283.15,Organic
+griseofulvin,C[C@@H]1CC(=O)C=C([C@]12C(=O)c3c(cc(c(c3O2)Cl)OC)OC)OC,492.15,Organic
+4-vinylbiphenyl,C=Cc1ccc(cc1)c2ccccc2,389.15,Organic
+"2,4-Dimethyl-1-nitrobenzene",Cc1cc(C)ccc1[N+](=O)[O-],280.15,Organic
+"1,4-dicyanobutane",N#CCCCCC#N,275.15,Organic
+N-(4-methoxybenzylidene)aniline,COc1ccc(cc1)C=Nc2ccccc2,338.15,Organic
+Chloroform,ClC(Cl)Cl,210.14999999999998,Organic
+Dimethoxymethane,COCOC,168.14999999999998,Organic
+"2,4-dichloroacetophenone",O=C(C)c1ccc(Cl)cc1Cl,307.15,Organic
+5-nitro-2-furaldehyde diacetate,CC(=O)OC(c1ccc(o1)[N+](=O)[O-])OC(=O)C,363.15,Organic
+"3,5-dichlorobenzonitrile",Clc1cc(C#N)cc(Cl)c1,337.15,Organic
+"Furan-2,5-dione",O=C1C=CC(=O)O1,326.15,Organic
+"1,2-diethylbenzene",CCc1ccccc1CC,242.14999999999998,Organic
+5-undecanol,CCCCCCC(CCCC)O,269.15,Organic
+N-Cyclohexylcyclohexanamine,C1CCCCC1NC2CCCCC2,272.15,Organic
+disopyramide,CC(C)N(CCC(c1ccccn1)(c2ccccc2)C(N)=O)C(C)C,367.95,Organic
+"1,3-dimethyl-4-ethylbenzene",Cc1cc(C)ccc1CC,210.14999999999998,Organic
+"3,5-Di-tert-butyl-1,2-benzoquinone",O=C1C(=CC(=CC1=O)C(C)(C)C)C(C)(C)C,386.65,Organic
+"2,2,4-trimethyl-1,3-pentanediol",CC(C)C(C(C)(C)CO)O,325.15,Organic
+Lomefloxacin,O=C(O)C2=CN(CC)c1c(F)c(c(F)cc1C2=O)N3CC(C)NCC3,512.9,Organic
+2'-methylacetanilide,Cc1ccccc1NC(=O)C,384.15,Organic
+"O,S-Dimethyl phosphoramidothioate",NP(=O)(OC)SC,318.15,Organic
+allylcyclopentane,C=CCC1CCCC1,162.14999999999998,Organic
+ethyl picolinate,CCOC(=O)c1ccccn1,275.15,Organic
+2-butyne,CC#CC,241.14999999999998,Organic
+cyclopentylamine,C1CCC(C1)N,188.14999999999998,Organic
+"2,5-dimethoxyacetophenone",COc1ccc(cc1C(C)=O)OC,293.15,Organic
+1-iodododecane,CCCCCCCCCCCCI,270.15,Organic
+1-octylamine,CCCCCCCCN,272.15,Organic
+(1r)-(-)-fenchone,CC2(C)C(=O)C1(C)CCC2C1,278.15,Organic
+9H-Xanthen-9-ol,OC1c3ccccc3Oc2ccccc12,396.15,Organic
+"2,2-Dimethylpropane-1,3-diol",CC(C)(CO)CO,398.15,Organic
+N-acetylglycinamide,CC(=O)NC(=O)CN,411.15,Organic
+di-p-tolyl sulfone,Cc1ccc(cc1)S(=O)(=O)c2ccc(cc2)C,430.15,Organic
+4-cyanobenzamide,c1cc(ccc1C#N)C(=O)N,500.15,Organic
+4'-cyanoacetanilide,CC(=O)Nc1ccc(cc1)C#N,478.15,Organic
+"2,6-difluorophenol",c1cc(c(c(c1)F)O)F,311.15,Organic
+6-Nitro-1H-benzimidazole,[O-][N+](=O)c1ccc2ncnc2c1,481.15,Organic
+"2,3,4-Trichloroanisole",Clc1ccc(OC)c(Cl)c1Cl,342.15,Organic
+"2,3-Diphenylquinoxaline",c1cccc2nc(c(nc12)c3ccccc3)c4ccccc4,399.65,Organic
+"1,5-dinitronaphthalene",c1cc2c(cccc2[N+](=O)[O-])c(c1)[N+](=O)[O-],489.15,Organic
+Ethyl carbamate,NC(=O)OCC,321.15,Organic
+"2,2,3,3-tetramethylpentane",CC(C)(C)C(C)(C)CC,263.15,Organic
+"3,7-Dinitroso-1,3,5,7-tetraazabicyclo[3.3.1]nonane",O=NN1CN2CN(C1)CN(C2)N=O,480.15,Organic
+3-nitrobenzotrifluoride,c1cc(cc(c1)[N+](=O)[O-])C(F)(F)F,268.15,Organic
+N-cyclohexylaniline,c1ccc(cc1)NC2CCCCC2,288.15,Organic
+Iodomethane,CI,209.14999999999998,Organic
+2-methyl-3-hexyne,CCC#CC(C)C,156.14999999999998,Organic
+"1,2-dibromoethane",C(CBr)Br,283.15,Organic
+2-methoxyethyl_ether,COCCOCCOC,209.14999999999998,Organic
+Acetazolamide,O=S(N)(=O)c1nnc(NC(C)=O)s1,533.65,Organic
+"Benzene-1,2,3-triol",Oc1cccc(O)c1O,405.15,Organic
+N-dodecyl gallate,CCCCCCCCCCCCOC(=O)c1cc(c(c(c1)O)O)O,370.15,Organic
+1h-indene,c1ccc2c(c1)CC=C2,271.15,Organic
+"Decane-1,10-diol",OCCCCCCCCCCO,345.15,Organic
+4-isopropylbenzyl alcohol,CC(C)c1ccc(cc1)CO,300.15,Organic
+2-Chlorobenzoic acid,C1=CC=C(C(=C1)C(=O)O)Cl,413.15,Organic
+"1-bromo-2,3-dichlorobenzene",c1cc(c(c(c1)Br)Cl)Cl,331.15,Organic
+Butethal,O=C1NC(=O)NC(=O)C1(CCCC)CC,401.65,Organic
+5-benzyloxyindole,c1ccc(cc1)COc2ccc3c(c2)cc[nH]3,372.15,Organic
+"2,5-Di-tert-butylbenzene-1,4-diol",CC(C)(C)c1cc(O)c(cc1O)C(C)(C)C,491.15,Organic
+3-furoic acid,c1cocc1C(=O)O,395.15,Organic
+2-methylnaphthalene,Cc1ccc2ccccc2c1,306.15,Organic
+tetrahydropyran,C1CCOCC1,224.14999999999998,Organic
+methadone,O=C(C(c1ccccc1)(c2ccccc2)C[C@@H](N(C)C)C)CC,372.0,Organic
+p-bromoacetanilide,Brc1ccc(NC(C)=O)cc1,439.15,Organic
+benzo[b]furan-2-carboxylic acid,c1ccc2c(c1)cc(o2)C(=O)O,467.15,Organic
+Leflunomide,Cc2oncc2C(=O)Nc1ccc(cc1)C(F)(F)F,438.65,Organic
+1-bromo-2-chloroethane,BrCCCl,256.15,Organic
+homophthalic anhydride,c1ccc2c(c1)CC(=O)OC2=O,415.15,Organic
+"2-amino-4,6-dimethylpyrimidine",Cc1cc(nc(n1)N)C,426.15,Organic
+2-hydroxypyridine,c1ccnc(c1)O,380.15,Organic
+"2-Chloro-1,3-dinitro-5-(trifluoromethyl)benzene",O=[N+]([O-])c1cc(cc([N+]([O-])=O)c1Cl)C(F)(F)F,330.15,Organic
+3-Methyl-1H-indole,Cc2cnc1ccccc12,368.15,Organic
+"1,1,3-trimethylcyclopentane",CC1CCC(C)(C)C1,131.14999999999998,Organic
+4-iodobiphenyl,c1ccc(cc1)c2ccc(cc2)I,385.15,Organic
+"2,3,5-trimethylhexane",CC(C)CC(C)C(C)C,145.14999999999998,Organic
+linuron,Clc1ccc(NC(=O)N(C)OC)cc1Cl,366.65,Organic
+triphenylphosphine oxide,c1ccc(cc1)P(=O)(c2ccccc2)c3ccccc3,429.15,Organic
+phenetole,CCOc1ccccc1,243.14999999999998,Organic
+3-octyne,CCCCC#CCC,169.14999999999998,Organic
+Ethyl 2-cyanoacrylate,N#CC(=C)C(=O)OCC,251.14999999999998,Organic
+valeric acid,CCCCC(=O)O,239.14999999999998,Organic
+"1,1':4',1''-Terphenyl",c1cc(ccc1)c2ccc(cc2)c3ccccc3,486.15,Organic
+bufexamac,CCCCOc1ccc(CC(=O)NO)cc1,426.15,Organic
+tetrafluorosuccinic acid,C(=O)(C(C(C(=O)O)(F)F)(F)F)O,388.15,Organic
+1-(4-fluorophenyl)piperazine,c1cc(ccc1N2CCNCC2)F,305.15,Organic
+"1,5-pentanediol",C(CCO)CCO,257.15,Organic
+griseofulvin,COC1=CC(=O)CC(C)C13Oc2c(Cl)c(OC)cc(OC)c2C3=O,492.15,Organic
+"2-bromo-1,4-dichlorobenzene",c1cc(c(cc1Cl)Br)Cl,307.15,Organic
+"2,2,5,5-tetramethylhexane",CC(C)(C)CCC(C)(C)C,260.15,Organic
+2-Methyloxirane,CC1CO1,161.14999999999998,Organic
+3-iodotoluene,Cc1cccc(c1)I,246.14999999999998,Organic
+N-(3-bromopropyl)phthalimide,c1ccc2c(c1)C(=O)N(C2=O)CCCBr,347.15,Organic
+3-aminoquinoline,c1ccc2c(c1)cc(cn2)N,367.15,Organic
+4-benzylpyridine,c1ccc(cc1)Cc2ccncc2,283.15,Organic
+4'-(trifluoromethyl)acetophenone,CC(=O)c1ccc(cc1)C(F)(F)F,305.15,Organic
+chlorodifluoroacetic acid,C(=O)(C(F)(F)Cl)O,295.15,Organic
+"1,2-cyclohexanediol-cis",OC1CCCCC1O,373.15,Organic
+carbamazepine,NC(=O)N2c1ccccc1C=Cc3ccccc23,463.15,Organic
+"3,4-dimethylbenzophenone",Cc1ccc(cc1C)C(=O)c2ccccc2,319.15,Organic
+"1,4,8,11-tetraazacyclotetradecane",C1CNCCNCCCNCCNC1,459.15,Organic
+4-aminobenzhydrazide,c1cc(ccc1C(=O)NN)N,501.15,Organic
+pentamethylbenzene,Cc1cc(C)c(C)c(C)c1C,327.15,Organic
+4-methyl-2-nitrophenol,Cc1ccc(c(c1)[N+](=O)[O-])O,307.15,Organic
+"5-chloro-1,3-dimethoxybenzene",COc1cc(cc(Cl)c1)OC,307.15,Organic
+2-chloro-4-methylquinoline,Cc1cc(nc2c1cccc2)Cl,328.15,Organic
+N-phenyl-o-phenylenediamine,c1ccc(cc1)Nc2ccccc2N,352.15,Organic
+"2,2-Dichloro-1,1-difluoroethyl methyl ether",ClC(Cl)C(F)(F)OC,238.14999999999998,Organic
+"2,5-difluorobenzoic acid",c1cc(c(cc1F)C(=O)O)F,403.15,Organic
+ethylbenzene,CCc1ccccc1,178.14999999999998,Organic
+"Buta-1,3-diene",C=CC=C,160.14999999999998,Organic
+N-(3-Methylphenyl)acetamide,O=C(C)Nc1cc(C)ccc1,338.15,Organic
+"1-Chloro-1,1-difluoroethane",CC(Cl)(F)F,142.14999999999998,Organic
+3-methyl-cis-2-hexene,CC=C(C)CCC,154.14999999999998,Organic
+1-indanone,c1ccc2c(c1)CCC2=O,313.15,Organic
+Decane,CCCCCCCCCC,243.14999999999998,Organic
+5-hydroxyindole,c1cc2c(cc[nH]2)cc1O,382.15,Organic
+"2,4-dimethyl-3-ethylpentane",CC(C)C(CC)C(C)C,151.14999999999998,Organic
+hexyl_acetate,O=C(C)OCCCCCC,193.14999999999998,Organic
+"3,3'-dimethylbiphenyl",Cc1cccc(c1)c2cc(C)ccc2,280.15,Organic
+"1,2-benzenedimethanol",OCc1ccccc1CO,337.15,Organic
+3'-chloroacetanilide,CC(=O)Nc1cccc(c1)Cl,350.15,Organic
+phenocoll,CCOc1ccc(NC(=O)CN)cc1,374.15,Organic
+succinonitrile,N#CCCC#N,329.15,Organic
+chlorendic anhydride,C12C(C(=O)OC1=O)C3(C(=C(C2(C3(Cl)Cl)Cl)Cl)Cl)Cl,510.15,Organic
+cis-2-hexene,CCC/C=CC,132.14999999999998,Organic
+1-(Chloromethyl)-4-nitrobenzene,O=[N+]([O-])c1ccc(CCl)cc1,344.15,Organic
+diphenylacetonitrile,c1ccc(cc1)C(C#N)c2ccccc2,347.15,Organic
+"2,5-dichloronitrobenzene",O=[N+]([O-])c1cc(Cl)ccc1Cl,329.15,Organic
+4-Nitrobenzoyl chloride,O=[N+]([O-])c1ccc(cc1)C(Cl)=O,348.15,Organic
+Pentadecane,CCCCCCCCCCCCCCC,283.04999999999995,Organic
+dimethyl tetrachloroterephthalate,COC(=O)c1c(c(c(c(c1Cl)Cl)C(=O)OC)Cl)Cl,430.15,Organic
+4-amino-2-nitrophenol,c1cc(c(cc1N)[N+](=O)[O-])O,402.15,Organic
+1-eicosanol,CCCCCCCCCCCCCCCCCCCCO,337.15,Organic
+But-2-yn-1-ol,CC#CCO,270.95,Organic
+Tetradecane,CCCCCCCCCCCCCC,278.65,Organic
+3-Aminophenol,Nc1cccc(O)c1,398.15,Organic
+2-dodecanone,CCCCCCCCCCC(=O)C,292.15,Organic
+p-hydroxybenzamide,O=C(N)c1ccc(O)cc1,434.15,Organic
+dichlorodiethylsilane,CC[Si](CC)(Cl)Cl,176.14999999999998,Organic
+N-pentacosane,CCCCCCCCCCCCCCCCCCCCCCCCC,326.15,Organic
+bisphenol a,CC(C)(c1ccc(cc1)O)c2ccc(cc2)O,429.15,Organic
+3-fluoro-4-nitrotoluene,Cc1ccc(c(c1)F)[N+](=O)[O-],326.15,Organic
+"1,1,2-Trichloroethene",ClC=C(/Cl)Cl,188.14999999999998,Organic
+phenyl salicylate,c1ccc(cc1)OC(=O)c2ccccc2O,316.15,Organic
+2-methyl-3-nitroanisole,Cc1c(cccc1OC)[N+](=O)[O-],326.15,Organic
+acrylonitrile,C=CC#N,189.14999999999998,Organic
+"1,3-dicyanobenzene",N#Cc1cccc(C#N)c1,434.15,Organic
+"(2alpha,5beta,7beta,10beta,13alpha)-4,10-Diacetoxy-13-{[(2R,3S)-3-(benzoylamino)-2-hydroxy-3-phenylpropanoyl]oxy}-1,7-dihydroxy-9-oxo-5,20-epoxytax-11-en-2-yl benzoate",O=C(N[C@@H](c1ccccc1)[C@@H](O)C(=O)O[C@H]5C[C@@]6(O)[C@@H](OC(=O)c2ccccc2)[C@H]4[C@@](C)([C@@H](O)C[C@H]3OC[C@]34OC(C)=O)C(=O)[C@H](OC(C)=O)C(=C5C)C6(C)C)c7ccccc7,487.65,Organic
+decanal,CCCCCCCCCC=O,268.15,Organic
+Krypton,[Kr],116.14999999999998,Element
+benzyl_chloride,ClCc1ccccc1,230.14999999999998,Organic
+salicylanilide,c1ccc(cc1)NC(=O)c2ccccc2O,410.15,Organic
+"2,4-dichlorobenzaldehyde",O=Cc1ccc(Cl)cc1Cl,346.15,Organic
+"5,5-Dimethylcyclohexane-1,3-dione",O=C1CC(=O)CC(C)(C)C1,421.65,Organic
+Stearic acid,O=C(O)CCCCCCCCCCCCCCCCC,341.15,Organic
+4-Bromobenzoic acid,C1=CC(=CC=C1C(=O)O)Br,526.15,Organic
+diethyl acetamidomalonate,CCOC(=O)C(C(=O)OCC)NC(=O)C,371.15,Organic
+2-(Trifluoromethyl)phenol,FC(F)(F)c1ccccc1O,318.65,Organic
+Bromoethane,BrCC,154.14999999999998,Organic
+1-chloro-2-ethylbenzene,CCc1ccccc1Cl,190.14999999999998,Organic
+"2,6-dihydroxynaphthalene",c1cc(cc2c1cc(cc2)O)O,497.15,Organic
+"4,6-dichlororesorcinol",c1c(c(cc(c1O)Cl)Cl)O,388.15,Organic
+"1,2,3,5-tetramethylbenzene",Cc1cc(C)c(C)c(C)c1,249.14999999999998,Organic
+"trans,trans-2,4-hexadien-1-ol",C/C=C/C=C/CO,304.15,Organic
+"2,6-Dichlorobenzonitrile",N#Cc1c(Cl)cccc1Cl,417.15,Organic
+"2,4,6-Trinitrophenol",O=[N+]([O-])c1cc(cc([N+]([O-])=O)c1O)[N+]([O-])=O,395.15,Organic
+"3,5-dihydroxytoluene",Cc1cc(cc(c1)O)O,380.15,Organic
+benzyl_acetate,CC(=O)OCc1ccccc1,222.14999999999998,Organic
+"2,5-Dichloroaniline",Clc1ccc(Cl)c(N)c1,321.15,Organic
+heptabarbital,CCC1(C(=O)NC(=O)NC1=O)C2=CCCCCC2,447.15,Organic
+4'-chloro-2'-fluoroacetanilide,CC(=O)Nc1ccc(cc1F)Cl,429.15,Organic
+isobutylamine,CC(C)CN,188.14999999999998,Organic
+7-(Diethylamino)-4-methyl-2H-chromen-2-one,CCN(CC)c1ccc2c(c1)OC(=O)C=C2C,343.15,Organic
+salicylideneaniline,Oc1ccccc1C=Nc2ccccc2,324.15,Organic
+2-Bromobenzoic acid,C1=CC=C(C(=C1)C(=O)O)Br,422.15,Organic
+"2,6-dimethyl-4-heptanone",CC(C)CC(=O)CC(C)C,231.14999999999998,Organic
+pinacol,CC(C)(O)C(C)(C)O,316.15,Organic
+Methanedithione,S=C=S,161.14999999999998,Organic
+chlorodiphenylmethane,ClC(c1ccccc1)c2ccccc2,289.15,Organic
+Tris(2-ethylhexyl) phosphate,CCCCC(COP(=O)(OCC(CC)CCCC)OCC(CC)CCCC)CC,203.14999999999998,Organic
+"N,N'-di-n-butylthiourea",CCCCNC(=S)NCCCC,339.15,Organic
+2-(3-chlorophenoxy)propionic acid,CC(C(=O)O)Oc1cccc(c1)Cl,388.15,Organic
+2-chloropyrimidine,c1cnc(nc1)Cl,339.15,Organic
+2-phenylethyl acetate,CC(=O)OCCc1ccccc1,242.14999999999998,Organic
+5-nitro-2-furoic acid,c1cc(oc1C(=O)O)[N+](=O)[O-],460.15,Organic
+"a,a-dichlorotoluene",ClC(Cl)c1ccccc1,257.15,Organic
+"2,3-dihydroxynaphthalene",c1ccc2cc(c(cc2c1)O)O,437.15,Organic
+2-(4-chlorophenoxy)isobutyric acid,CC(C)(C(=O)O)Oc1ccc(cc1)Cl,393.15,Organic
+N-tetradecanamide,CCCCCCCCCCCCCC(=O)N,379.15,Organic
+3'-(trifluoromethyl)acetanilide,CC(=O)Nc1cccc(c1)C(F)(F)F,378.15,Organic
+1-chloroheptane,CCCCCCCCl,203.14999999999998,Organic
+2-Amino-1-phenylethanol,OC(CN)c1ccccc1,330.15,Organic
+"1,2-dibromobutane",CCC(CBr)Br,208.14999999999998,Organic
+"2,6-Dimethoxy-1,4-benzoquinone",COC1=CC(=O)C=C(OC)C1=O,526.15,Organic
+Trichloroacetonitrile,ClC(Cl)(Cl)C#N,231.14999999999998,Organic
+diphenyl_sulfoxide,O=S(c1ccccc1)c2ccccc2,343.15,Organic
+5-mercapto-1-methyltetrazole,Cn1c(nnn1)S,400.15,Organic
+"2,3,5,6-tetrafluoroaniline",c1c(c(c(c(c1F)F)N)F)F,304.15,Organic
+4-nitrocatechol,c1cc(c(cc1[N+](=O)[O-])O)O,449.15,Organic
+Cyclopentene,C1C=CCC1,138.14999999999998,Organic
+3-bromoquinoline,c1ccc2c(c1)cc(cn2)Br,287.15,Organic
+2-Butoxyethanol,CCCCOCCO,198.14999999999998,Organic
+4-Chlorophenol,Oc1ccc(Cl)cc1,317.15,Organic
+4-benzylphenol,c1ccc(cc1)Cc2ccc(cc2)O,356.15,Organic
+"2,3-dimethyl-2-pentene",C/C(C)=C(/C)CC,155.14999999999998,Organic
+4-tert-butylphenol,CC(C)(C)c1ccc(cc1)O,372.15,Organic
+2-methyl-trans-3-hexene,CCC=CC(C)C,131.14999999999998,Organic
+"Hexane-2,5-dione",CC(=O)CCC(C)=O,266.15,Organic
+methylenediphosphonic acid,C(P(=O)(O)O)P(=O)(O)O,476.15,Organic
+1-heptylamine,CCCCCCCN,250.14999999999998,Organic
+"2-ethyl-2-methyl-1,3-propanediol",CC(CC)(CO)CO,317.15,Organic
+3-tert-butylphenol,CC(C)(C)c1cccc(c1)O,318.15,Organic
+Acetylene,C#C,192.34999999999997,Organic
+2-methyl-8-nitroquinoline,Cc1ccc2cccc(c2n1)[N+](=O)[O-],411.15,Organic
+Cyanamide,N#CN,317.15,Organic
+pridinol,OC(CCN1CCCCC1)(c2ccccc2)c3ccccc3,393.15,Organic
+"2,2,4-Trimethylpentane",CC(C)CC(C)(C)C,166.14999999999998,Organic
+Adipic acid,OC(=O)CCCCC(=O)O,425.15,Organic
+ethanol,CCO,159.14999999999998,Organic
+Atenolol,CC(C)NCC(COC1=CC=C(C=C1)CC(=O)N)O,419.15,Organic
+trihexylphenedyl,OC(CCN1CCCCC1)(c2ccccc2)C3CCCCC3,387.15,Organic
+"2,2'-Thiene-2,5-diylbis(5-tert-butyl-1,3-benzoxazole)",CC(C)(C)c1cc2nc(oc2cc1)c3ccc(s3)c4oc5ccc(cc5n4)C(C)(C)C,472.15,Organic
+Acetonitrile,CC#N,227.14999999999998,Organic
+5-methoxybenzofuroxan,COc1ccc2c(c1)no[n+]2[O-],390.15,Organic
+"2,3,6-Trichlorophenol",Oc1c(Cl)ccc(Cl)c1Cl,329.15,Organic
+3-ethyltoluene,CCc1cccc(c1)C,177.14999999999998,Organic
+5-methyl-2-hexyne,CC(C)CC#CC,180.14999999999998,Organic
+4-chlorobenzhydrol,c1ccc(cc1)C(c2ccc(cc2)Cl)O,333.15,Organic
+methyl_isopropyl_sulfide,CC(C)SC,171.14999999999998,Organic
+2-Methylpyridine,Cc1ccccn1,203.14999999999998,Organic
+"2,7-dimethyloctane",CC(C)CCCCC(C)C,218.14999999999998,Organic
+2-(trifluoromethyl)benzophenone,c1ccc(cc1)C(=O)c2ccccc2C(F)(F)F,333.15,Organic
+mesitylene-2-sulfonyl chloride,Cc1cc(c(c(c1)C)S(=O)(=O)Cl)C,328.15,Organic
+4-methyl-1-pentyne,CC(C)CC#C,168.14999999999998,Organic
+3-nitrochalcone,c1ccc(cc1)C(=O)/C=C/c2cccc(c2)[N+](=O)[O-],419.15,Organic
+"4,4-dimethyl-1-pentene",CC(C)(C)CC=C,136.14999999999998,Organic
+syringaldehyde,COc1cc(cc(c1O)OC)C=O,385.15,Organic
+"2,5-dibromotoluene",Brc1ccc(Br)c(C)c1,278.15,Organic
+cyclododecanone,O=C1CCCCCCCCCCC1,333.15,Organic
+bis(4-fluoro-3-nitrophenyl) sulfone,c1cc(c(cc1S(=O)(=O)c2ccc(c(c2)[N+](=O)[O-])F)[N+](=O)[O-])F,467.15,Organic
+"3,5-dichloroanisole",Clc1cc(OC)cc(Cl)c1,313.15,Organic
+4-(benzylamino)phenol,c1ccc(cc1)CNc2ccc(cc2)O,357.15,Organic
+3-Chloroprop-1-ene,C=CCCl,139.14999999999998,Organic
+"1,3-dichloroacetone",C(C(=O)CCl)Cl,317.15,Organic
+m-aminobenzoic_acid,OC(=O)c1cc(N)ccc1,446.15,Organic
+"4-Chloro-3,5-dimethylphenol",Oc1cc(C)c(Cl)c(C)c1,388.15,Organic
+Hexamethylbenzene,CC1=C(C(=C(C(=C1C)C)C)C)C,440.15,Organic
+coumarin,c1ccc2c(c1)ccc(=O)o2,343.15,Organic
+"1,8-Dinitronaphthalene",[O-][N+](=O)c1cccc2cccc([N+]([O-])=O)c12,444.65,Organic
+"4-bromo-1,2-dichlorobenzene",c1cc(c(cc1Br)Cl)Cl,297.15,Organic
+"2-(1,3-Thiazol-4-yl)-1H-benzimidazole",n1c3ccccc3nc1c2cscn2,577.65,Organic
+Sulfuryl dichloride,ClS(Cl)(=O)=O,219.14999999999998,Organic
+"5-hydroxy-3,4-dimethoxybenzoic acid",COc1cc(cc(c1OC)O)C(=O)O,469.15,Organic
+Benzil,C1=CC=C(C=C1)C(=O)C(=O)C2=CC=CC=C2,368.15,Organic
+"1,4-Benzoquinone",O=C1C=CC(=O)C=C1,387.15,Organic
+4-Methoxyphenol,Oc1ccc(OC)cc1,329.15,Organic
+2-hydroxy-1-naphthaldehyde,c1ccc2c(c1)ccc(c2C=O)O,352.15,Organic
+hydantoin,C1C(=O)NC(=O)N1,495.15,Organic
+"1,2,3,4-tetramethylbenzene",Cc1ccc(C)c(C)c1C,267.15,Organic
+tetraphenylethylene,c1ccc(cc1)C(=C(c2ccccc2)c3ccccc3)c4ccccc4,497.15,Organic
+(2'beta)-22-Oxovincaleukoblastine,O=C(OC)[C@@]2(C[C@H]4C[C@@](O)(CC)C[N@@](CCc1c3ccccc3nc12)C4)c5cc9c(cc5OC)N(C=O)[C@@H]6[C@]98CCN7CC=C[C@@](CC)([C@@H](OC(C)=O)[C@]6(O)C(=O)OC)[C@H]78,492.15,Organic
+Dexamethasone,OCC(=O)[C@]3(O)[C@@]4(C)C[C@H](O)[C@@]2(F)[C@@H](CCC1=CC(=O)C=C[C@@]12C)[C@@H]4C[C@H]3C,535.15,Organic
+Trichloro(fluoro)methane,ClC(Cl)(Cl)F,162.64999999999998,Organic
+2-Chloro-2-methylpropane,CC(C)(C)Cl,247.14999999999998,Organic
+N-benzyloxycarbonyl-l-proline,c1ccc(cc1)COC(=O)N2CCC[C@H]2C(=O)O,349.15,Organic
+methyl trichloroacetate,COC(=O)C(Cl)(Cl)Cl,255.14999999999998,Organic
+Gadolinium,[Gd],1584.15,Element
+"1,4-Dichlorobenzene",C1=CC(=CC=C1Cl)Cl,328.15,Organic
+"ethyl 3,5-dinitrobenzoate",CCOC(=O)c1cc(cc(c1)[N+](=O)[O-])[N+](=O)[O-],365.15,Organic
+N-tetracosane,CCCCCCCCCCCCCCCCCCCCCCCC,324.15,Organic
+3-chlorobiphenyl,Clc1cc(ccc1)c2ccccc2,291.15,Organic
+Thionyl dichloride,ClS(Cl)=O,169.14999999999998,Organic
+methyl stearate,CCCCCCCCCCCCCCCCCC(=O)OC,313.15,Organic
+Furan,c1ccco1,187.54999999999998,Organic
+Phosphorus,[P],317.15,Element
+"1,2-diphenoxyethane",C(COc1ccccc1)Oc2ccccc2,368.15,Organic
+5-Oxo-L-proline,O=C(O)[C@@H]1CCC(=O)N1,434.65,Organic
+4-chlorophenylacetic_acid,Clc1ccc(CC(=O)O)cc1,376.15,Organic
+4-methylbiphenyl,Cc1ccc(cc1)c2ccccc2,319.15,Organic
+"2,6-Dimethylphenol",Cc1cccc(C)c1O,322.15,Organic
+3-METHYL-2-PHENYLINDOLE,N1=C2C=CC=CC2=C(C)C1c1ccccc1,364.15,Organic
+2-nitrobiphenyl,O=[N+]([O-])c2ccccc2c1ccccc1,310.15,Organic
+1-methyl-2-ethylcyclopentane (trans),CC1CCCC1CC,167.24999999999997,Organic
+ethyl 3-nitrobenzoate,CCOC(=O)c1cccc(c1)[N+](=O)[O-],315.15,Organic
+2'-Deoxy-5-fluorouridine,FC1=CN(C(=O)NC1=O)[C@H]2C[C@H](O)[C@@H](CO)O2,423.65,Organic
+3-nitrobenzenesulfonyl chloride,c1cc(cc(c1)S(=O)(=O)Cl)[N+](=O)[O-],334.15,Organic
+Silver,[Ag],1235.15,Element
+"1-bromo-2,4-dimethoxybenzene",COc1cc(ccc1Br)OC,299.15,Organic
+"1,6-hexanediol",OCCCCCCO,318.15,Organic
+"2,3-dimethylphenol",Cc1cccc(c1C)O,345.15,Organic
+Adenosine,Nc3ncnc2c3ncn2[C@@H]1O[C@H](CO)[C@@H](O)[C@H]1O,507.15,Organic
+5-aminoisoquinoline,c1cc2cnccc2c(c1)N,402.15,Organic
+"Dihydrofuran-2,5-dione",O=C1CCC(=O)O1,392.65,Organic
+"1,3-dimethyl-5-ethylbenzene",Cc1cc(C)cc(CC)c1,189.14999999999998,Organic
+4-ethylbenzoic acid,CCc1ccc(cc1)C(=O)O,386.15,Organic
+4-bromobiphenyl,c1ccc(cc1)c2ccc(cc2)Br,363.15,Organic
+tert-butyl isothiocyanate,CC(C)(C)N=C=S,283.15,Organic
+1-(3-Nitrophenyl)ethanone,O=[N+]([O-])c1cc(ccc1)C(C)=O,354.15,Organic
+8-hydroxy-2-methylquinoline,Cc1ccc2cccc(c2n1)O,345.15,Organic
+amphetaminil,CC(Cc1ccccc1)NC(C#N)c2ccccc2,358.15,Organic
+N-Ethylaniline,CCNc1ccccc1,209.14999999999998,Organic
+2-(2-naphthoxy)ethanol,c1ccc2cc(ccc2c1)OCCO,347.15,Organic
+1-(Chloromethyl)-2-nitrobenzene,O=[N+]([O-])c1ccccc1CCl,320.15,Organic
+2-hydroxybenzyl_alcohol,OCc1ccccc1O,358.15,Organic
+lofexidine,CC(Oc1c(Cl)cccc1Cl)C2=NCCN2,399.15,Organic
+5-methyl-1-hexyne,CC(C)CCC#C,149.14999999999998,Organic
+bamipine,CN1CCC(CC1)N(Cc2ccccc2)c3ccccc3,387.15,Organic
+Biphenyl-4-ol,Oc1ccc(cc1)c2ccccc2,440.15,Organic
+4-Bromoaniline,C1=CC(=CC=C1N)Br,339.15,Organic
+2-methyl-2-propanethiol,CC(C)(C)S,274.15,Organic
+"1,3-bis(diphenylphosphino)propane",c1ccc(cc1)P(CCCP(c2ccccc2)c3ccccc3)c4ccccc4,334.15,Organic
+6-Deoxyacyclovir,C1=C2C(=NC(=N1)N)N(C=N2)COCCO,462.15,Organic
+p-chlorobenzonitrile,N#Cc1ccc(Cl)cc1,365.15,Organic
+"2,6-Dichloro-4-(chloroimino)cyclohexa-2,5-dien-1-one",ClC1=CC(=NCl)C=C(Cl)C1=O,340.15,Organic
+"2,4-Dichloro-1-(4-nitrophenoxy)benzene",Clc2cc(Cl)ccc2Oc1ccc(cc1)[N+]([O-])=O,343.65,Organic
+5-methyl-trans-2-hexene,CC(C)CC=CC,149.14999999999998,Organic
+ketobemidone,CCC(=O)C1(CCN(C)CC1)c2cccc(O)c2,429.15,Organic
+Boron,[B],2573.15,Element
+4-nitrobenzophenone,c1ccc(cc1)C(=O)c2ccc(cc2)[N+](=O)[O-],410.15,Organic
+"1,4-Dibromobutane",BrCCCCBr,253.14999999999998,Organic
+"1,4-bis(5-phenyloxazol-2-yl)benzene",c1ccc(cc1)c2cnc(o2)c3ccc(cc3)c4ncc(o4)c5ccccc5,515.15,Organic
+2-hydroxyoctanoic acid,CCCCCCC(C(=O)O)O,342.15,Organic
+4-hydroxy-3-nitrobenzaldehyde,c1cc(c(cc1C=O)[N+](=O)[O-])O,415.15,Organic
+"2,4,6-Tribromoaniline",Brc1cc(Br)cc(Br)c1N,394.15,Organic
+5-chloro-2-nitrobenzoic acid,c1cc(c(cc1Cl)C(=O)O)[N+](=O)[O-],411.15,Organic
+"2,4-difluorobenzoic acid",c1cc(c(cc1F)F)C(=O)O,461.15,Organic
+Sulfadimethoxine,COC1=NC(=NC(=C1)NS(=O)(=O)C2=CC=C(C=C2)N)OC,477.65,Organic
+"1-Chloro-2,4-dinitrobenzene",O=[N+]([O-])c1cc(ccc1Cl)[N+]([O-])=O,326.15,Organic
+Acetyl chloride,CC(Cl)=O,161.14999999999998,Organic
+isobutyl acetate,CC(C)COC(=O)C,174.14999999999998,Organic
+Barium,[Ba],998.15,Element
+Cyanic iodide,IC#N,419.15,Organic
+2-propanethiol,CC(C)S,142.14999999999998,Organic
+"1-hydroxymethyl-5,5-dimethylhydantoin",CC1(C(=O)NC(=O)N1CO)C,378.15,Organic
+trichloroacrylic acid,C(=C(Cl)Cl)(C(=O)O)Cl,346.15,Organic
+decylcyclohexane,CCCCCCCCCCC1CCCCC1,271.15,Organic
+"3,3-diethylpentane",CCC(CC)(CC)CC,240.14999999999998,Organic
+3-(2-furyl)acrolein,c1cc(oc1)/C=C/C=O,324.15,Organic
+Tetrahydrofuran,C1CCCO1,165.14999999999998,Organic
+4-(methylsulfonyl)benzoic acid,CS(=O)(=O)c1ccc(cc1)C(=O)O,546.15,Organic
+(2E)-3-Phenylacrylic acid,O=C(O)/C=C/c1ccccc1,406.15,Organic
+Trimethyl borate,COB(OC)OC,239.14999999999998,Organic
+1-octene,CCCCCCC=C,171.14999999999998,Organic
+cyclohexyl_phenyl_ketone,O=C(c1ccccc1)C2CCCCC2,328.15,Organic
+Caffeine,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,509.15,Organic
+3-chloropropionic acid,C(CCl)C(=O)O,312.15,Organic
+"2,5-dimethyl-1-phenylpyrrole",Cc1ccc(n1c2ccccc2)C,323.15,Organic
+4-acetylbenzoic_acid,OC(=O)c1ccc(cc1)C(C)=O,482.15,Organic
+"4,4'-(1,1-Dioxido-3H-2,1-benzoxathiole-3,3-diyl)bis(2-bromo-6-isopropyl-3-methylphenol)",CC(C)c1cc(c(C)c(Br)c1O)C3(OS(=O)(=O)c2ccccc23)c4cc(C(C)C)c(O)c(Br)c4C,473.15,Organic
+Methyl acrylate,C=CC(=O)OC,198.14999999999998,Organic
+bis(2-ethylhexyl) adipate,CCCCC(CC)COC(=O)CCCCC(=O)OCC(CC)CCCC,206.14999999999998,Organic
+Xenon,[Xe],161.14999999999998,Element
+"2,5-dimethoxyaniline",COc1ccc(c(c1)N)OC,353.15,Organic
+p-Toluidine,Cc1ccc(N)cc1,316.15,Organic
+1-ethylcyclohexene,CCC=1CCCCC=1,163.14999999999998,Organic
+2'-hydroxy-4'-methoxyacetophenone,CC(=O)c1ccc(cc1O)OC,322.15,Organic
+Pyridine-2-thiol,Sc1ccccn1,402.15,Organic
+"2,3,4,5,6-pentafluorobenzyl alcohol",C(c1c(c(c(c(c1F)F)F)F)F)O,307.15,Organic
+"2,6-difluorobenzoic acid",c1cc(c(c(c1)F)C(=O)O)F,431.15,Organic
+2-Naphthol,Oc1ccc2ccccc2c1,395.15,Organic
+"2,2'-bithiophene",c1cc(sc1)c2cccs2,305.15,Organic
+"1,1-diphenylethylene",C=C(c1ccccc1)c2ccccc2,279.15,Organic
+succinyl chloride,C(CC(=O)Cl)C(=O)Cl,290.15,Organic
+2-methylbenzyl bromide,Cc1ccccc1CBr,292.15,Organic
+quinaldine,Cc1ccc2ccccc2n1,271.15,Organic
+5-Methyl-1H-benzotriazole,Cc1cc2nnnc2cc1,354.65,Organic
+"1,8-cineole",CC1(C2CCC(O1)(CC2)C)C,274.15,Organic
+N-Hydroxycyclohexanimine,ON=C1/CCCCC1,363.15,Organic
+2-phenylimidazole,c1ccc(cc1)c2[nH]ccn2,421.15,Organic
+2-chloropropene,CC(=C)Cl,135.14999999999998,Organic
+morphazinamide,O=C(NCN1CCOCC1)c2cnccn2,392.15,Organic
+"2,3,4,5,6-pentafluorotoluene",Cc1c(c(c(c(c1F)F)F)F)F,243.14999999999998,Organic
+indole-3-methanol,c1ccc2c(c1)c(c[nH]2)CO,371.15,Organic
+Pentadecafluorooctanoic acid,FC(F)(C(F)(F)C(=O)O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,328.65,Organic
+Neptunium,[Np],913.15,Element
+cyclopropylmethane,C1(CC1)C,95.99000000000001,Organic
+"1,1,2-Trichloroethane",ClCC(Cl)Cl,238.14999999999998,Organic
+N-pentylcyclohexane,CCCCCC1CCCCC1,215.14999999999998,Organic
+3-nitrobiphenyl,c1ccc(cc1)c2cccc(c2)[N+](=O)[O-],332.15,Organic
+1-aminonaphthalene,Nc2cccc1ccccc12,322.15,Organic
+"2-methyl-2-nitro-1,3-propanediol",CC(CO)(CO)[N+](=O)[O-],423.15,Organic
+2'-hydroxy-5'-methylacetophenone,Cc1ccc(c(c1)C(=O)C)O,320.15,Organic
+o-toluenesulfonamide,Cc1ccccc1S(=O)(=O)N,429.15,Organic
+benzyl thiocyanate,c1ccc(cc1)CSC#N,315.15,Organic
+Phenyl vinyl sulfone,O=S(=O)(C=C)c1ccccc1,341.15,Organic
+"(1R,2S,3S,6R,7R,8S,9S,11R)-3,4,5,6,13,13-Hexachloro-10-oxapentacyclo[6.3.1.1~3,6~.0~2,7~.0~9,11~]tridec-4-ene",ClC1=C(Cl)[C@@]2(Cl)C(Cl)(Cl)[C@]1(Cl)[C@@H]3[C@H]2[C@@H]4C[C@H]3[C@H]5O[C@@H]45,449.15,Organic
+1-chloro-4-fluorobenzene,c1cc(ccc1F)Cl,251.14999999999998,Organic
+Flurbiprofen,CC(C1=CC(=C(C=C1)C2=CC=CC=C2)F)C(=O)O,387.15,Organic
+2-Methoxyphenol,Oc1ccccc1OC,301.15,Organic
+Cyclohexanamine,NC1CCCCC1,255.14999999999998,Organic
+"2,6-dibromoquinone-4-chloroimide",C1=C(C(=O)C(=CC1=NCl)Br)Br,353.15,Organic
+"cyclohexane, 1-methyl-4-(1-methylethyl)-, cis-",CC1CCC(CC1)C(C)C,183.24999999999997,Organic
+o-tolidine,Cc1cc(ccc1N)c2ccc(c(c2)C)N,403.15,Organic
+1-bromo-2-chlorobenzene,c1ccc(c(c1)Cl)Br,260.15,Organic
+5-Fluorouracil,C1=C(C(=NC(=N1)O)O)F,556.15,Organic
+"2,5-norbornadiene",C1C2C=CC1C=C2,253.14999999999998,Organic
+9-bromophenanthrene,c1ccc2c(c1)cc(c3c2cccc3)Br,337.15,Organic
+"3,5-dichlorobenzyl alcohol",c1c(cc(cc1Cl)Cl)CO,351.15,Organic
+"1-Ethyl-1H-pyrrole-2,5-dione",O=C1C=CC(=O)N1CC,317.15,Organic
+"1,3,5-triisopropylbenzene",CC(C)c1cc(cc(c1)C(C)C)C(C)C,266.15,Organic
+methyl_butyl_ether,CCCCOC,158.14999999999998,Organic
+"2,4-Dinitro-1-naphthol",[O-][N+](=O)c1cc([N+]([O-])=O)c(O)c2ccccc12,404.65,Organic
+phenyl_propyl_ether,CCCOc1ccccc1,245.14999999999998,Organic
+L-Histidine,N[C@@H](Cc1cncn1)C(=O)O,555.15,Organic
+"(2E)-2-bicyclo[4.2.0]octa-1,3,5-trien-7-ylidene-1-phenylethanone",O=C(C=C1Cc2ccccc21)c1ccccc1,323.15,Organic
+Ethacrynic acid,Clc1c(ccc(OCC(=O)O)c1Cl)C(=O)C(=C)CC,395.65,Organic
+"4-Hexylbenzene-1,3-diol",Oc1cc(O)ccc1CCCCCC,338.15,Organic
+2-bromoacetophenone,c1ccc(cc1)C(=O)CBr,323.15,Organic
+Malic acid,O=C(O)C(O)CC(=O)O,403.15,Organic
+"2,2-dichloroacetamide",C(C(=O)N)(Cl)Cl,372.15,Organic
+Methyl beta-D-galactopyranoside,O[C@@H]1[C@@H](O)[C@@H](O)[C@@H](CO)O[C@H]1OC,445.15,Organic
+"3,5-Dinitrobenzoic acid",O=[N+]([O-])c1cc(cc(c1)[N+]([O-])=O)C(=O)O,479.15,Organic
+Sulfanilamide,C1=CC(=CC=C1N)S(=O)(=O)N,439.35,Organic
+fluometuron,O=C(Nc1cc(ccc1)C(F)(F)F)N(C)C,436.65,Organic
+p-nitroacetophenone,O=[N+]([O-])c1ccc(cc1)C(C)=O,353.15,Organic
+2-ethoxy-1-naphthaldehyde,CCOc1ccc2ccccc2c1C=O,385.15,Organic
+Isonicotinonitrile,N#Cc1ccncc1,349.15,Organic
+"5,5-dimethyloxazolidine-2,4-dione",CC1(C(=O)NC(=O)O1)C,352.15,Organic
+p-chlorocinnamic acid,Clc1ccc(/C=C/C(=O)O)cc1,521.15,Organic
+"2-(2,4,5,7-Tetrabromo-6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid",O=C(O)c4ccccc4C=2c3cc(Br)c(O)c(Br)c3OC=1C=2C=C(Br)C(=O)C=1Br,573.15,Organic
+2-methylpyrazine,Cc1cnccn1,243.14999999999998,Organic
+(13Z)-Docos-13-enamide,NC(=O)CCCCCCCCCCC/C=CCCCCCCCC,352.15,Organic
+"1,3-Benzothiazole-2-thiol",Sc1nc2ccccc2s1,452.15,Organic
+"4,4'-dimethylbiphenyl",Cc1ccc(cc1)c2ccc(cc2)C,393.15,Organic
+indole-5-carbonitrile,c1cc2c(cc[nH]2)cc1C#N,379.15,Organic
+undecanal,CCCCCCCCCCC=O,271.15,Organic
+methyl carbamate,COC(=O)N,328.15,Organic
+Naphthalen-2-amine,Nc1ccc2ccccc2c1,384.65,Organic
+2-thiahexane,CCCCSC,175.14999999999998,Organic
+"2,4,6-Trichloroaniline",Clc1cc(Cl)cc(Cl)c1N,347.15,Organic
+Simvastatin,CCC(C)(C)C(=O)O[C@H]1C[C@H](C=C2[C@H]1[C@H]([C@H](C=C2)C)CC[C@@H]3C[C@H](CC(=O)O3)O)C,409.15,Organic
+2-chlorobenzyl_cyanide,Clc1ccccc1CC#N,297.15,Organic
+Celecoxib,NS(=O)(=O)c1ccc(cc1)n3nc(cc3c2ccc(C)cc2)C(F)(F)F,430.65,Organic
+"2-Methyl-3,5-dinitrobenzoic acid",CC1=C(C=C(C=C1[N+](=O)[O-])[N+](=O)[O-])C(=O)O,479.15,Organic
+"1,7-diaminoheptane",C(CCCN)CCCN,301.15,Organic
+2-aminopyridine,c1ccnc(c1)N,331.15,Organic
+4-methyl-1-hexene,CC(CC)CC=C,132.14999999999998,Organic
+phenylpropynoic acid,O=C(C#Cc1ccccc1)O,409.15,Organic
+4-fluorobenzoyl chloride,c1cc(ccc1C(=O)Cl)F,283.15,Organic
+"1,3-diphenoxy-2-propanol",c1ccc(cc1)OCC(COc2ccccc2)O,355.15,Organic
+4-ethoxyphenylacetic acid,CCOc1ccc(cc1)CC(=O)O,362.15,Organic
+Cortisone,C[C@]12CCC(=O)C=C1CC[C@@H]3[C@@H]2C(=O)C[C@]4([C@H]3CC[C@@]4(C(=O)CO)O)C,498.15,Organic
+Thiophene,c1cccs1,235.14999999999998,Organic
+Dibenzyl Sulfoxide,[S+]([O-])(Cc1ccccc1)Cc1ccccc1,406.15,Organic
+8-nitroquinoline,c1cc2cccnc2c(c1)[N+](=O)[O-],361.15,Organic
+7-methylindole,Cc1cccc2c1[nH]cc2,357.15,Organic
+Cyclohexanol,OC1CCCCC1,294.15,Organic
+alpha-methylstyrene,CC(=C)c1ccccc1,250.14999999999998,Organic
+2-nonanol,CCCCCCCC(C)O,238.14999999999998,Organic
+"3,5-diiodosalicylic acid",c1c(cc(c(c1C(=O)O)O)I)I,504.15,Organic
+N-chlorosuccinimide,C1CC(=O)N(C1=O)Cl,421.15,Organic
+thiophene-2-carboxamide,c1cc(sc1)C(=O)N,454.15,Organic
+boc-glycine,O=C(OC(C)(C)C)NCC(=O)O,361.65,Organic
+"5-(3,4,5-Trimethoxybenzyl)pyrimidine-2,4-diamine",Nc2nc(N)ncc2Cc1cc(OC)c(OC)c(OC)c1,474.15,Organic
+"1,4-Dioxane",C1COCCO1,284.95,Organic
+5-bromo-2-furaldehyde,c1cc(oc1C=O)Br,357.15,Organic
+Carbazole,C1=CC=C2C(=C1)C3=CC=CC=C3N2,520.15,Organic
+1-(2-Furyl)ethanone,CC(=O)c1ccco1,302.65,Organic
+Thallium,[Tl],576.15,Element
+"2,4-dichloro-6-methylpyrimidine",Cc1cc(nc(n1)Cl)Cl,319.15,Organic
+"1,2-dimethylcyclopentene",CC=1CCCC=1C,183.14999999999998,Organic
+3-bromopyridine,c1cc(cnc1)Br,246.14999999999998,Organic
+"2,5-dimethylaniline",Cc1cc(N)c(C)cc1,285.15,Organic
+Bromo(chloro)methane,BrCCl,185.14999999999998,Organic
+benzylurea,c1ccc(cc1)CNC(=O)N,422.15,Organic
+"2,5-dimethylfuran",Cc1ccc(o1)C,211.14999999999998,Organic
+febantel,COCC(=O)Nc2cc(Sc1ccccc1)ccc2N=C(NC(=O)OC)NC(=O)OC,402.15,Organic
+5-methylbenzofuroxan,Cc1ccc2c(c1)no[n+]2[O-],370.15,Organic
+6-aminobenzothiazole,c1cc2c(cc1N)scn2,361.15,Organic
+Bromine,BrBr,265.95,Organic
+Ketoprofen,CC(C1=CC(=CC=C1)C(=O)C2=CC=CC=C2)C(=O)O,366.15,Organic
+4-methoxybenzoic anhydride,COc1ccc(cc1)C(=O)OC(=O)c2ccc(cc2)OC,370.15,Organic
+2-bromonaphthalene,Brc1ccc2ccccc2c1,327.15,Organic
+trans-2-nitrocinnamic acid,c1ccc(c(c1)/C=C/C(=O)O)[N+](=O)[O-],520.15,Organic
+"4,4'-dimethyldiphenylmethane",Cc1ccc(cc1)Cc2ccc(C)cc2,302.15,Organic
+phenylhydrazine,c1ccc(cc1)NN,292.15,Organic
+"1,2,3,4-tetrachlorobenzene",Clc1ccc(Cl)c(Cl)c1Cl,320.15,Organic
+"3,5-dimethoxybenzoic acid",COc1cc(cc(c1)OC)C(=O)O,457.15,Organic
+4-nitrobenzyl_alcohol,O=[N+]([O-])c1ccc(CO)cc1,367.15,Organic
+Benzoin,C1=CC=C(C=C1)C(C(=O)C2=CC=CC=C2)O,410.15,Organic
+Thymol,CC(C)c1ccc(C)cc1O,322.15,Organic
+2-Nitroaniline,O=[N+]([O-])c1ccccc1N,345.15,Organic
+"1,3-dimethyluracil",Cn1ccc(=O)n(c1=O)C,394.15,Organic
+4-(4-hydroxy-3-methoxyphenyl)-2-butanone,CC(=O)CCc1ccc(c(c1)OC)O,314.15,Organic
+ethyl heptanoate,CCCCCCC(=O)OCC,207.14999999999998,Organic
+2-ethoxybenzoic acid,CCOc1ccccc1C(=O)O,293.15,Organic
+"1,3-dibenzoyloxybenzene",c1ccc(cc1)C(=O)Oc2cccc(c2)OC(=O)c3ccccc3,391.15,Organic
+m-nitroaniline,O=[N+]([O-])c1cccc(N)c1,387.15,Organic
+o-bromophenol,Oc1ccccc1Br,278.15,Organic
+acetone oxime,CC(=NO)C,335.15,Organic
+N-benzylbenzamide,c1ccc(cc1)CNC(=O)c2ccccc2,379.15,Organic
+5-chloro-2-hydroxyaniline,Nc1cc(Cl)ccc1O,416.15,Organic
+8-amino-2-naphthol,c1cc2ccc(cc2c(c1)N)O,481.15,Organic
+acridine,c1ccc2c(c1)cc3ccccc3n2,382.15,Organic
+"2,5-Dichlorobenzoic acid",OC(=O)c1cc(Cl)ccc1Cl,425.65,Organic
+Methyl methacrylate,C=C(C)C(=O)OC,225.14999999999998,Organic
+"3,4-dichloroacetophenone",Clc1ccc(cc1Cl)C(C)=O,346.15,Organic
+phenallymal,C=CCC1(C(=O)NC(=O)NC1=O)c2ccccc2,429.15,Organic
+"2,3,3-trimethylpentane",CC(C)C(C)(C)CC,172.14999999999998,Organic
+"1,2,4,5-tetrafluorobenzene",c1c(c(cc(c1F)F)F)F,277.15,Organic
+"2,3,3,4-tetramethylpentane",CC(C)C(C)(C)C(C)C,171.14999999999998,Organic
+Tributylphosphine,CCCCP(CCCC)CCCC,213.14999999999998,Organic
+"9,10-dihydrophenanthrene",c1ccc2c(c1)CCc1ccccc12,307.15,Organic
+3-fluorophenylacetic acid,c1cc(cc(c1)F)CC(=O)O,319.15,Organic
+Niflumic Acid,C1=CC(=CC(=C1)NC2=C(C=CC=N2)C(=O)O)C(F)(F)F,477.15,Organic
+4-(2-aminoethyl)morpholine,C1COCCN1CCN,297.15,Organic
+5-methylsalicylic acid,Cc1ccc(c(c1)C(=O)O)O,426.15,Organic
+dibenzosuberyl chloride,c1ccc2c(c1)CCc3ccccc3C2Cl,380.15,Organic
+"4,4'-dihydroxydiphenylmethane",c1cc(ccc1Cc2ccc(cc2)O)O,434.15,Organic
+Astatine,[At],575.15,Element
+2-pentyne,CCC#CC,164.14999999999998,Organic
+Heptachlor,C1=CC(C2C1C3(C(=C(C2(C3(Cl)Cl)Cl)Cl)Cl)Cl)Cl,368.15,Organic
+"1,4-phenylenediacetonitrile",N#CCc1ccc(cc1)CC#N,368.15,Organic
+p-iodobenzoic_acid,OC(=O)c1ccc(I)cc1,546.15,Organic
+"1,4-cyclohexadiene",C1C=CCC=C1,224.14999999999998,Organic
+3-hydroxy-2-methyl-4-pyrone,Cc1c(c(=O)cco1)O,436.15,Organic
+4-amino-3-methylbenzoic acid,Cc1cc(ccc1N)C(=O)O,443.15,Organic
+imidacloprid,[O-][N+](=O)NC/1=N/CCN\1Cc2cnc(Cl)cc2,413.25,Organic
+"1-bromo-2,6-dichlorobenzene",Clc1cccc(Cl)c1Br,339.15,Organic
+1-methylcyclohexanol,CC1(O)CCCCC1,299.15,Organic
+metopimazine,CS(=O)(=O)c4ccc3Sc1ccccc1N(CCCN2CCC(CC2)C(N)=O)c3c4,443.15,Organic
+Cadmium,[Cd],594.15,Element
+2-acetyl-5-methylthiophene,Cc1ccc(s1)C(=O)C,299.15,Organic
+3-Anilinophenol,Oc2cccc(Nc1ccccc1)c2,354.65,Organic
+"2,3-dihydroxybenzoic acid",c1cc(c(c(c1)O)O)C(=O)O,479.15,Organic
+tetramethylurea,CN(C)C(=O)N(C)C,272.15,Organic
+Thulium,[Tm],1818.15,Element
+"4,7-Diphenyl-1,10-phenanthroline",c2cc1c(ccnc1c3nccc(c23)c4ccccc4)c5ccccc5,491.15,Organic
+"2,4,5-triphenylimidazole",c1ccc(cc1)c2c(nc([nH]2)c3ccccc3)c4ccccc4,549.15,Organic
+Fermium,[Fm],1800.15,Element
+Ethyl acrylate,C=CC(=O)OCC,202.14999999999998,Organic
+"1,4-diacetoxybutane",CC(=O)OCCCCOC(=O)C,286.15,Organic
+9-heptadecanone,CCCCCCCCC(=O)CCCCCCCC,325.15,Organic
+"3-Methyl-1,2-dihydrocyclopenta[ij]tetraphene",Cc2ccc3cc1c5ccccc5ccc1c4CCc2c34,452.65,Organic
+methyl_2-acetoxybenzoate,O=C(C)Oc1ccccc1C(=O)OC,325.15,Organic
+methyl 4-iodobenzoate,COC(=O)c1ccc(cc1)I,388.15,Organic
+formic acid,C(=O)O,281.15,Organic
+(2-Amino-5-chlorophenyl)(phenyl)methanone,Nc2ccc(Cl)cc2C(=O)c1ccccc1,369.15,Organic
+bromochloroacetic acid,C(C(=O)O)(Cl)Br,300.15,Organic
+"3,5-dichloropyridine",c1c(cncc1Cl)Cl,338.15,Organic
+"3,4-(methylenedioxy)benzyl alcohol",c1cc2c(cc1CO)OCO2,326.15,Organic
+methyl 4-cyanobenzoate,COC(=O)c1ccc(cc1)C#N,340.15,Organic
+"2,2'-[Ethane-1,2-diylbis(oxy)]diethanol",OCCOCCOCCO,269.15,Organic
+"1,12-dibromododecane",C(CCCCCCBr)CCCCCBr,313.15,Organic
+4-chlorobenzyl_chloride,ClCc1ccc(Cl)cc1,303.15,Organic
+(E)-Diphenyldiazene,N(=N/c1ccccc1)c2ccccc2,341.65,Organic
+2-(2-hydroxyphenyl)benzothiazole,c1ccc(c(c1)c2nc3ccccc3s2)O,405.15,Organic
+"2-Methyl-1,3,5-trinitrobenzene",Cc1c(cc(cc1[N+](=O)[O-])[N+]([O-])=O)[N+]([O-])=O,353.15,Organic
+Lawrencium,[Lr],1900.15,Element
+2-bromostyrene,C=Cc1ccccc1Br,220.14999999999998,Organic
+trans-2-heptene,CC=CCCCC,164.14999999999998,Organic
+4-methoxychalcone,COc1ccc(cc1)/C=C/C(=O)c2ccccc2,348.15,Organic
+"1,2,4,5-Tetrabromobenzene",C1=C(C(=CC(=C1Br)Br)Br)Br,455.15,Organic
+isobutyric acid,CC(C)C(=O)O,226.14999999999998,Organic
+10-undecen-1-ol,C=CCCCCCCCCCO,270.15,Organic
+"3-(2-methoxyphenoxy)-1,2-propanediol",COc1ccccc1OCC(CO)O,354.15,Organic
+4-Hydroxybenzonitrile,N#Cc1ccc(O)cc1,384.65,Organic
+"2,2-dimethyl-3-ethylpentane",CCC(CC)C(C)(C)C,174.14999999999998,Organic
+"1,8-Dihydroxyanthracen-9(10H)-one",Oc2cccc1Cc3cccc(O)c3C(=O)c12,454.15,Organic
+thozalinone,CN(C)C1=NC(=O)C(O1)c2ccccc2,406.15,Organic
+pentadecanolide,C1CCCCCCCOC(=O)CCCCCC1,308.15,Organic
+Promethium,[Pm],1373.15,Element
+2-benzylpyridine,c1ccc(cc1)Cc2ccccn2,283.15,Organic
+4-chloro-2-nitrophenol,c1cc(c(cc1Cl)[N+](=O)[O-])O,360.15,Organic
+"2,5-dichlorophenylhydrazine",c1cc(c(cc1Cl)NN)Cl,377.15,Organic
+"1-Amino-9,10-anthraquinone",O=C3c1ccccc1C(=O)c2c3cccc2N,523.15,Organic
+"4,4'-dimethyl-2,2'-bipyridine",Cc1ccnc(c1)c2cc(ccn2)C,447.15,Organic
+Oxanthrene,c1ccc2Oc3ccccc3Oc2c1,395.65,Organic
+"1,3-diphenylguanidine",c1ccc(cc1)NC(=N)Nc2ccccc2,422.15,Organic
+Scandium,[Sc],1812.15,Element
+"1,1,1,2,3,3,3-Heptafluoropropane",FC(F)(F)C(F)C(F)(F)F,142.14999999999998,Organic
+3-phenoxypropionic acid,c1ccc(cc1)OCCC(=O)O,371.15,Organic
+azelaic acid,C(CCCC(=O)O)CCCC(=O)O,375.15,Organic
+4-n-propylbenzoic acid,CCCc1ccc(cc1)C(=O)O,415.15,Organic
+"2,5-dihydroxybenzaldehyde",O=Cc1cc(O)ccc1O,371.15,Organic
+"2,4,6-trimethoxybenzaldehyde",COc1cc(cc(OC)c1C=O)OC,393.15,Organic
+"Phenanthrene-9,10-dione",O=C2c3ccccc3c1ccccc1C2=O,483.15,Organic
+Decan-1-ol,CCCCCCCCCCO,280.15,Organic
+Potassium,[K],337.15,Element
+1-Naphthoic acid,O=C(O)c2cccc1ccccc12,435.15,Organic
+Radium,[Ra],973.15,Element
+3-methyl-2-butanone,CC(C)C(=O)C,181.14999999999998,Organic
+3-methylnonane,CCC(C)CCCCCC,188.14999999999998,Organic
+"2,5-Dichloro-1,4-benzoquinone",O=C1C=C(Cl)C(=O)C=C1Cl,434.65,Organic
+3-methyl-2-pyrazolin-5-one,CC1=NNC(=O)C1,495.15,Organic
+Bromine,[Br],266.15,Element
+3-methoxycatechol,COc1cccc(c1O)O,315.15,Organic
+18-pentatriacontanone,CCCCCCCCCCCCCCCCCC(=O)CCCCCCCCCCCCCCCCC,360.15,Organic
+"2,2,2-tribromoethanol",C(C(Br)(Br)Br)O,352.15,Organic
+4-Methoxyaniline,Nc1ccc(OC)cc1,330.15,Organic
+"1,1,2-trimethylcyclopropane",CC1CC1(C)C,135.14999999999998,Organic
+2-indanone,c1ccc2c(c1)CC(=O)C2,327.15,Organic
+biphenyl-2-carboxylic acid,c1ccc(cc1)c2ccccc2C(=O)O,385.15,Organic
+Butane-1-thiol,CCCCS,157.14999999999998,Organic
+decachlorobiphenyl,C1(=C(C(=C(C(=C1Cl)Cl)Cl)Cl)Cl)C2=C(C(=C(C(=C2Cl)Cl)Cl)Cl)Cl,579.15,Organic
+"1,2-dichloroethane",C(CCl)Cl,238.14999999999998,Organic
+"2,2'-Iminodiethanol",OCCNCCO,301.15,Organic
+"2,2'-binaphthalene",c1ccc2cc(ccc2c1)c1ccc2ccccc2c1,460.15,Organic
+4-hydroxyquinazoline,c1ccc2c(c1)c(=O)[nH]cn2,491.15,Organic
+3-heptyne,CCCC#CCC,142.14999999999998,Organic
+thiophene-2-carboxylic acid,c1cc(sc1)C(=O)O,401.15,Organic
+"3,4-Dihydroxybenzaldehyde",Oc1ccc(C=O)cc1O,427.15,Organic
+Ethyl 3-oxobutanoate,CC(=O)CC(=O)OCC,230.14999999999998,Organic
+"phloroglucinol, anhydrous",c1c(cc(cc1O)O)O,491.15,Organic
+"5,6-Diphenyl-3-(pyridin-2-yl)-1,2,4-triazine",c1cc(ccc1)c2nnc(nc2c3ccccc3)c4ccccn4,464.15,Organic
+Dimethyl adipate,O=C(CCCCC(=O)OC)OC,281.15,Organic
+(2E)-3-Phenylprop-2-en-1-ol,OCC=Cc1ccccc1,303.15,Organic
+2-ethoxynaphthalene,CCOc1ccc2ccccc2c1,309.15,Organic
+"2,2'-bipyridine",c1ccnc(c1)c2ccccn2,343.15,Organic
+"2,3,5,6-Tetrafluoro-1,4-benzoquinone",FC=1C(=O)C(F)=C(F)C(=O)C=1F,452.15,Organic
+isoamyl_formate,CC(C)CCOC=O,180.14999999999998,Organic
+"3,3-dimethylglutaric acid",CC(C)(CC(=O)O)CC(=O)O,374.15,Organic
+di-n-propyl sulfide,CCCSCCC,171.14999999999998,Organic
+"3,17-dipropoxyandrostan-7-one",O=C1CC2CC(OCCC)CCC2(C)C2CCC3(C)C(CCC3OCCC)C12,434.15,Organic
+"2,4-hexadiyne",CC#CC#CC,340.15,Organic
+Gallium,[Ga],303.15,Element
+ethylidenecyclopentane,CC=C1CCCC1,143.14999999999998,Organic
+decanonitrile,CCCCCCCCCC#N,258.15,Organic
+diethyl formamidomalonate,CCOC(=O)C(C(=O)OCC)NC=O,326.15,Organic
+p-bromobenzophenone,O=C(c1ccc(Br)cc1)c2ccccc2,355.15,Organic
+Tridecane,CCCCCCCCCCCCC,268.15,Organic
+butyramide,CCCC(N)=O,389.15,Organic
+Piroxicam,O=C\2c1c(cccc1)S(=O)(=O)N(C/2=C(\O)Nc3ncccc3)C,471.15,Organic
+1-Chloro-2-nitrobenzene,O=[N+]([O-])c1ccccc1Cl,305.15,Organic
+4-bromobenzhydrazide,c1cc(ccc1C(=O)NN)Br,441.15,Organic
+2-chloro-4-nitrobenzoic_acid,OC(=O)c1ccc(cc1Cl)[N+]([O-])=O,412.15,Organic
+"2,6-dichlorobenzamide",O=C(N)c1c(Cl)cccc1Cl,471.15,Organic
+4-(methylthio)benzoic acid,CSc1ccc(cc1)C(=O)O,468.15,Organic
+4-bromostyrene,C=Cc1ccc(cc1)Br,278.15,Organic
+"2,5-dichloro-p-xylene",Cc1cc(c(cc1Cl)C)Cl,342.15,Organic
+"5,6,7,8-tetrahydro-2-naphthol",c1cc2c(cc1O)CCCC2,335.15,Organic
+"2',6'-dimethylacetanilide",Cc1cccc(c1NC(=O)C)C,454.15,Organic
+1-methyl-2-isopropylbenzene,Cc1ccccc1C(C)C,201.14999999999998,Organic
+isophthalaldehyde,O=Cc1cccc(C=O)c1,362.15,Organic
+"2,4-dichlorobenzoyl chloride",c1cc(c(cc1Cl)Cl)C(=O)Cl,291.15,Organic
+phenylacetylene,C#Cc1ccccc1,228.14999999999998,Organic
+Heptadecane,CCCCCCCCCCCCCCCCC,294.15,Organic
+2-fluorobenzamide,c1ccc(c(c1)C(=O)N)F,389.15,Organic
+"1,1,1,3,3,3-Hexafluoropropan-2-ol",FC(F)(F)C(O)C(F)(F)F,270.15,Organic
+N-ethylphthalimide,CCN1C(=O)c2ccccc2C1=O,349.15,Organic
+Tellurium,[Te],722.15,Element
+1-Fluoronaphthalene,Fc2cccc1ccccc12,260.15,Organic
+3-Fluoro-L-tyrosine,Fc1cc(C[C@H](N)C(=O)O)ccc1O,533.65,Organic
+2-Methylfuran,Cc1ccco1,184.14999999999998,Organic
+trimethylacetic acid,CC(C)(C)C(=O)O,306.15,Organic
+4-Chloro-N-(propylcarbamoyl)benzenesulfonamide,O=S(=O)(NC(=O)NCCC)c1ccc(Cl)cc1,401.15,Organic
+"2,4-dimethoxyacetophenone",COc1cc(ccc1C(C)=O)OC,314.15,Organic
+4-methoxybenzophenone,COc1ccc(cc1)C(=O)c2ccccc2,335.15,Organic
+Diethyl (2E)-but-2-enedioate,O=C(/C=C/C(=O)OCC)OCC,274.15,Organic
+2-methylbenzyl_alcohol,Cc1ccccc1CO,312.15,Organic
+dansyl chloride,CN(C)c1cccc2c1cccc2S(=O)(=O)Cl,345.15,Organic
+"1,1,1,2,2-Pentachloroethane",ClC(Cl)C(Cl)(Cl)Cl,244.14999999999998,Organic
+"2,4,5-trichloroaniline",c1c(c(cc(c1Cl)Cl)Cl)N,367.15,Organic
+"1,5-hexadiene",C=CCCC=C,132.14999999999998,Organic
+"1,8-Dibromooctane",BrCCCCCCCCBr,288.65,Organic
+isoquinoline,c1ccc2cnccc2c1,299.15,Organic
+"3,4-dichlorotoluene",Cc1ccc(c(c1)Cl)Cl,258.15,Organic
+4-benzoylbutyric acid,c1ccc(cc1)C(=O)CCCC(=O)O,400.15,Organic
+beta-propiolactone,C1COC1=O,239.14999999999998,Organic
+delta-valerolactam,C1CCNC(=O)C1,310.15,Organic
+acitretin,COc1cc(C)c(C=CC(C)=CC=CC(C)=CC(O)=O)c(C)c1C,501.15,Organic
+"1,4-dimethoxy-2-nitrobenzene",COc1ccc(cc1[N+]([O-])=O)OC,344.15,Organic
+4-(trifluoromethyl)benzoic acid,c1cc(ccc1C(=O)O)C(F)(F)F,494.15,Organic
+Tin,[Sn],505.15,Element
+pyridine n-oxide,c1cc[n+](cc1)[O-],337.15,Organic
+Radon,[Rn],202.14999999999998,Element
+benzyl phenyl ether,c1ccc(cc1)COc2ccccc2,312.15,Organic
+"1,3-dichloro-5-nitrobenzene",c1c(cc(cc1Cl)Cl)[N+](=O)[O-],337.15,Organic
+valeramide,CCCCC(=O)N,376.15,Organic
+4-bromo-3-methyl-1h-pyrazole,Cc1c(c[nH]n1)Br,348.15,Organic
+1-bromo-3-phenoxypropane,c1ccc(cc1)OCCCBr,283.15,Organic
+Sulfacetamide,CC(=O)NS(=O)(=O)C1=CC=C(C=C1)N,455.15,Organic
+sucrose,C([C@@H]1[C@H]([C@@H]([C@H]([C@H](O1)O[C@]2([C@H]([C@@H]([C@H](O2)CO)O)O)CO)O)O)O)O,461.15,Organic
+2-chloro-5-nitrotoluene,Cc1cc(ccc1Cl)[N+](=O)[O-],316.15,Organic
+Nitrogen oxide,[O-][N+]#N,182.34999999999997,Organic
+"2,3-dichloroaniline",Nc1cccc(Cl)c1Cl,297.15,Organic
+1H-Indole,c1cccc2nccc12,325.15,Organic
+"3,4-dimethoxyphenylacetonitrile",COc1ccc(cc1OC)CC#N,337.15,Organic
+"3,4-Dichlorobenzoic acid",C1=CC(=C(C=C1C(=O)O)Cl)Cl,481.15,Organic
+methyl phenylsulfonylacetate,COC(=O)CS(=O)(=O)c1ccccc1,303.15,Organic
+"cis-2-butene-1,4-diol",C(/C=CCO)O,280.15,Organic
+Methyl formate,O=COC,173.14999999999998,Organic
+tert-Butylbenzene,CC(C)(C)c1ccccc1,213.64999999999998,Organic
+dibenzyl sulfone,c1ccc(cc1)CS(=O)(=O)Cc2ccccc2,424.15,Organic
+4-Nitrobenzoic acid,C1=CC(=CC=C1C(=O)O)[N+](=O)[O-],513.15,Organic
+Myristic acid,O=C(O)CCCCCCCCCCCCC,328.25,Organic
+2-nonadecanone,CCCCCCCCCCCCCCCCCC(=O)C,328.15,Organic
+7-hydroxycoumarin,c1cc(cc2c1ccc(=O)o2)O,503.15,Organic
+1-bromo-4-ethylbenzene,CCc1ccc(Br)cc1,230.14999999999998,Organic
+"N,N,N',N'-tetramethyl-p-phenylenediamine",CN(C)c1ccc(cc1)N(C)C,323.15,Organic
+"1,1,2-trimethylcyclopentane",CC1CCCC1(C)C,251.14999999999998,Organic
+5-methyl-1-phenyl-1h-pyrazole-4-carboxylic acid,Cc1c(cnn1c2ccccc2)C(=O)O,440.15,Organic
+6-Propyl-2-sulfanylpyrimidin-4-ol,Sc1nc(CCC)cc(O)n1,493.15,Organic
+2-bromo-p-xylene,Cc1cc(Br)c(C)cc1,283.15,Organic
+"5-(4-Chlorophenyl)-6-ethylpyrimidine-2,4-diamine",CCc1nc(N)nc(N)c1c2ccc(Cl)cc2,506.15,Organic
+maprotiline,CNCCCC13CCC(c2ccccc12)c4ccccc34,365.15,Organic
+"2-Nitrobenzene-1,4-diamine",O=[N+]([O-])c1cc(N)ccc1N,411.65,Organic
+7-azaindole,c1cc2cc[nH]c2nc1,378.15,Organic
+trans-2-hexenoic acid,CCC/C=C/C(=O)O,306.15,Organic
+"3,4-diaminopyridine",c1cncc(c1N)N,492.15,Organic
+"2-Methylbenzene-1,4-diol",Oc1ccc(O)c(C)c1,402.15,Organic
+"1h-1,2,3-triazole",c1cnn[nH]1,297.15,Organic
+m-toluamide,Cc1cccc(c1)C(=O)N,369.15,Organic
+1-nonene,CCCCCCCC=C,192.14999999999998,Organic
+Pentan-1-ol,CCCCCO,195.14999999999998,Organic
+oxindole,c1ccc2c(c1)CC(=O)N2,399.15,Organic
+diphenylacetic acid,c1ccc(cc1)C(c2ccccc2)C(=O)O,420.15,Organic
+Nicotinic acid,C1=CC(=CN=C1)C(=O)O,509.75,Organic
+methyl 3-bromobenzoate,COC(=O)c1cccc(c1)Br,305.15,Organic
+Iodine,[I],387.15,Element
+Cerium,[Ce],1068.15,Element
+o-chlorobenzonitrile,N#Cc1ccccc1Cl,318.15,Organic
+4-fluorophenyl isothiocyanate,c1cc(ccc1N=C=S)F,299.15,Organic
+Methyl propionate,CCC(=O)OC,185.14999999999998,Organic
+(2S)-1-amino-2-propanol,C[C@@H](CN)O,298.15,Organic
+Benzoic acid,C1=CC=C(C=C1)C(=O)O,395.15,Organic
+p-nitrophenol,O=[N+]([O-])c1ccc(O)cc1,388.15,Organic
+methyl_4-methylbenzoate,COC(=O)c1ccc(C)cc1,310.15,Organic
+"N~4~-(7-Chloroquinolin-4-yl)-N~1~,N~1~-diethylpentane-1,4-diamine",CCN(CC)CCCC(C)Nc1ccnc2cc(Cl)ccc12,360.15,Organic
+"1,1',1'',1'''-[Disulfanediylbis(carbonothioylnitrilo)]tetraethane",CCN(CC)C(=S)SSC(=S)N(CC)CC,343.15,Organic
+5-phenylvaleric acid,c1ccc(cc1)CCCCC(=O)O,332.15,Organic
+3-nitrophenyl isocyanate,c1cc(cc(c1)[N+](=O)[O-])N=C=O,325.15,Organic
+2-bromomesitylene,Cc1cc(C)c(Br)c(C)c1,275.15,Organic
+2-chlorophenylacetic_acid,Clc1ccccc1CC(=O)O,368.15,Organic
+2-amino-5-methylpyridine,Cc1ccc(nc1)N,349.15,Organic
+naphthalene-1-carbonitrile,c1ccc2c(c1)cccc2C#N,309.15,Organic
+1-Chloroanthraquinone,C1=CC=C2C(=C1)C(=O)C3=C(C2=O)C(=CC=C3)Cl,432.15,Organic
+Prednisolone,C[C@]12C[C@@H]([C@H]3[C@H]([C@@H]1CC[C@@]2(C(=O)CO)O)CCC4=CC(=O)C=C[C@]34C)O,513.15,Organic
+"9,10-Dihydroanthracene",c1ccc2Cc3ccccc3Cc2c1,382.15,Organic
+4-(4-methoxyphenyl)butanoic acid,O=C(O)CCCc1ccc(OC)cc1,332.15,Organic
+2'-nitroacetanilide,CC(=O)Nc1ccccc1[N+](=O)[O-],365.15,Organic
+1-methyl-1-ethylcyclopentane,CC1(CC)CCCC1,129.14999999999998,Organic
+tetraphenylmethane,c1ccc(cc1)C(c2ccccc2)(c3ccccc3)c4ccccc4,556.15,Organic
+tetratetracontane,CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC,361.15,Organic
+4-hydroxydiphenylamine,c1ccc(cc1)Nc2ccc(cc2)O,342.15,Organic
+cyclopentadecane,C1CCCCCCCCCCCCCC1,335.15,Organic
+Thymine,CC1=CNC(=O)NC1=O,589.65,Organic
+1-Chloro-2-(2-chloroethoxy)ethane,ClCCOCCCl,226.14999999999998,Organic
+Tetraphene,c1c4ccccc4cc3c1ccc2ccccc23,431.15,Organic
+2-picoline n-oxide,Cc1cccc[n+]1[O-],321.15,Organic
+1-methyl-3-isopropylbenzene,Cc1cccc(c1)C(C)C,209.14999999999998,Organic
+cyclopropane,C1CC1,146.0,Organic
+2-phenoxyethyl chloride,c1ccc(cc1)OCCCl,297.15,Organic
+"2,4'-DDT",C1=CC=C(C(=C1)C(C2=CC=C(C=C2)Cl)C(Cl)(Cl)Cl)Cl,348.15,Organic
+1-methylcyclohexene,CC=1CCCCC=1,153.14999999999998,Organic
+Isothiocyanatomethane,CN=C=S,308.15,Organic
+Nitrofurantoin,C1C(=O)NC(=O)N1/N=C/C2=CC=C(O2)[N+](=O)[O-],541.15,Organic
+"2,5-diphenyl-1,3,4-oxadiazole",c1ccc(cc1)c2nnc(o2)c3ccccc3,413.15,Organic
+5-amino-1-pentanol,NCCCCCO,308.15,Organic
+"4-Chlorobenzene-1,3-diol",Oc1ccc(Cl)c(O)c1,380.15,Organic
+1-phenylcyclohexanol,c1ccc(cc1)C2(CCCCC2)O,333.15,Organic
+1-dodecanethiol,CCCCCCCCCCCCS,266.15,Organic
+3-Nitrobenzoic Acid,C1=CC(=CC(=C1)[N+](=O)[O-])C(=O)O,414.15,Organic
+methyl 5-chloro-2-hydroxybenzoate,COC(=O)c1cc(ccc1O)Cl,319.15,Organic
+"2,5-dimethylbenzothiazole",Cc1ccc2c(c1)nc(s2)C,313.15,Organic
+Anthracen-2-amine,Nc1ccc2cc3ccccc3cc2c1,508.15,Organic
+diethyl_adipate,O=C(CCCCC(=O)OCC)OCC,255.14999999999998,Organic
+Methyl 2-aminobenzoate,Nc1ccccc1C(=O)OC,297.15,Organic
+2-amino-4-methylthiazole,Cc1csc(n1)N,317.15,Organic
+4-methoxy-2-nitroaniline,COc1ccc(c(c1)[N+](=O)[O-])N,400.15,Organic
+N-heptacosane,CCCCCCCCCCCCCCCCCCCCCCCCCCC,332.15,Organic
+3-phenylpropionyl chloride,c1ccc(cc1)CCC(=O)Cl,266.15,Organic
+"2,2,2-Trifluoroethanol",FC(F)(F)CO,229.64999999999998,Organic
+Octadecafluorooctane,FC(F)(C(F)(F)C(F)(F)F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,248.14999999999998,Organic
+"4-chloro-3,5-dinitrobenzonitrile",c1c(cc(c(c1[N+](=O)[O-])Cl)[N+](=O)[O-])C#N,414.15,Organic
+terephthaldicarboxaldehyde,O=Cc1ccc(C=O)cc1,389.15,Organic
+2-Methoxynaphthalene,COc1ccc2ccccc2c1,347.15,Organic
+2-aminopyrimidine,c1cnc(nc1)N,398.15,Organic
+"1,1'-bi(2-naphthol)",c1ccc2c(c1)ccc(c2c3c4ccccc4ccc3O)O,490.15,Organic
+Icosanoic acid,O=C(O)CCCCCCCCCCCCCCCCCCC,348.15,Organic
+"2,6-dimethoxyphenol",COc1cccc(OC)c1O,328.15,Organic
+indole-3-propionic acid,c1ccc2c(c1)c(c[nH]2)CCC(=O)O,407.15,Organic
+3-hydroxyflavone,c1ccc(cc1)c2c(c(=O)c3ccccc3o2)O,443.15,Organic
+cis-2-pentene,CC=C/CC,122.14999999999998,Organic
+furonazide,CC(=NNC(=O)c1ccncc1)c2ccco2,472.15,Organic
+Methylcyclohexane,CC1CCCCC1,146.14999999999998,Organic
+o-bromobenzyl alcohol,OCc1ccccc1Br,354.15,Organic
+17a-Methyltestosterone,C[C@]12CCC(=O)C=C1CC[C@@H]3[C@@H]2CC[C@]4([C@H]3CC[C@]4(C)O)C,436.15,Organic
+2-furoic acid,c1cc(oc1)C(=O)O,403.15,Organic
+diethyl benzylidenemalonate,CCOC(=O)C(=Cc1ccccc1)C(=O)OCC,303.15,Organic
+ethyl 5-nitro-2-furoate,CCOC(=O)c1ccc(o1)[N+](=O)[O-],373.15,Organic
+1-Methylpyrrolidin-2-one,O=C1CCCN1C,250.14999999999998,Organic
+m-bromophenol,Oc1cc(Br)ccc1,304.15,Organic
+2-Methoxyethanol,OCCOC,188.14999999999998,Organic
+"2,5-dichlorobenzaldehyde",c1cc(c(cc1Cl)C=O)Cl,329.15,Organic
+"1,3-dichloro-5-iodobenzene",Ic1cc(Cl)cc(Cl)c1,329.15,Organic
+cycloheptatriene,C1C=CC=CC=C1,193.14999999999998,Organic
+1-iodopentane,CCCCCI,187.14999999999998,Organic
+2-Furaldehyde,O=Cc1ccco1,237.14999999999998,Organic
+1-methylcyclohexanecarboxylic acid,CC1(CCCCC1)C(=O)O,311.15,Organic
+acetohydroxamic acid,CC(=O)NO,361.15,Organic
+1-Chloroacetone,CC(=O)CCl,228.64999999999998,Organic
+4-formylmorpholine,C1COCCN1C=O,295.15,Organic
+methyl benzilate,COC(=O)C(c1ccccc1)(c2ccccc2)O,348.15,Organic
+valerophenone,CCCCC(=O)c1ccccc1,264.15,Organic
+3-hydroxy-4-nitrobenzoic acid,c1cc(c(cc1C(=O)O)O)[N+](=O)[O-],507.15,Organic
+o-nitrobenzaldehyde,O=[N+]([O-])c1ccccc1C=O,319.15,Organic
+3-methylglutaric acid,CC(CC(=O)O)CC(=O)O,359.15,Organic
+Baclofen,Clc1ccc(cc1)C(CN)CC(=O)O,480.15,Organic
+N-acetyl-N'-phenylhydrazine,CC(=O)NNc1ccccc1,403.15,Organic
+4-Chloronitrobenzene,C1=CC(=CC=C1[N+](=O)[O-])Cl,356.65,Organic
+"2,6-dichloropyrazine",c1c(nc(cn1)Cl)Cl,327.15,Organic
+4-pyridinemethanol,c1cnccc1CO,327.15,Organic
+"2,4'-dichlorobenzophenone",c1ccc(c(c1)C(=O)c2ccc(cc2)Cl)Cl,338.15,Organic
+valnoctamide,CCC(C)C(CC)C(N)=O,387.15,Organic
+2-methyl-1-hexene,C=C(C)CCCC,170.14999999999998,Organic
+m-Cresol,Cc1cc(O)ccc1,284.15,Organic
+"N,N'-diphenylformamidine",c1ccc(cc1)N/C=N/c2ccccc2,411.15,Organic
+1-naphthalenemethanol,c1ccc2c(c1)cccc2CO,334.15,Organic
+busulfan,O=S(C)(=O)OCCCCOS(C)(=O)=O,389.15,Organic
+"3,3-Dimethylbutan-2-one",CC(C)(C)C(C)=O,220.64999999999998,Organic
+o-cresolphthalein,Cc1cc(ccc1O)C2(c3ccccc3C(=O)O2)c4ccc(c(c4)C)O,497.15,Organic
+Benzyl benzoate,O=C(OCc1ccccc1)c2ccccc2,291.15,Organic
+diethyl terephthalate,CCOC(=O)c1ccc(cc1)C(=O)OCC,318.15,Organic
+Cholesterol,C[C@H](CCCC(C)C)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2CC=C4[C@@]3(CC[C@@H](C4)O)C)C,421.15,Organic
+2-amino-6-methylpyridine,Cc1cccc(n1)N,316.15,Organic
+Cyclohexylbenzene,c1cc(ccc1)C2CCCCC2,278.15,Organic
+"2,3-dimethyl-2-hexene",C/C(C)=C(/C)CCC,158.14999999999998,Organic
+g-bhc(lindane),Cl[C@@H]1[C@@H](Cl)[C@@H](Cl)[C@H](Cl)[C@@H](Cl)[C@H]1Cl,385.65,Organic
+4-(trifluoromethyl)benzophenone,c1ccc(cc1)C(=O)c2ccc(cc2)C(F)(F)F,391.15,Organic
+p-bromonitrobenzene,O=[N+]([O-])c1ccc(Br)cc1,399.15,Organic
+Ethyl chloroacetate,ClCC(=O)OCC,247.14999999999998,Organic
+"1,3,5-Trichloro-2-nitrobenzene",O=[N+]([O-])c1c(Cl)cc(Cl)cc1Cl,345.15,Organic
+"2,3-dibromobutyric acid",CC(C(C(=O)O)Br)Br,359.15,Organic
+1-bromoundecane,CCCCCCCCCCCBr,264.15,Organic
+tert-Butyl hydroperoxide,CC(C)(C)OO,270.15,Organic
+"3,5-dimethylphenol",Cc1cc(cc(c1)O)C,336.15,Organic
+4-chloro-2-methylphenol,Cc1cc(Cl)ccc1O,320.15,Organic
+(1S)-camphor,C[C@]12CC[C@H](C1(C)C)CC2=O,451.15,Organic
+1-bromohexane,CCCCCCBr,188.14999999999998,Organic
+m-bromonitrobenzene,O=[N+]([O-])c1cc(Br)ccc1,327.15,Organic
+"1,3,5-trimethoxybenzene",COc1cc(cc(OC)c1)OC,326.15,Organic
+"1,3,5-trifluoro-2-nitrobenzene",c1c(cc(c(c1F)[N+](=O)[O-])F)F,277.15,Organic
+"1,2-cyclohexanedione",C1CCC(=O)C(=O)C1,310.15,Organic
+N-Methylacetamide,CC(=O)NC,300.15,Organic
+(2-Nitrophenyl)acetonitrile,O=[N+]([O-])c1ccccc1CC#N,357.15,Organic
+2-phenyl-3-butyn-2-ol,CC(O)(C#C)c1ccccc1,321.15,Organic
+pimelic acid,C(CCC(=O)O)CCC(=O)O,377.15,Organic
+1-ethylcyclopentene,CCC1=CCCC1,155.14999999999998,Organic
+Icosane,CCCCCCCCCCCCCCCCCCCC,309.84999999999997,Organic
+Phenothazine,C1=CC=C2C(=C1)NC3=CC=CC=C3S2,460.15,Organic
+"2,3,4,5,6-pentafluoroanisole",COc1c(c(c(c(c1F)F)F)F)F,235.14999999999998,Organic
+1-Ethoxy-4-nitrobenzene,CCOc1ccc(cc1)[N+]([O-])=O,331.15,Organic
+1-heptadecene,CCCCCCCCCCCCCCCC=C,284.15,Organic
+Beryllium,[Be],1551.15,Element
+ethyl_octanoate,O=C(CCCCCCC)OCC,226.14999999999998,Organic
+2-octanone,CCCCCCC(=O)C,257.15,Organic
+Valeronitrile,CCCCC#N,177.14999999999998,Organic
+flupirtine,CCOC(=O)Nc2ccc(NCc1ccc(F)cc1)nc2N,387.15,Organic
+glymidine,COCCOc2cnc(NS(=O)(=O)c1ccccc1)nc2,425.15,Organic
+piperonylic acid,c1cc2c(cc1C(=O)O)OCO2,506.15,Organic
+coniferyl alcohol,COc1cc(ccc1O)/C=C/CO,349.15,Organic
+"4,4'-dibromobenzophenone",c1cc(ccc1C(=O)c2ccc(cc2)Br)Br,447.15,Organic
+Methylene bis(thiocyanate),N#CSCSC#N,379.15,Organic
+carbutamide,CCCCNC(=O)NS(=O)(=O)c1ccc(N)cc1,417.15,Organic
+N-acetylmorpholine,CC(=O)N1CCOCC1,283.15,Organic
+b-pinene,CC2(C)C1CCC(=C)C2C1,212.14999999999998,Organic
+"1,3,3-Trimethyl-1-phenylindan",CC1(C)CC(C)(c2ccccc21)c1ccccc1,323.15,Organic
+"2,2-dimethylhexane",CC(C)(C)CCCC,152.14999999999998,Organic
+ethyl p-hydroxybenzoate,O=C(OCC)c1ccc(O)cc1,389.15,Organic
+triphenylmethyl mercaptan,c1ccc(cc1)C(c2ccccc2)(c3ccccc3)S,379.15,Organic
+5-hydroxymethyl-2-furaldehyde,c1cc(oc1CO)C=O,307.15,Organic
+"3,4-dichlorophenyl isocyanate",c1cc(c(cc1N=C=O)Cl)Cl,315.15,Organic
+"1,3-propanediol, 2-nitro-1-phenyl-, diacetate (e",[O-][N+](=O)C(COC(C)=O)C(OC(C)=O)c1ccccc1,344.15,Organic
+1-phenylpyrrole,c1ccc(cc1)n2cccc2,332.15,Organic
+"2-Methyl-1,3-dinitrobenzene",Cc1c(cccc1[N+](=O)[O-])[N+]([O-])=O,338.15,Organic
+"1,3-Dinitrobenzene",O=[N+]([O-])c1cccc(c1)[N+]([O-])=O,362.15,Organic
+Heptan-1-ol,CCCCCCCO,237.14999999999998,Organic
+8-bromooctanoic acid,C(CCCC(=O)O)CCCBr,312.15,Organic
+1-tridecanol,CCCCCCCCCCCCCO,307.15,Organic
+2-tert-butylphenol,CC(C)(C)c1ccccc1O,266.15,Organic
+2-chloroethylphosphonic acid,C(CCl)P(=O)(O)O,343.15,Organic
+4-tert-butylaniline,CC(C)(C)c1ccc(N)cc1,288.15,Organic
+"N,N-Dimethylaniline",CN(C)c1ccccc1,275.15,Organic
+Undecane,CCCCCCCCCCC,247.14999999999998,Organic
+"7,17-dioxoandrostan-3-yl acetate",O=C1CC2CC(OC(=O)C)CCC2(C)C2CCC3(C)C(=O)CCC3C12,437.15,Organic
+"1,3-dichloropropane",ClCCCCl,173.14999999999998,Organic
+Dichloromethane,ClCCl,176.14999999999998,Organic
+"1,4-Dithiane",C1CSCCS1,384.15,Organic
+Praseodymium,[Pr],1208.15,Element
+"2,4,6-tribromotoluene",Cc1c(cc(cc1Br)Br)Br,342.15,Organic
+di-n-butyl sulfone,CCCCS(=O)(=O)CCCC,317.15,Organic
+Dimethyl sulfone,CS(C)(=O)=O,382.15,Organic
+5-chlorosalicylaldehyde,c1cc(c(cc1Cl)C=O)O,374.15,Organic
